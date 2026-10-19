@@ -1,0 +1,10 @@
+{
+  "name": "casa-palma-viewer-starter",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Independent viewer scaffold, NOT the v1.5 prototype's original source",
+  "type": "module",
+  "scripts": {"dev": "vite --host 0.0.0.0", "build": "vite build", "preview": "vite preview"},
+  "dependencies": {"three": "^0.180.0"},
+  "devDependencies": {"vite": "^7.1.0"}
+}

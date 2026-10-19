@@ -1,0 +1,24 @@
+# OS & editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Dependencies and builds
+node_modules/
+dist/
+coverage/
+*.log
+
+# Local ChatGPT full-account exports must NEVER be committed.
+exports/
+*chatgpt-export*.zip
+*chatgpt-export*.json
+
+# Private/local working material
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.cache/

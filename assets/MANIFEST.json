@@ -1,0 +1,575 @@
+{
+  "generated_at": "2026-10-19",
+  "total_files": 71,
+  "total_bytes": 105084958,
+  "files": [
+    {
+      "path": "assets/architecture/cad/2026.10.15 - RCC - Medidas Duplex Alterado.dwg",
+      "source_filename": "2026.10.15 - RCC - Medidas Duplex Alterado.dwg",
+      "bytes": 5088974,
+      "sha256": "a8f2682016ddc12f58d7a00c997efe21e53c6b274a21e7bb017ed0b86e25eef7",
+      "origin": "ChatGPT Library (retrieved 2026-10-19)",
+      "classification": "assets/architecture/cad"
+    },
+    {
+      "path": "assets/architecture/cad/ARQ_ALT_Alvalade_v55_ Alteracao duplex bloco A_v02(1).dwg",
+      "source_filename": "ARQ_ALT_Alvalade_v55_ Alteracao duplex bloco A_v02(1).dwg",
+      "bytes": 836748,
+      "sha256": "be026283ebcb72d4c3b4f104fbb2637945d643626c11073729b9f72791f1ac12",
+      "origin": "ChatGPT Library (retrieved 2026-10-19)",
+      "classification": "assets/architecture/cad"
+    },
+    {
+      "path": "assets/architecture/cad/ARQ_ALT_Alvalade_v55_ Alteracao duplex bloco A_v02.dwg",
+      "source_filename": "ARQ_ALT_Alvalade_v55_ Alteracao duplex bloco A_v02.dwg",
+      "bytes": 836748,
+      "sha256": "be026283ebcb72d4c3b4f104fbb2637945d643626c11073729b9f72791f1ac12",
+      "origin": "ChatGPT Library (retrieved 2026-10-19)",
+      "classification": "assets/architecture/cad"
+    },
+    {
+      "path": "assets/architecture/layouts/Casa_Palma_Piso_1_Layout_Revisao_02.pdf",
+      "source_filename": "Casa_Palma_Piso_1_Layout_Revisao_02.pdf",
+      "bytes": 451078,
+      "sha256": "0013916499219935b88d67e9c6b8c25e5e6e1f320221681178b01b3cc0ab7b41",
+      "origin": "ChatGPT Library (retrieved 2026-10-19)",
+      "classification": "assets/architecture/layouts"
+    },
+    {
+      "path": "assets/architecture/layouts/Casa_Palma_Piso_1_Layout_Revisao_02.png",
+      "source_filename": "Casa_Palma_Piso_1_Layout_Revisao_02.png",
+      "bytes": 359618,
+      "sha256": "681bb36e4dba6cb0885037e65fb7f149bf2b2523e29a8f0a4e1d6316a7b9a2d2",
+      "origin": "ChatGPT Library (retrieved 2026-10-19)",
+      "classification": "assets/architecture/layouts"
+    },
+    {
+      "path": "assets/architecture/plans/ARQ_ALT_Alvalade_v55_ Alteracao duplex bloco A_v02-Model alterado(1).pdf",
+      "source_filename": "ARQ_ALT_Alvalade_v55_ Alteracao duplex bloco A_v02-Model alterado(1).pdf",
+      "bytes": 49986,
+      "sha256": "2071894a788dc1f4a605f2da00d681cb2a177637323636ee794e08f2e2d8b7ba",
+      "origin": "ChatGPT Library (retrieved 2026-10-19)",
+      "classification": "assets/architecture/plans"
+    },
+    {
+      "path": "assets/architecture/plans/ARQ_ALT_Alvalade_v55_ Alteracao duplex bloco A_v02-Model alterado.pdf",
+      "source_filename": "ARQ_ALT_Alvalade_v55_ Alteracao duplex bloco A_v02-Model alterado.pdf",
+      "bytes": 49986,
+      "sha256": "2071894a788dc1f4a605f2da00d681cb2a177637323636ee794e08f2e2d8b7ba",
+      "origin": "ChatGPT Library (retrieved 2026-10-19)",
+      "classification": "assets/architecture/plans"
+    },
+    {
+      "path": "assets/architecture/plans/plantas finais.png",
+      "source_filename": "plantas finais.png",
+      "bytes": 82230,
+      "sha256": "1609837486cb6d62d281845110406ccae056b766042ce3a2775706845c87b15a",
+      "origin": "ChatGPT Library (retrieved 2026-10-19)",
+      "classification": "assets/architecture/plans"
+    },
+    {
+      "path": "assets/design/developer-specs/MOOD BOARD_Pharma Village_JLL.pdf",
+      "source_filename": "MOOD BOARD_Pharma Village_JLL.pdf",
+      "bytes": 2486263,
+      "sha256": "7e032aeeb4f860bb939ff05318dbfee58e826927c00ca0e7eec21beb92b3da91",
+      "origin": "ChatGPT Library (retrieved 2026-10-19)",
+      "classification": "assets/design/developer-specs"
+    },
+    {
+      "path": "assets/design/moodboards/Casa Palma_ Lisbon Natural Serenity.png",
+      "source_filename": "Casa Palma: Lisbon Natural Serenity.png",
+      "bytes": 2415368,
+      "sha256": "a0821958db1e77b3eff791724ee98cf71461eea4fd129335a7d7c2c3bea8cbd5",
+      "origin": "ChatGPT Library (retrieved 2026-10-19)",
+      "classification": "assets/design/moodboards"
+    },
+    {
+      "path": "assets/design/moodboards/Modern Duplex Terrace Presentation Board.png",
+      "source_filename": "Modern Duplex Terrace Presentation Board.png",
+      "bytes": 2839392,
+      "sha256": "350471fe030376dae913a5d37d5a2459818cfdae92831087ddfb78acbf089010",
+      "origin": "ChatGPT Library (retrieved 2026-10-19)",
+      "classification": "assets/design/moodboards"
+    },
+    {
+      "path": "assets/design/studies/Casa_Palma_Caderno_Visual_v1.pdf",
+      "source_filename": "Casa_Palma_Caderno_Visual_v1.pdf",
+      "bytes": 42690925,
+      "sha256": "b7b90e3e56f5b197764087d27da7d1df984eb40e81c1ac3e449468382e0129a7",
+      "origin": "ChatGPT Library (retrieved 2026-10-19)",
+      "classification": "assets/design/studies"
+    },
+    {
+      "path": "assets/design/studies/Casa_Palma_Layouts_Decoracao_v0_1.pdf",
+      "source_filename": "Casa_Palma_Layouts_Decoracao_v0_1.pdf",
+      "bytes": 299610,
+      "sha256": "cc6b8d70557173216707b702f906d672871c51f7984a4421b03197d78faee3c2",
+      "origin": "ChatGPT Library (retrieved 2026-10-19)",
+      "classification": "assets/design/studies"
+    },
+    {
+      "path": "assets/design/studies/Projeto_Casa_Design_Bible_v0_1.pdf",
+      "source_filename": "Projeto_Casa_Design_Bible_v0_1.pdf",
+      "bytes": 4743405,
+      "sha256": "0256cf1b69c4b7df3f16aa2d119013e00772895dde6fa2c8f801bfe9b008b339",
+      "origin": "ChatGPT Library (retrieved 2026-10-19)",
+      "classification": "assets/design/studies"
+    },
+    {
+      "path": "assets/design/studies/Projeto_Casa_v1_Leitura_Arquitetonica.pdf",
+      "source_filename": "Projeto_Casa_v1_Leitura_Arquitetonica.pdf",
+      "bytes": 6838260,
+      "sha256": "535b1a48cbec9e31a0abf46a751f96cf870d2b6b2b81fe71793824125436b049",
+      "origin": "ChatGPT Library (retrieved 2026-10-19)",
+      "classification": "assets/design/studies"
+    },
+    {
+      "path": "assets/pool/concept-images/Golden-Hour Rooftop Pool Retreat.png",
+      "source_filename": "Golden-Hour Rooftop Pool Retreat.png",
+      "bytes": 2435125,
+      "sha256": "f4c4915d69e27a195cb5f3532a56da3b59a3b026b707e078745c65269169b776",
+      "origin": "ChatGPT Library (retrieved 2026-10-19)",
+      "classification": "assets/pool/concept-images"
+    },
+    {
+      "path": "assets/pool/concept-images/Luxury Plunge Pool Garden Retreat.png",
+      "source_filename": "Luxury Plunge Pool Garden Retreat.png",
+      "bytes": 2540858,
+      "sha256": "1e999ad6d79f295fbcd76c1a8fd9ab1a10cea7100f5b05572f175c6718c98be0",
+      "origin": "ChatGPT Library (retrieved 2026-10-19)",
+      "classification": "assets/pool/concept-images"
+    },
+    {
+      "path": "assets/pool/concept-images/Luxury Rooftop Plunge Pool Terrace.png",
+      "source_filename": "Luxury Rooftop Plunge Pool Terrace.png",
+      "bytes": 2510172,
+      "sha256": "21a851631de34a607de529499d7dec3eb07fff5887c034037e7ac888c653656f",
+      "origin": "ChatGPT Library (retrieved 2026-10-19)",
+      "classification": "assets/pool/concept-images"
+    },
+    {
+      "path": "assets/pool/concept-images/Mediterranean Terrace Pool Retreat.png",
+      "source_filename": "Mediterranean Terrace Pool Retreat.png",
+      "bytes": 2656346,
+      "sha256": "e9b52f4a1e7146b70cc485f66f5f5cf2ebabb63e14eba0a4c76c6a15dd30e3f2",
+      "origin": "ChatGPT Library (retrieved 2026-10-19)",
+      "classification": "assets/pool/concept-images"
+    },
+    {
+      "path": "assets/pool/reference/projecto piscina.png",
+      "source_filename": "projecto piscina.png",
+      "bytes": 3553532,
+      "sha256": "270f725f9855cb0b970463fb57484ad832b6956b0e9212bb0def634b5aa7dd36",
+      "origin": "ChatGPT Library (retrieved 2026-10-19)",
+      "classification": "assets/pool/reference"
+    },
+    {
+      "path": "assets/references/screenshots/image(20261016-094921).png",
+      "source_filename": "image(20261016-094921).png",
+      "bytes": 316840,
+      "sha256": "bd89eebb9370b655b18373b3d379b6294ea419c2a93f576086b2d2a9da0982d0",
+      "origin": "ChatGPT Library (retrieved 2026-10-19)",
+      "classification": "assets/references/screenshots"
+    },
+    {
+      "path": "assets/references/screenshots/image(20261016-101235).png",
+      "source_filename": "image(20261016-101235).png",
+      "bytes": 383095,
+      "sha256": "9c9bf8051b9c258b90c42b7edd707100274d29af3ae68f9abf010f148268cecf",
+      "origin": "ChatGPT Library (retrieved 2026-10-19)",
+      "classification": "assets/references/screenshots"
+    },
+    {
+      "path": "assets/references/screenshots/image(20261016-101417).png",
+      "source_filename": "image(20261016-101417).png",
+      "bytes": 120954,
+      "sha256": "7cef68ff063950fabbcd5471243eca8b98cc218688edbbfb83dd3f19ef7dcfc9",
+      "origin": "ChatGPT Library (retrieved 2026-10-19)",
+      "classification": "assets/references/screenshots"
+    },
+    {
+      "path": "assets/references/screenshots/image(20261016-101446).png",
+      "source_filename": "image(20261016-101446).png",
+      "bytes": 202585,
+      "sha256": "e3dc2440f58f134acd911778fa14cad84bcf90c186feba3e53a90fb39c90d145",
+      "origin": "ChatGPT Library (retrieved 2026-10-19)",
+      "classification": "assets/references/screenshots"
+    },
+    {
+      "path": "assets/references/screenshots/image(20261016-101608).png",
+      "source_filename": "image(20261016-101608).png",
+      "bytes": 102864,
+      "sha256": "30db32414c57d5aa8f4a56cd6c8f1797ef445f3f8e40af51311057784e5cb9dd",
+      "origin": "ChatGPT Library (retrieved 2026-10-19)",
+      "classification": "assets/references/screenshots"
+    },
+    {
+      "path": "assets/references/screenshots/image(20261016-101628).png",
+      "source_filename": "image(20261016-101628).png",
+      "bytes": 157784,
+      "sha256": "d627e90664b34fc45ea6421cd078a0d7c03d2631ce647b5a2357e5f1a61501d6",
+      "origin": "ChatGPT Library (retrieved 2026-10-19)",
+      "classification": "assets/references/screenshots"
+    },
+    {
+      "path": "assets/references/screenshots/image(20261016-101705).png",
+      "source_filename": "image(20261016-101705).png",
+      "bytes": 115415,
+      "sha256": "fc10d5c48d24d085028e252ff10dae40a1a3f73c39de9f0914dac4b1550da7da",
+      "origin": "ChatGPT Library (retrieved 2026-10-19)",
+      "classification": "assets/references/screenshots"
+    },
+    {
+      "path": "assets/references/screenshots/image(20261016-101711).png",
+      "source_filename": "image(20261016-101711).png",
+      "bytes": 178069,
+      "sha256": "691b8ef167d1e4cde0a7a3cbed194c30f8f9ff7e0066d1a7d40647f9186971a4",
+      "origin": "ChatGPT Library (retrieved 2026-10-19)",
+      "classification": "assets/references/screenshots"
+    },
+    {
+      "path": "assets/references/screenshots/image(20261016-101732).png",
+      "source_filename": "image(20261016-101732).png",
+      "bytes": 84695,
+      "sha256": "777827008599a33f6c2522454e232ce60a422bc1a11201160aebbb4aeea37506",
+      "origin": "ChatGPT Library (retrieved 2026-10-19)",
+      "classification": "assets/references/screenshots"
+    },
+    {
+      "path": "assets/references/screenshots/image(20261016-101813).png",
+      "source_filename": "image(20261016-101813).png",
+      "bytes": 110377,
+      "sha256": "c14b0411bec00a590c757e70074eb68a21e1f557bac42a4ce2c028de3f648109",
+      "origin": "ChatGPT Library (retrieved 2026-10-19)",
+      "classification": "assets/references/screenshots"
+    },
+    {
+      "path": "assets/references/screenshots/image(20261016-101844).png",
+      "source_filename": "image(20261016-101844).png",
+      "bytes": 108095,
+      "sha256": "83f31aa2752e99fefdb0fc44ac77493a2c9d0a287b3fe6c7a69c637bf651a8fd",
+      "origin": "ChatGPT Library (retrieved 2026-10-19)",
+      "classification": "assets/references/screenshots"
+    },
+    {
+      "path": "assets/references/screenshots/image(20261016-102005).png",
+      "source_filename": "image(20261016-102005).png",
+      "bytes": 344519,
+      "sha256": "d6e5095e5ccd4e291e5e0e8afb51c3fdec512b106e85a86c42498ef47d1ecef9",
+      "origin": "ChatGPT Library (retrieved 2026-10-19)",
+      "classification": "assets/references/screenshots"
+    },
+    {
+      "path": "assets/references/screenshots/image(20261016-102144).png",
+      "source_filename": "image(20261016-102144).png",
+      "bytes": 148304,
+      "sha256": "ba403f6491edc528da84b618c70651edf742455744c9a3a4ab6ffd61517ac854",
+      "origin": "ChatGPT Library (retrieved 2026-10-19)",
+      "classification": "assets/references/screenshots"
+    },
+    {
+      "path": "assets/references/screenshots/image(20261019-093810).png",
+      "source_filename": "image(20261019-093810).png",
+      "bytes": 164036,
+      "sha256": "6b807171be81baaadd7d158027b60d933ca914128c3310e03c4325bc44ccbe57",
+      "origin": "ChatGPT Library (retrieved 2026-10-19)",
+      "classification": "assets/references/screenshots"
+    },
+    {
+      "path": "assets/references/screenshots/image(20261019-100234).png",
+      "source_filename": "image(20261019-100234).png",
+      "bytes": 154663,
+      "sha256": "a82929b992d8a0455dc9e5bce4ecb9ec145c3a2124b7f96ec04cdac4f1f4a3eb",
+      "origin": "ChatGPT Library (retrieved 2026-10-19)",
+      "classification": "assets/references/screenshots"
+    },
+    {
+      "path": "assets/references/screenshots/image(20261019-101550).png",
+      "source_filename": "image(20261019-101550).png",
+      "bytes": 191283,
+      "sha256": "afdd2a47a98b002455ae267190bdcc7cdad0bcf4b3dd3ed9ca2c17abf04e5b2a",
+      "origin": "ChatGPT Library (retrieved 2026-10-19)",
+      "classification": "assets/references/screenshots"
+    },
+    {
+      "path": "assets/site-photos/browsable/corredor quartos e quarto 1 ao fundo.jpeg",
+      "source_filename": "corredor quartos e quarto 1 ao fundo.jpeg",
+      "bytes": 186833,
+      "sha256": "3a7ea336af4853c94f64138ab752de3a1b9736a7e40c05aea7adad4205a649e2",
+      "origin": "Extracted from original fotos t2 out 2026.zip",
+      "classification": "assets/site-photos/browsable"
+    },
+    {
+      "path": "assets/site-photos/browsable/corredor quartos.jpeg",
+      "source_filename": "corredor quartos.jpeg",
+      "bytes": 242788,
+      "sha256": "440c8930ecdd74e49497c1349f2e89f97afe4b52c97e1a559a7e18166cfe2b37",
+      "origin": "Extracted from original fotos t2 out 2026.zip",
+      "classification": "assets/site-photos/browsable"
+    },
+    {
+      "path": "assets/site-photos/browsable/cozinha.jpeg",
+      "source_filename": "cozinha.jpeg",
+      "bytes": 244294,
+      "sha256": "4397e7e51eaa9bbe594a57c4e4f0041cbcd835bfbe1d1c446e5ad286c7aba6ca",
+      "origin": "Extracted from original fotos t2 out 2026.zip",
+      "classification": "assets/site-photos/browsable"
+    },
+    {
+      "path": "assets/site-photos/browsable/cozinha1.jpeg",
+      "source_filename": "cozinha1.jpeg",
+      "bytes": 196616,
+      "sha256": "659f2b4698d5967b671b31b039b5381c37c9b52016eb98332a534ccb85b30aff",
+      "origin": "Extracted from original fotos t2 out 2026.zip",
+      "classification": "assets/site-photos/browsable"
+    },
+    {
+      "path": "assets/site-photos/browsable/cozinha2.jpeg",
+      "source_filename": "cozinha2.jpeg",
+      "bytes": 170514,
+      "sha256": "2ca7fc8110b29914fb9c8edc18f814e081225605155b6873ae89165632138a10",
+      "origin": "Extracted from original fotos t2 out 2026.zip",
+      "classification": "assets/site-photos/browsable"
+    },
+    {
+      "path": "assets/site-photos/browsable/escadas em baixo.jpeg",
+      "source_filename": "escadas em baixo.jpeg",
+      "bytes": 293601,
+      "sha256": "38cf1982a315da9f30a55a2a2e3b59aa60d6088681253b20ec8c363da6d36202",
+      "origin": "Extracted from original fotos t2 out 2026.zip",
+      "classification": "assets/site-photos/browsable"
+    },
+    {
+      "path": "assets/site-photos/browsable/escadas parte cima.jpeg",
+      "source_filename": "escadas parte cima.jpeg",
+      "bytes": 275396,
+      "sha256": "a120372d75860a207d0c195c53e579ece4b034913179375a6fc98467567abd8e",
+      "origin": "Extracted from original fotos t2 out 2026.zip",
+      "classification": "assets/site-photos/browsable"
+    },
+    {
+      "path": "assets/site-photos/browsable/escadas.jpeg",
+      "source_filename": "escadas.jpeg",
+      "bytes": 330338,
+      "sha256": "b5ec1a587689780fd1aa5dd1cbc49ace8887a816118f4d44ef115b5653bbae3d",
+      "origin": "Extracted from original fotos t2 out 2026.zip",
+      "classification": "assets/site-photos/browsable"
+    },
+    {
+      "path": "assets/site-photos/browsable/hall de entrada e escadas.jpeg",
+      "source_filename": "hall de entrada e escadas.jpeg",
+      "bytes": 310118,
+      "sha256": "871262d7b2488215d15909bbadc0c65a4474b8a7aa0430267dc5412ab978e9dc",
+      "origin": "Extracted from original fotos t2 out 2026.zip",
+      "classification": "assets/site-photos/browsable"
+    },
+    {
+      "path": "assets/site-photos/browsable/quarto1-2.jpeg",
+      "source_filename": "quarto1-2.jpeg",
+      "bytes": 253458,
+      "sha256": "bb98446c9d491530d974d8bbdfe5c9bb4c1b1f63dc26ce0f7003e5992e872c12",
+      "origin": "Extracted from original fotos t2 out 2026.zip",
+      "classification": "assets/site-photos/browsable"
+    },
+    {
+      "path": "assets/site-photos/browsable/quarto1-3.jpeg",
+      "source_filename": "quarto1-3.jpeg",
+      "bytes": 305709,
+      "sha256": "0cd9cf2fc4d7b462f78088d14646169699800e39fc2fb456762e9360e6f3ed12",
+      "origin": "Extracted from original fotos t2 out 2026.zip",
+      "classification": "assets/site-photos/browsable"
+    },
+    {
+      "path": "assets/site-photos/browsable/quarto1-wc.jpeg",
+      "source_filename": "quarto1-wc.jpeg",
+      "bytes": 356188,
+      "sha256": "06f709ceb0bbce0d3ff2021c8748e057f5310779216f0427a1082eb539976130",
+      "origin": "Extracted from original fotos t2 out 2026.zip",
+      "classification": "assets/site-photos/browsable"
+    },
+    {
+      "path": "assets/site-photos/browsable/quarto1.jpeg",
+      "source_filename": "quarto1.jpeg",
+      "bytes": 363669,
+      "sha256": "51db6979cf197626b8e4752998bc256dd496b228f49c877f0323d53801ab9277",
+      "origin": "Extracted from original fotos t2 out 2026.zip",
+      "classification": "assets/site-photos/browsable"
+    },
+    {
+      "path": "assets/site-photos/browsable/quarto2-1.jpeg",
+      "source_filename": "quarto2-1.jpeg",
+      "bytes": 223112,
+      "sha256": "fb66a56b85c32b42694672625f6f82880e9ebef5950d890718bdb19b9e6d0c27",
+      "origin": "Extracted from original fotos t2 out 2026.zip",
+      "classification": "assets/site-photos/browsable"
+    },
+    {
+      "path": "assets/site-photos/browsable/quarto2-wc.jpeg",
+      "source_filename": "quarto2-wc.jpeg",
+      "bytes": 243880,
+      "sha256": "c56e6def909be78e8a0a4b83f22cb2ddf17d0e55232dff09816c5bf906477efc",
+      "origin": "Extracted from original fotos t2 out 2026.zip",
+      "classification": "assets/site-photos/browsable"
+    },
+    {
+      "path": "assets/site-photos/browsable/quarto2-wc1.jpeg",
+      "source_filename": "quarto2-wc1.jpeg",
+      "bytes": 269212,
+      "sha256": "33c0836a9dd85c0ca541931800cf7f09c6473638f9f7ce52f27852e9223d1f7e",
+      "origin": "Extracted from original fotos t2 out 2026.zip",
+      "classification": "assets/site-photos/browsable"
+    },
+    {
+      "path": "assets/site-photos/browsable/quarto2-wc2.jpeg",
+      "source_filename": "quarto2-wc2.jpeg",
+      "bytes": 262254,
+      "sha256": "0eccef73c11202b58702f893c05ca880f22d20f35066a05d2c6c7c539a650bc0",
+      "origin": "Extracted from original fotos t2 out 2026.zip",
+      "classification": "assets/site-photos/browsable"
+    },
+    {
+      "path": "assets/site-photos/browsable/quarto2-wc3.jpeg",
+      "source_filename": "quarto2-wc3.jpeg",
+      "bytes": 210969,
+      "sha256": "d4eb21f95b3991590ce6c06034b625ce9259a79b4d850f730f3185ba27b8c049",
+      "origin": "Extracted from original fotos t2 out 2026.zip",
+      "classification": "assets/site-photos/browsable"
+    },
+    {
+      "path": "assets/site-photos/browsable/quarto2-wc4.jpeg",
+      "source_filename": "quarto2-wc4.jpeg",
+      "bytes": 292223,
+      "sha256": "99250b2763cab28d7effc6201475a9444baced547fa872833253f2f51657e4af",
+      "origin": "Extracted from original fotos t2 out 2026.zip",
+      "classification": "assets/site-photos/browsable"
+    },
+    {
+      "path": "assets/site-photos/browsable/quarto2.jpeg",
+      "source_filename": "quarto2.jpeg",
+      "bytes": 219693,
+      "sha256": "2a26ca766067590b6f1d72575cba484c7f676902f119f19b74a8eb2b51c5b19b",
+      "origin": "Extracted from original fotos t2 out 2026.zip",
+      "classification": "assets/site-photos/browsable"
+    },
+    {
+      "path": "assets/site-photos/browsable/sala e cozinha c vista terraço.jpeg",
+      "source_filename": "sala e cozinha c vista terraço.jpeg",
+      "bytes": 296092,
+      "sha256": "acee4ae3c45f212f593f4c12d1b891401bca44ddbe7f2a347f38bae42d21c763",
+      "origin": "Extracted from original fotos t2 out 2026.zip",
+      "classification": "assets/site-photos/browsable"
+    },
+    {
+      "path": "assets/site-photos/browsable/sala.jpeg",
+      "source_filename": "sala.jpeg",
+      "bytes": 310432,
+      "sha256": "36b6054c5a43b9b5ce9fd02216578cc6f9bc3a1c64f00dc2f29080e4d0f3274a",
+      "origin": "Extracted from original fotos t2 out 2026.zip",
+      "classification": "assets/site-photos/browsable"
+    },
+    {
+      "path": "assets/site-photos/browsable/sala1.jpeg",
+      "source_filename": "sala1.jpeg",
+      "bytes": 260546,
+      "sha256": "295de159109cacc95fbe1add599acd933b36e799ef839dbfd30b6a8ab6f353a9",
+      "origin": "Extracted from original fotos t2 out 2026.zip",
+      "classification": "assets/site-photos/browsable"
+    },
+    {
+      "path": "assets/site-photos/browsable/sala2.jpeg",
+      "source_filename": "sala2.jpeg",
+      "bytes": 288852,
+      "sha256": "058c86f9b5e9f5932f7b1078562805586ef852bfedccd6af45ad086593b04fee",
+      "origin": "Extracted from original fotos t2 out 2026.zip",
+      "classification": "assets/site-photos/browsable"
+    },
+    {
+      "path": "assets/site-photos/browsable/sala3 com vista terraço.jpeg",
+      "source_filename": "sala3 com vista terraço.jpeg",
+      "bytes": 301203,
+      "sha256": "9bc51369229ec3147dbe37b71860eeb8063773602266b2f6e36f8654914642b4",
+      "origin": "Extracted from original fotos t2 out 2026.zip",
+      "classification": "assets/site-photos/browsable"
+    },
+    {
+      "path": "assets/site-photos/browsable/sala4.jpeg",
+      "source_filename": "sala4.jpeg",
+      "bytes": 197009,
+      "sha256": "d62c204ec9cd8ab15f9cf6a63ed790f6ee46b28eef3b2e8f1e6709f7d413e99b",
+      "origin": "Extracted from original fotos t2 out 2026.zip",
+      "classification": "assets/site-photos/browsable"
+    },
+    {
+      "path": "assets/site-photos/browsable/terraço.jpeg",
+      "source_filename": "terraço.jpeg",
+      "bytes": 275870,
+      "sha256": "164bb3e6082b63e4d498324b4be39b032f670a36e824cddf18a0af8e866b7490",
+      "origin": "Extracted from original fotos t2 out 2026.zip",
+      "classification": "assets/site-photos/browsable"
+    },
+    {
+      "path": "assets/site-photos/browsable/terraço1.jpeg",
+      "source_filename": "terraço1.jpeg",
+      "bytes": 304467,
+      "sha256": "4403360a79162886bc1a081192bf5fdce1037b3422efecc046dc1f0d221bbe83",
+      "origin": "Extracted from original fotos t2 out 2026.zip",
+      "classification": "assets/site-photos/browsable"
+    },
+    {
+      "path": "assets/site-photos/browsable/terraço2.jpeg",
+      "source_filename": "terraço2.jpeg",
+      "bytes": 361763,
+      "sha256": "7c7700f6443ca0fb66d2b839c00c26f66328a37c7a3593642f3bd21ed86833c8",
+      "origin": "Extracted from original fotos t2 out 2026.zip",
+      "classification": "assets/site-photos/browsable"
+    },
+    {
+      "path": "assets/site-photos/browsable/terraço3.jpeg",
+      "source_filename": "terraço3.jpeg",
+      "bytes": 288529,
+      "sha256": "919abcb134fa3fe9aa1d9915cf618f5a3aa2e85fa6f19191ec4a33336785f43c",
+      "origin": "Extracted from original fotos t2 out 2026.zip",
+      "classification": "assets/site-photos/browsable"
+    },
+    {
+      "path": "assets/site-photos/browsable/terraço4.jpeg",
+      "source_filename": "terraço4.jpeg",
+      "bytes": 245989,
+      "sha256": "b8aced79288e39f9467edea335eb79ca7e8f9ddb5c70b0b556d744bbc820d212",
+      "origin": "Extracted from original fotos t2 out 2026.zip",
+      "classification": "assets/site-photos/browsable"
+    },
+    {
+      "path": "assets/site-photos/browsable/terraço5.jpeg",
+      "source_filename": "terraço5.jpeg",
+      "bytes": 290959,
+      "sha256": "be22b73d99db7bf359ac53aac09365b98a4862996c7adb1e7ba726fc6d54afd6",
+      "origin": "Extracted from original fotos t2 out 2026.zip",
+      "classification": "assets/site-photos/browsable"
+    },
+    {
+      "path": "assets/site-photos/browsable/terraço6.jpeg",
+      "source_filename": "terraço6.jpeg",
+      "bytes": 251563,
+      "sha256": "d8c57cc2c1abed81e32422fe3070a1272d7c96b9cb725f1737c593714ac326ba",
+      "origin": "Extracted from original fotos t2 out 2026.zip",
+      "classification": "assets/site-photos/browsable"
+    },
+    {
+      "path": "assets/site-photos/browsable/terraço7.jpeg",
+      "source_filename": "terraço7.jpeg",
+      "bytes": 306341,
+      "sha256": "500d627a7701654598f7abb1190f0ab86407979ffcafaa4c196a5e1ea3368e6b",
+      "origin": "Extracted from original fotos t2 out 2026.zip",
+      "classification": "assets/site-photos/browsable"
+    },
+    {
+      "path": "assets/site-photos/originals/fotos t2 out 2026.zip",
+      "source_filename": "fotos t2 out 2026.zip",
+      "bytes": 9206276,
+      "sha256": "70bc0d7c2a2b39eba982a584f0a51b8bc36528b9d61b95470c82d5bb8dbfef50",
+      "origin": "ChatGPT Library (retrieved 2026-10-19)",
+      "classification": "assets/site-photos/originals"
+    }
+  ]
+}

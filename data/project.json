@@ -1,0 +1,128 @@
+{
+  "project": "CASA PALMA / DUPLEX",
+  "snapshot_date": "2026-10-19",
+  "property": {
+    "type": "T2 duplex",
+    "unit": "Fração L",
+    "area": "Alvalade, Lisboa (identificação em cadernos)",
+    "site_reference": "https://casa-palma.diogocpalma.chatgpt.site"
+  },
+  "confidence_terms": {
+    "confirmed_client_intent": "Pedido ou especificação expressa do utilizador; pode depender de compatibilização técnica",
+    "approved_design_direction": "Aprovado como linguagem estética; não é aprovação de execução",
+    "working_assumption": "Hipótese operacional; não constitui medição ou cotagem validada",
+    "pending_validation": "Pendente de CAD, arquiteto, promotor ou compatibilização"
+  },
+  "facts": [
+    {
+      "id": "F01",
+      "item": "Conceito natural sereno",
+      "value": "Marfim, madeira quente, areia/taupe; apontamentos sálvia e metais discretos",
+      "status": "approved_design_direction"
+    },
+    {
+      "id": "F02",
+      "item": "Ilha cozinha",
+      "value": {
+        "width_m": 1.2,
+        "depth_m": 0.6,
+        "hob": true,
+        "downdraft_vent_to_exterior": true
+      },
+      "status": "confirmed_client_intent",
+      "validation": "Folgas, infraestruturas e equipamentos"
+    },
+    {
+      "id": "F03",
+      "item": "Terraço principal",
+      "value": {
+        "shape": "L",
+        "approximate_area_m2": 30
+      },
+      "status": "working_assumption",
+      "validation": "Contorno e cotas CAD"
+    },
+    {
+      "id": "F04",
+      "item": "Piscina",
+      "value": {
+        "length_m": 3.0,
+        "width_m": 2.0,
+        "depth_range_m": [
+          0.7,
+          0.75
+        ],
+        "finish": "grés porcelânico limestone bege/areia"
+      },
+      "status": "confirmed_client_intent",
+      "validation": "Estrutura, localização, equipamento, impermeabilização e aprovação"
+    },
+    {
+      "id": "F05",
+      "item": "Altura piso 0",
+      "value": {
+        "approximate_m": 2.5
+      },
+      "status": "working_assumption"
+    },
+    {
+      "id": "F06",
+      "item": "Alturas piso 1",
+      "value": {
+        "side_approximate_m": 2.0,
+        "center_approximate_m": 3.0,
+        "central_false_ceiling_band": true
+      },
+      "status": "working_assumption"
+    },
+    {
+      "id": "F07",
+      "item": "Corredor piso 0",
+      "value": {
+        "requested_clear_width_m": 1.11
+      },
+      "status": "confirmed_client_intent",
+      "validation": "Medir largura livre na planta final"
+    },
+    {
+      "id": "F08",
+      "item": "Escadas",
+      "value": {
+        "configuration": "reta desde a entrada",
+        "guard": "vidro só no lado aberto para hall; parede no lado oposto"
+      },
+      "status": "confirmed_client_intent",
+      "validation": "Conferir geometria CAD e normas aplicáveis"
+    },
+    {
+      "id": "F09",
+      "item": "Hall piso 0",
+      "value": "Roupeiros em L e arrumação sob a escada",
+      "status": "confirmed_client_intent"
+    },
+    {
+      "id": "F10",
+      "item": "Suite principal",
+      "value": "Roupeiro embutido no espaço após a I.S., portas para o quarto",
+      "status": "confirmed_client_intent"
+    },
+    {
+      "id": "F11",
+      "item": "Quarto crianças",
+      "value": "Roupeiro e porta alinhada com roupeiro do corredor",
+      "status": "confirmed_client_intent"
+    },
+    {
+      "id": "F12",
+      "item": "Casas de banho",
+      "value": "Geometria e posições conforme planta final, não segundo imagem ilustrativa",
+      "status": "pending_validation"
+    }
+  ],
+  "pending": [
+    "Verificar cotas CAD e hierarquia de revisões",
+    "Código-fonte da visita web v1.5",
+    "Exportação literal do histórico DUPLEX",
+    "Renders finais e video walkthrough verificados"
+  ]
+}
