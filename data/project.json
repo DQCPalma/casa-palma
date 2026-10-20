@@ -153,5 +153,17 @@
       "status": "2d_reference_only",
       "units": "drawing_units_unvalidated"
     }
+  },
+  "technical_geometry": {
+    "production_file": "model/blender/Casa_Palma_3D_Production.blend",
+    "floor_data": "model/production/floor_geometry.json",
+    "scale_m_per_drawing_unit": 1,
+    "scale_status": "calibrated_digital_model_not_as_built_certification",
+    "dimensions_checked": 35,
+    "closed_wall_footprints": 10,
+    "open_topology_branches": 54,
+    "height_status": "working_assumption_F05_F06",
+    "vertical_floor_registration": "pending_validation",
+    "report": "docs/PRODUCTION_2026-10-20.md"
   }
 }

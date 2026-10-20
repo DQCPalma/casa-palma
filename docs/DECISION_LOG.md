@@ -31,3 +31,14 @@
 | Vãos e exterior | Pedido histórico de janelas da sala ao chão e três degraus exteriores | Verificar por vão e em corte; não substituir observações de obra |
 | Entregas históricas | 10 JPGs 3840×2160, PDF 12 páginas, vídeo 40 s / 960×540 / 12 fps | Estudos recuperados, não apresentação premium final |
 | Privacidade | GitHub privado; Sites histórico reporta público | Divergência registada; nenhuma publicação ou alteração de audiência nesta sessão |
+
+
+## 20-10-2026 — primeira produção via Blender MCP
+
+| Tema | Fundamento / ação | Estado |
+|---|---|---|
+| Escala CAD | 35 distâncias projetadas conferidas; DIMLFAC=1; cota 1.110010708 coerente com nominal 1.11 m | Adotar 1 unidade=1m na cópia de modelação; não certifica obra |
+| Pisos | Rotação −22.8276632962846° e separação sem cruzamento de trajetórias; identificação por quartos/hall e sala/cozinha | P0=370, P1=251 trajetórias; deslocamentos só de apresentação |
+| Contornos de paredes | Dez contornos fechados de `_PAREDES`; 54 ramos abertos conservados para revisão | Reconstrução parcial, sem fechar lacunas automaticamente |
+| Alturas de estudo | Modificadores reversíveis P0=2.50m e P1=2.00m, provenientes de F05/F06 | Continuam hipóteses; não confirmam cobertura, altura entre pisos ou execução |
+| Originais | Nova produção e cenas adicionais; pontos das 11 curvas originais verificados | Originais preservados; master e referência não sobrescritos |

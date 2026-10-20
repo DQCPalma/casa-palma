@@ -1,5 +1,16 @@
 # Estado atual — 20 outubro 2026
 
+## Produção ligada ao Blender MCP
+
+- `Casa_Palma_3D_Production.blend` criado, preservando os originais.
+- Duas plantas orientadas e separadas: 370 trajetórias P0, 251 P1; 35 cotas.
+- Escala de modelação calibrada: 1 unidade CAD = 1 m; não é aprovação as-built.
+- Primeiros dez volumes de contornos CAD fechados; alturas F05/F06 ainda hipotéticas.
+- 54 ramos abertos por rever; alinhamento vertical, vãos e cobertura pendentes.
+- Plantas e volumes parciais renderizados e inspecionados; relatório `PRODUCTION_2026-10-20.md`.
+
+## Recuperação anterior
+
 - Fonte original v1.6 e sete versões Git recuperadas: `apps/legacy-site/` e `history/source/site-history.bundle`.
 - DXF integral arquivado; manifesto de 72 assets verificado.
 - Master Blender preservado (98.297 objetos); referência 2D leve criada e reaberta (11 objetos).

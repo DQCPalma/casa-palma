@@ -1,0 +1,81 @@
+{
+  "file": "E:\\OneDrive\\GD1\\Casa Alvalade\\DUPLEX\\casa-palma\\model\\blender\\Casa_Palma_3D_Production.blend",
+  "source_scene_unchanged": true,
+  "plan_objects": 94,
+  "study_objects": 33,
+  "dimensions_checked": 35,
+  "closed_solids": [
+    {
+      "id": "P0_WALL_01",
+      "area_m2": 0.28949299999999994,
+      "volume_m3": 0.7237328630674256,
+      "expected_m3": 0.7237324999999999,
+      "manifold": true
+    },
+    {
+      "id": "P0_WALL_02",
+      "area_m2": 0.15009999999999996,
+      "volume_m3": 0.3752500412463179,
+      "expected_m3": 0.37524999999999986,
+      "manifold": true
+    },
+    {
+      "id": "P0_WALL_04",
+      "area_m2": 0.15021299999999993,
+      "volume_m3": 0.37553244778393924,
+      "expected_m3": 0.3755324999999998,
+      "manifold": true
+    },
+    {
+      "id": "P0_WALL_05",
+      "area_m2": 0.15010000000000018,
+      "volume_m3": 0.37525008296981344,
+      "expected_m3": 0.3752500000000004,
+      "manifold": true
+    },
+    {
+      "id": "P0_WALL_06",
+      "area_m2": 1.9978999999999942,
+      "volume_m3": 4.99474956242004,
+      "expected_m3": 4.994749999999986,
+      "manifold": true
+    },
+    {
+      "id": "P0_WALL_07",
+      "area_m2": 0.8527499999999997,
+      "volume_m3": 2.131870949696888,
+      "expected_m3": 2.131874999999999,
+      "manifold": true
+    },
+    {
+      "id": "P1_WALL_00",
+      "area_m2": 0.9906000000000001,
+      "volume_m3": 1.981194989013602,
+      "expected_m3": 1.9812000000000003,
+      "manifold": true
+    },
+    {
+      "id": "P1_WALL_01",
+      "area_m2": 0.25380000000000014,
+      "volume_m3": 0.5075990664005303,
+      "expected_m3": 0.5076000000000003,
+      "manifold": true
+    },
+    {
+      "id": "P1_WALL_02",
+      "area_m2": 0.062499999999999944,
+      "volume_m3": 0.12500000000000008,
+      "expected_m3": 0.12499999999999989,
+      "manifold": true
+    },
+    {
+      "id": "P1_WALL_03",
+      "area_m2": 0.062499999999999944,
+      "volume_m3": 0.125,
+      "expected_m3": 0.12499999999999989,
+      "manifold": true
+    }
+  ],
+  "scope": "Footprint and numerical checks only. Heights provisional; not complete architecture.",
+  "blender_version": "5.2.3 LTS Release Candidate"
+}

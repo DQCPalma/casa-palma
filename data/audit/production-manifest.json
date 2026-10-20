@@ -1,0 +1,31 @@
+{
+  "date": "2026-10-20",
+  "status": "partial_cad_reconstruction_heights_provisional",
+  "files": [
+    {
+      "path": "model/blender/Casa_Palma_3D_Production.blend",
+      "bytes": 234412,
+      "sha256": "23eb22a085cba72f8d8e753817df6356fcda82d65fd7c58df0356cfcd7dc9026"
+    },
+    {
+      "path": "model/production/closed-wall-study.png",
+      "bytes": 1924822,
+      "sha256": "94bf7b3f5731536de9c2aaf0b644ff534767c9443b27177a33c0beb9bd3051d7"
+    },
+    {
+      "path": "model/production/floor-plans.png",
+      "bytes": 1861480,
+      "sha256": "77a4e743cb0f0add5a8ba8b8ba610ce0693d28bb2198d06022418b7c36369867"
+    },
+    {
+      "path": "model/production/floor_geometry.json",
+      "bytes": 774712,
+      "sha256": "ceba4b6ac44193fc29278c9526d81ad86f9d386197e6cfefccc5ef71ca619203"
+    },
+    {
+      "path": "data/audit/production-verification.json",
+      "bytes": 2267,
+      "sha256": "6369d7120f59e92a27ff966f5b5f31ccd2642b2da70e9c4e8d4a40c4ed0b95cb"
+    }
+  ]
+}
