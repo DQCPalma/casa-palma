@@ -1,0 +1,121 @@
+{
+  "passed": true,
+  "checks": [
+    "source_sha256",
+    "valid_wall_unions",
+    "all_components_have_provenance",
+    "13_window_symbols_unobstructed",
+    "5_door_clearances_preserved",
+    "old_footprints_retained",
+    "over_99_percent_selected_wall_line_coverage",
+    "triangulation_exact_area"
+  ],
+  "counts": {
+    "wall": 18,
+    "facade_post": 5,
+    "door_leaf": 6,
+    "sanitary_envelope": 6,
+    "wardrobe_envelope": 2,
+    "opening_proxy": 13,
+    "slab": 2,
+    "terrace": 1,
+    "stair_tread": 14
+  },
+  "issues": [
+    {
+      "id": "Q01",
+      "floor": "P0",
+      "xy": [
+        10.4,
+        -0.5
+      ],
+      "text": "Escada: degraus CAD parciais; continuidade e espelhos por resolver"
+    },
+    {
+      "id": "Q02",
+      "floor": "P0",
+      "xy": [
+        6.3,
+        -1.6
+      ],
+      "text": "Hall em L / arrumação sob escada: intenção ainda não compatibilizada"
+    },
+    {
+      "id": "Q03",
+      "floor": "P0",
+      "xy": [
+        5.2,
+        3.35
+      ],
+      "text": "Fachada: peitoris, vergas, caixilhos e alturas dos vãos por medir"
+    },
+    {
+      "id": "Q04",
+      "floor": "P1",
+      "xy": [
+        -1.4,
+        0
+      ],
+      "text": "Escada e vazio de laje: alinhamento entre pisos provisório"
+    },
+    {
+      "id": "Q05",
+      "floor": "P1",
+      "xy": [
+        -5.8,
+        0.5
+      ],
+      "text": "Cobertura 2–3 m: direção da cumeeira e apoios não validados"
+    },
+    {
+      "id": "Q06",
+      "floor": "P1",
+      "xy": [
+        -7.5,
+        -6
+      ],
+      "text": "Terraço: contorno aberto interpretado; soleiras e guardas pendentes"
+    },
+    {
+      "id": "Q07",
+      "floor": "P1",
+      "xy": [
+        -9,
+        1
+      ],
+      "text": "Cozinha / escritório / jantar: CAD 2D preservado; volumes por compatibilizar"
+    },
+    {
+      "id": "Q08",
+      "floor": "P1",
+      "xy": [
+        -5,
+        -2.7
+      ],
+      "text": "Acesso ao terraço: vãos preservados; degraus, cotas e vergas pendentes"
+    }
+  ],
+  "coverage": {
+    "P0": {
+      "source_wall_length_m": 76.38556893131297,
+      "covered_length_m": 76.34856893128116,
+      "coverage_ratio": 0.9995156153112497,
+      "previous_coverage_ratio": 0.6446256137045143,
+      "footprint_area_m2": 6.789758570996493,
+      "previous_area_m2": 3.5905559999999968,
+      "candidate_pairs": 68,
+      "outside_scope_length_m": 47.67399847262769
+    },
+    "P1": {
+      "source_wall_length_m": 44.8388694856698,
+      "covered_length_m": 44.59705668715264,
+      "coverage_ratio": 0.9946070719157083,
+      "previous_coverage_ratio": 0.41532782236438065,
+      "footprint_area_m2": 4.711644377795801,
+      "previous_area_m2": 1.3694000000000002,
+      "candidate_pairs": 21,
+      "outside_scope_length_m": 0.0
+    }
+  },
+  "precision_grid_m": 1e-05
+}

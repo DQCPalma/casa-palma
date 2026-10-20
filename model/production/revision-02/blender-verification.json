@@ -1,0 +1,471 @@
+[
+  {
+    "id": "P0_W01",
+    "nonmanifold_edges": 0,
+    "volume_m3": 7.458708084761169,
+    "expected_volume_m3": 7.4587069982500065,
+    "error_m3": 1.0865111628177715e-06
+  },
+  {
+    "id": "P0_W02",
+    "nonmanifold_edges": 0,
+    "volume_m3": 2.1318759725988223,
+    "expected_volume_m3": 2.131874999999999,
+    "error_m3": 9.725988232567317e-07
+  },
+  {
+    "id": "P0_W03",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.20149657434533452,
+    "expected_volume_m3": 0.2014967499999998,
+    "error_m3": 1.756546652853519e-07
+  },
+  {
+    "id": "P0_W04",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.7237326008069543,
+    "expected_volume_m3": 0.7237324999999999,
+    "error_m3": 1.0080695445058296e-07
+  },
+  {
+    "id": "P0_W05",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.33750323032393226,
+    "expected_volume_m3": 0.33750324975,
+    "error_m3": 1.9426067754402254e-08
+  },
+  {
+    "id": "P0_W06",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.37553280541203526,
+    "expected_volume_m3": 0.37553250000000005,
+    "error_m3": 3.054120352175005e-07
+  },
+  {
+    "id": "P0_W07",
+    "nonmanifold_edges": 0,
+    "volume_m3": 4.994744501054462,
+    "expected_volume_m3": 4.9947499999999865,
+    "error_m3": 5.498945524706755e-06
+  },
+  {
+    "id": "P0_W08",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.37525004124631733,
+    "expected_volume_m3": 0.3752500000000006,
+    "error_m3": 4.124631675095358e-08
+  },
+  {
+    "id": "P0_W09",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.37553229281201084,
+    "expected_volume_m3": 0.3755324999999998,
+    "error_m3": 2.0718798898755608e-07
+  },
+  {
+    "id": "DOOR_LEAF_8CD5CB",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.0719999294281024,
+    "expected_volume_m3": 0.07200000000000166,
+    "error_m3": 7.057189925496754e-08
+  },
+  {
+    "id": "DOOR_LEAF_9FA184C2",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.06399994111060892,
+    "expected_volume_m3": 0.06400000000000006,
+    "error_m3": 5.8889391141292435e-08
+  },
+  {
+    "id": "DOOR_LEAF_9FA184D6",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.06799972486498965,
+    "expected_volume_m3": 0.06800000000000007,
+    "error_m3": 2.751350104274186e-07
+  },
+  {
+    "id": "DOOR_LEAF_9FA184D9",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.06799972486498965,
+    "expected_volume_m3": 0.06800000000000003,
+    "error_m3": 2.7513501038578525e-07
+  },
+  {
+    "id": "DOOR_LEAF_9FA184E2",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.07999993324278876,
+    "expected_volume_m3": 0.07999999999999828,
+    "error_m3": 6.675720952420416e-08
+  },
+  {
+    "id": "BASIN_ENVELOPE_9FB35095",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.036321056915165295,
+    "expected_volume_m3": 0.03632103876000005,
+    "error_m3": 1.815516524616978e-08
+  },
+  {
+    "id": "BASIN_ENVELOPE_9FB35130",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.036321040987734025,
+    "expected_volume_m3": 0.03632103876000001,
+    "error_m3": 2.227734018089844e-09
+  },
+  {
+    "id": "SHOWER_TRAY_9FB35084",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.10499999765306711,
+    "expected_volume_m3": 0.10500000000000001,
+    "error_m3": 2.346932898023013e-09
+  },
+  {
+    "id": "SHOWER_TRAY_9FB35168",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.06015744270040502,
+    "expected_volume_m3": 0.060157440000000006,
+    "error_m3": 2.70040501071378e-09
+  },
+  {
+    "id": "P0_WARDROBE_BEDROOM",
+    "nonmanifold_edges": 0,
+    "volume_m3": 3.236306892332048,
+    "expected_volume_m3": 3.236307,
+    "error_m3": 1.0766795188743572e-07
+  },
+  {
+    "id": "P0_WARDROBE_HALL",
+    "nonmanifold_edges": 0,
+    "volume_m3": 2.988388333041657,
+    "expected_volume_m3": 2.9883899999999968,
+    "error_m3": 1.6669583398076782e-06
+  },
+  {
+    "id": "P0_V01",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.2080007953634322,
+    "expected_volume_m3": 0.20800100000000107,
+    "error_m3": 2.0463656888458637e-07
+  },
+  {
+    "id": "P0_V02",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.07149994707106089,
+    "expected_volume_m3": 0.07150000000000037,
+    "error_m3": 5.292893948127819e-08
+  },
+  {
+    "id": "P0_V03",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.14699988651273088,
+    "expected_volume_m3": 0.14700000000000085,
+    "error_m3": 1.1348726997040259e-07
+  },
+  {
+    "id": "P0_V04",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.14599986457824343,
+    "expected_volume_m3": 0.14600000000000077,
+    "error_m3": 1.354217573357186e-07
+  },
+  {
+    "id": "P0_V05",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.14899988269803544,
+    "expected_volume_m3": 0.14900000000000072,
+    "error_m3": 1.1730196528003667e-07
+  },
+  {
+    "id": "P0_SLAB",
+    "nonmanifold_edges": 0,
+    "volume_m3": 11.542229899995167,
+    "expected_volume_m3": 11.54223,
+    "error_m3": 1.0000483285921291e-07
+  },
+  {
+    "id": "P0_TREAD_9FB35E58",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.01599959913887971,
+    "expected_volume_m3": 0.015999600000000006,
+    "error_m3": 8.611202965969067e-10
+  },
+  {
+    "id": "P0_TREAD_9FB35E57",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.016000199953722934,
+    "expected_volume_m3": 0.016000199999999996,
+    "error_m3": 4.6277062043520445e-11
+  },
+  {
+    "id": "P0_TREAD_9FB35E56",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.016000184058952982,
+    "expected_volume_m3": 0.016000199999999996,
+    "error_m3": 1.594104701366228e-08
+  },
+  {
+    "id": "P0_TREAD_9FB35E55",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.01600018540005621,
+    "expected_volume_m3": 0.0160002,
+    "error_m3": 1.4599943788662362e-08
+  },
+  {
+    "id": "P1_W01",
+    "nonmanifold_edges": 0,
+    "volume_m3": 1.6562698923873995,
+    "expected_volume_m3": 1.6562700000000021,
+    "error_m3": 1.0761260260672145e-07
+  },
+  {
+    "id": "P1_W02",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.18000008583067073,
+    "expected_volume_m3": 0.17999999999999952,
+    "error_m3": 8.58306712092638e-08
+  },
+  {
+    "id": "P1_W03",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.5075999950408918,
+    "expected_volume_m3": 0.5076000000000003,
+    "error_m3": 4.959108457214256e-09
+  },
+  {
+    "id": "P1_W04",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.8340270338055689,
+    "expected_volume_m3": 0.8340278000000009,
+    "error_m3": 7.661944320114245e-07
+  },
+  {
+    "id": "P1_W05",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.7349998259544464,
+    "expected_volume_m3": 0.7349999999999997,
+    "error_m3": 1.7404555330280402e-07
+  },
+  {
+    "id": "P1_W06",
+    "nonmanifold_edges": 0,
+    "volume_m3": 3.2792114874584968,
+    "expected_volume_m3": 3.2792143036000034,
+    "error_m3": 2.8161415066563222e-06
+  },
+  {
+    "id": "P1_W07",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.125,
+    "expected_volume_m3": 0.12499999999999989,
+    "error_m3": 1.1102230246251565e-16
+  },
+  {
+    "id": "P1_W08",
+    "nonmanifold_edges": 0,
+    "volume_m3": 1.9811996410369939,
+    "expected_volume_m3": 1.9812000000000003,
+    "error_m3": 3.589630064304572e-07
+  },
+  {
+    "id": "P1_W09",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.125,
+    "expected_volume_m3": 0.12499999999999989,
+    "error_m3": 1.1102230246251565e-16
+  },
+  {
+    "id": "P1_FACADE_POST_9FB35684",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.15299987983689778,
+    "expected_volume_m3": 0.15300000000000008,
+    "error_m3": 1.2016310230178462e-07
+  },
+  {
+    "id": "P1_FACADE_POST_9FB3568A",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.13800009918213607,
+    "expected_volume_m3": 0.13799999999999985,
+    "error_m3": 9.918213622617245e-08
+  },
+  {
+    "id": "P1_FACADE_POST_9FB3568C",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.15600009346007948,
+    "expected_volume_m3": 0.156,
+    "error_m3": 9.346007948107804e-08
+  },
+  {
+    "id": "P1_FACADE_POST_9FB356A1",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.14700002479548863,
+    "expected_volume_m3": 0.14700000000000008,
+    "error_m3": 2.479548855127689e-08
+  },
+  {
+    "id": "P1_FACADE_POST_9FB35964",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.14399998283386162,
+    "expected_volume_m3": 0.14400000000000013,
+    "error_m3": 1.716613851066029e-08
+  },
+  {
+    "id": "DOOR_LEAF_9FB356BB",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.06399991607668198,
+    "expected_volume_m3": 0.06399999999999975,
+    "error_m3": 8.392331776740924e-08
+  },
+  {
+    "id": "BASIN_ENVELOPE_9FB3558D",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.036321897673731784,
+    "expected_volume_m3": 0.036321868499999875,
+    "error_m3": 2.9173731909415412e-08
+  },
+  {
+    "id": "SHOWER_TRAY_9FB355C7",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.05323456053012468,
+    "expected_volume_m3": 0.05323457999999995,
+    "error_m3": 1.946987526757482e-08
+  },
+  {
+    "id": "P1_V06",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.2165998300552019,
+    "expected_volume_m3": 0.21659999999999927,
+    "error_m3": 1.6994479737353352e-07
+  },
+  {
+    "id": "P1_V07",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.15649985647200992,
+    "expected_volume_m3": 0.15649999999999945,
+    "error_m3": 1.4352798952121937e-07
+  },
+  {
+    "id": "P1_V08",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.3779996366500882,
+    "expected_volume_m3": 0.378000000000002,
+    "error_m3": 3.633499138233631e-07
+  },
+  {
+    "id": "P1_V09",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.1115004203319363,
+    "expected_volume_m3": 0.11149999999999959,
+    "error_m3": 4.203319367152014e-07
+  },
+  {
+    "id": "P1_V10",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.10000038743021349,
+    "expected_volume_m3": 0.10000000000000053,
+    "error_m3": 3.87430212953066e-07
+  },
+  {
+    "id": "P1_V11",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.15850060844422886,
+    "expected_volume_m3": 0.15849999999999945,
+    "error_m3": 6.08444229416305e-07
+  },
+  {
+    "id": "P1_V12",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.17699982929229918,
+    "expected_volume_m3": 0.177000000000001,
+    "error_m3": 1.707077018076042e-07
+  },
+  {
+    "id": "P1_V13",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.17699982929229918,
+    "expected_volume_m3": 0.177000000000001,
+    "error_m3": 1.707077018076042e-07
+  },
+  {
+    "id": "P1_SLAB_WITH_STAIR_VOID",
+    "nonmanifold_edges": 0,
+    "volume_m3": 19.511986770250648,
+    "expected_volume_m3": 19.511985893999995,
+    "error_m3": 8.762506524817582e-07
+  },
+  {
+    "id": "P1_TERRACE_ENVELOPE",
+    "nonmanifold_edges": 0,
+    "volume_m3": 4.111847493945085,
+    "expected_volume_m3": 4.11184725,
+    "error_m3": 2.4394508457703523e-07
+  },
+  {
+    "id": "P1_TREAD_9FB35E43",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.016000185012638328,
+    "expected_volume_m3": 0.016000199999999996,
+    "error_m3": 1.498736166768988e-08
+  },
+  {
+    "id": "P1_TREAD_9FB35E42",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.016000185012638342,
+    "expected_volume_m3": 0.016000200000000003,
+    "error_m3": 1.4987361660750986e-08
+  },
+  {
+    "id": "P1_TREAD_9FB35E41",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.015999585986493897,
+    "expected_volume_m3": 0.0159996,
+    "error_m3": 1.4013506102056317e-08
+  },
+  {
+    "id": "P1_TREAD_9FB35E40",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.016000185012638213,
+    "expected_volume_m3": 0.0160002,
+    "error_m3": 1.4987361785651077e-08
+  },
+  {
+    "id": "P1_TREAD_9FB35E3F",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.01600018545967266,
+    "expected_volume_m3": 0.016000199999999996,
+    "error_m3": 1.4540327334527925e-08
+  },
+  {
+    "id": "P1_TREAD_9FB35E3E",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.016000185012638314,
+    "expected_volume_m3": 0.016000199999999996,
+    "error_m3": 1.4987361681567668e-08
+  },
+  {
+    "id": "P1_TREAD_9FB35E3D",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.015999600092530115,
+    "expected_volume_m3": 0.0159996,
+    "error_m3": 9.253011551413337e-11
+  },
+  {
+    "id": "P1_TREAD_9FB35E3C",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.01599960009253013,
+    "expected_volume_m3": 0.0159996,
+    "error_m3": 9.253012939192118e-11
+  },
+  {
+    "id": "P1_TREAD_9FB35E3B",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.01600020090740911,
+    "expected_volume_m3": 0.016000200000000003,
+    "error_m3": 9.074091061878065e-10
+  },
+  {
+    "id": "P1_TREAD_9FB35E3A",
+    "nonmanifold_edges": 0,
+    "volume_m3": 0.01600020090740919,
+    "expected_volume_m3": 0.016000199999999996,
+    "error_m3": 9.074091929239803e-10
+  }
+]

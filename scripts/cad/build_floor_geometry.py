@@ -1,4 +1,6 @@
-"""Separate CAD floors and extract only closed wall footprints; preserve provenance."""
+"""Historical baseline and oriented floor data. For full face-pair interpretation run
+reconstruct_architecture.py afterwards; closed footprints here are NOT completion.
+"""
 import hashlib, json, math
 from pathlib import Path
 import ezdxf
