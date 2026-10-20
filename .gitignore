@@ -22,3 +22,9 @@ exports/
 __pycache__/
 *.pyc
 .cache/
+
+# Historical Site source includes its original tracked static distribution.
+!apps/legacy-site/dist/
+!apps/legacy-site/dist/**
+*.blend1
+*.blend2

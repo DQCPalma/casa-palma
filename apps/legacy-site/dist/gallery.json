@@ -1,0 +1,38 @@
+[
+  {
+    "src": "images/entrada.png",
+    "title": "Entrada & escada"
+  },
+  {
+    "src": "images/sala.png",
+    "title": "Sala & refeições"
+  },
+  {
+    "src": "images/cozinha.png",
+    "title": "Cozinha"
+  },
+  {
+    "src": "images/casal.png",
+    "title": "Suíte do casal"
+  },
+  {
+    "src": "images/criancas.png",
+    "title": "Quarto das crianças"
+  },
+  {
+    "src": "images/is-casal.png",
+    "title": "I.S. do casal"
+  },
+  {
+    "src": "images/is-criancas.png",
+    "title": "I.S. das crianças"
+  },
+  {
+    "src": "images/is-social.png",
+    "title": "I.S. do piso superior"
+  },
+  {
+    "src": "images/terraco.png",
+    "title": "Terraço & piscina"
+  }
+]

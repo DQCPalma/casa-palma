@@ -14,3 +14,7 @@
 *.jpeg binary
 *.zip binary
 *.dxf binary
+*.blend binary
+*.bundle binary
+# Preserve recovered source bytes exactly, including original line endings.
+apps/legacy-site/** -text
