@@ -1,0 +1,76 @@
+{
+  "date": "2026-10-21",
+  "status": "CAD_wall_reconstruction_vertical_hypotheses_unvalidated",
+  "files": [
+    {
+      "path": "model/blender/Casa_Palma_3D_Production_v02.blend",
+      "bytes": 509150,
+      "sha256": "543c87eb334b8fbba13a2513eb39f0b7774283668c992bcd253e80fdbeebdd46"
+    },
+    {
+      "path": "model/production/revision-02/architecture.json",
+      "bytes": 161973,
+      "sha256": "1a17a228968dc710db114e4a9aad486c1088a2fa78a290844fb17255aa30f592"
+    },
+    {
+      "path": "model/production/revision-02/blender-verification.json",
+      "bytes": 12861,
+      "sha256": "a2f5244f37b3db21142b822f4fbfd271cbff0425c8698e4c65ca6ca9b54e88c0"
+    },
+    {
+      "path": "model/production/revision-02/components.json",
+      "bytes": 112642,
+      "sha256": "1a48b3bbc9935bbed2756066f03ddc72270b992efe770b158ac0b2ba6d6f2cf4"
+    },
+    {
+      "path": "model/production/revision-02/duplex.png",
+      "bytes": 2128358,
+      "sha256": "b465a25e7e0e04324606db52bf03244d9ce07097d1cce10ea56852202a1e45fe"
+    },
+    {
+      "path": "model/production/revision-02/geometry-verification.json",
+      "bytes": 2949,
+      "sha256": "f9ed854e36920613eebc8e19c83287e44fc57d5b087fefa80b572c7876e66e52"
+    },
+    {
+      "path": "model/production/revision-02/P0_axonometry.png",
+      "bytes": 2107495,
+      "sha256": "1141d4f5dce410f65e4d6ca8d2f3886920d43c08c4521c01c5b006586a0843d0"
+    },
+    {
+      "path": "model/production/revision-02/P0_comparison.png",
+      "bytes": 126210,
+      "sha256": "a433217379ff6659969f9e11409604cc4e18b405b4a8335d7ea0d821febeb7b4"
+    },
+    {
+      "path": "model/production/revision-02/P0_model_top.png",
+      "bytes": 2067093,
+      "sha256": "d65b0fc92287eb914ebc3f5705d37050b2b4c2498ed7a1b684488361ff3b7664"
+    },
+    {
+      "path": "model/production/revision-02/P1_axonometry.png",
+      "bytes": 2149064,
+      "sha256": "e515d60fe8640d2387b4e73b50481a7e46778ca26207d480c7937c21124facb6"
+    },
+    {
+      "path": "model/production/revision-02/P1_comparison.png",
+      "bytes": 97463,
+      "sha256": "3cf39dbee0458f589bd1992201a4dc3b0b8f2687663548cd41ddf761594a6c0e"
+    },
+    {
+      "path": "model/production/revision-02/P1_model_top.png",
+      "bytes": 2053197,
+      "sha256": "c4636b153ff43921b93224727100a7919625f42cd52c6d5e560c93fa97cd4c9c"
+    },
+    {
+      "path": "model/production/revision-02/roof-hypothesis.png",
+      "bytes": 2060645,
+      "sha256": "5f4e1dce09009f9dec56f7715fb1889229a9523c58d5f64311cb3ac9875a1f23"
+    },
+    {
+      "path": "model/production/revision-02/unresolved-map.png",
+      "bytes": 116433,
+      "sha256": "2ef4229bcbac6f76a35ae7cc491a9ff6c8102594697eb0ec1e8b5621c493f7ec"
+    }
+  ]
+}

@@ -155,6 +155,25 @@
     }
   },
   "technical_geometry": {
+    "production_file": "model/blender/Casa_Palma_3D_Production_v02.blend",
+    "floor_data": "model/production/floor_geometry.json",
+    "scale_m_per_drawing_unit": 1,
+    "scale_status": "calibrated_digital_model_not_as_built_certification",
+    "dimensions_checked": 35,
+    "height_status": "working_assumption_F05_F06",
+    "vertical_floor_registration": "working_assumption_pending_validation",
+    "report": "docs/RECONSTRUCTION_V02.md",
+    "reconstruction_method": "nearest_parallel_faces_closed_footprints_reviewed_junctions",
+    "components": 67,
+    "wall_union_components": 18,
+    "coverage_metric": "selected_PAREDES_line_length_not_apartment_completion",
+    "coverage_ratio": {
+      "P0": 0.9995156153,
+      "P1": 0.9946070719
+    },
+    "unresolved_report": "model/production/revision-02/geometry-verification.json"
+  },
+  "technical_geometry_previous_v01": {
     "production_file": "model/blender/Casa_Palma_3D_Production.blend",
     "floor_data": "model/production/floor_geometry.json",
     "scale_m_per_drawing_unit": 1,

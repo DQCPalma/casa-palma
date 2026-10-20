@@ -19,6 +19,18 @@
 
 **Ao atualizar:** acrescentar nova linha; não eliminar a decisão anterior; identificar fundamento, estado e impacto no modelo.
 
+## 20-10-2026 — reconstrução por faces, revisão 02
+
+| Tema | Fundamento / ação | Estado |
+|---|---|---|
+| Paredes | Substituir dependência exclusiva de contornos fechados por pares de faces e seis encontros L/T revistos | Executado; proveniência por handles e pegadas candidatas; interpretação CAD não certificada |
+| Vãos | Recuperar três INSERTs de janelas, preservar lacunas de portas e 13 símbolos emparelhados | Representação em planta; alturas e tipologias ainda pendentes |
+| Precisão | Grelha de 0,01 mm na cópia derivada elimina microarestas que corrompiam sólidos | Verificado; nenhum original alterado |
+| Integração vertical | Utilizador autoriza geometria provisória reversível; experimentar alinhamento por parede direita e face posterior dos WCs | Hipótese explícita; não estabelece continuidade da escada |
+| Cobertura/lajes/terraço | Criar envelopes separados, com parâmetros e estados de hipótese | Não validados para execução, área ou estrutura |
+| Interiores | Representar apenas dois roupeiros, folhas de porta e envelopes sanitários identificáveis no CAD | Intenções posteriores, hall em L e arrumação sob escada ainda por compatibilizar |
+| Entrega | Nova v02, comparações e métricas de comprimento de linhas, testes geométricos e sólidos | Progresso verificado; não anunciar duplex final nem renders 4K |
+
 ## 20-10-2026 — recuperação local e diagnóstico
 
 | Tema | Decisão / fundamento | Estado e impacto |

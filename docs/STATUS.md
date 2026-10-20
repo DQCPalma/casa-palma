@@ -1,5 +1,15 @@
 # Estado atual — 20 outubro 2026
 
+## Reconstrução revista — v02
+
+- Criado e verificado via Blender MCP `Casa_Palma_3D_Production_v02.blend`.
+- Motor de paredes por faces paralelas, contornos e encontros revistos; três blocos de janelas recuperados.
+- Cobertura das linhas `_PAREDES` no âmbito analisado: P0 99,95%, P1 99,46%; não representa conclusão do apartamento.
+- 67 componentes verificados, 13 representações de vãos, cinco passagens testadas; alturas sempre provisórias.
+- Produzidas comparações CAD, vistas superiores, axonometrias, duplex, cobertura hipotética e mapa de pendências.
+- Escada contínua, alinhamento vertical, vergas/peitoris e compatibilização integral das revisões continuam pendentes.
+- Relatório e reprodução: `RECONSTRUCTION_V02.md`. A primeira produção abaixo permanece como registo histórico.
+
 ## Produção ligada ao Blender MCP
 
 - `Casa_Palma_3D_Production.blend` criado, preservando os originais.
