@@ -1,0 +1,141 @@
+{
+  "source": "E:\\OneDrive\\GD1\\Casa Alvalade\\DUPLEX\\casa-palma\\model\\blender\\Casa_Palma_CAD_Reference.blend",
+  "blender": "5.2.3 LTS Release Candidate",
+  "units": {
+    "system": "NONE",
+    "scale_length": 1.0
+  },
+  "objects": 11,
+  "types": {
+    "CURVE": 11
+  },
+  "collections": [
+    {
+      "name": "CAD_REFERENCE_2D_UNVALIDATED",
+      "objects": 11,
+      "hidden": false
+    },
+    {
+      "name": "Collection",
+      "objects": 0,
+      "hidden": false
+    }
+  ],
+  "viewports": [
+    {
+      "distance": 35.0,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "clip_start": 0.009999999776482582,
+      "clip_end": 1000.0
+    },
+    {
+      "distance": 35.0,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "clip_start": 0.009999999776482582,
+      "clip_end": 1000.0
+    },
+    {
+      "distance": 35.0,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "clip_start": 0.009999999776482582,
+      "clip_end": 1000.0
+    },
+    {
+      "distance": 35.0,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "clip_start": 0.009999999776482582,
+      "clip_end": 1000.0
+    },
+    {
+      "distance": 35.0,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "clip_start": 0.009999999776482582,
+      "clip_end": 1000.0
+    },
+    {
+      "distance": 35.0,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "clip_start": 0.009999999776482582,
+      "clip_end": 1000.0
+    },
+    {
+      "distance": 35.0,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "clip_start": 0.009999999776482582,
+      "clip_end": 1000.0
+    },
+    {
+      "distance": 35.0,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "clip_start": 0.009999999776482582,
+      "clip_end": 1000.0
+    },
+    {
+      "distance": 35.0,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "clip_start": 0.009999999776482582,
+      "clip_end": 1000.0
+    },
+    {
+      "distance": 35.0,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "clip_start": 0.009999999776482582,
+      "clip_end": 1000.0
+    }
+  ],
+  "bounds": {
+    "min": [
+      -11.371792793273926,
+      -12.75643253326416,
+      0.0
+    ],
+    "max": [
+      11.248940467834473,
+      8.9662446975708,
+      0.0
+    ]
+  },
+  "collection_bounds": {},
+  "sample_items": [],
+  "scope": "All data objects, including hidden block definitions; bounds are not evaluated visible-scene bounds."
+}

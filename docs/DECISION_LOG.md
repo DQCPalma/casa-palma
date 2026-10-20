@@ -18,3 +18,16 @@
 | 20-10-2026 | Base técnica CAD para Blender | Usar o DWG arquivado e o novo diagnóstico DXF como base de análise; validar unidades e geometria por piso **antes** de reconstruir o 3D. | **Análise integrada; DXF integral e 3D ainda pendentes** |
 
 **Ao atualizar:** acrescentar nova linha; não eliminar a decisão anterior; identificar fundamento, estado e impacto no modelo.
+
+## 20-10-2026 — recuperação local e diagnóstico
+
+| Tema | Decisão / fundamento | Estado e impacto |
+|---|---|---|
+| Fonte web histórica | Recuperado Sites commit `72c4d6d` (v1.6) e histórico completo; preservar em `apps/legacy-site` e bundle | Recuperado; `apps/viewer` permanece scaffold independente |
+| Blender local | Copiar master guardado sem alterar original nem sessão aberta | Preservação verificada por SHA-256 |
+| Importação DXF | 98.297 objetos de dados no master; blocos extensos, coordenadas extremas e conflito de unidades | Criada referência 2D em 11 layers, sem extrusão ou aprovação dimensional |
+| Cotas | Preservar unidades de desenho; não converter automaticamente mm→m | Validação por cota/endpoints e piso pendente |
+| Programa recuperado | Reintegrar intenções v1.2–1.5: escritório, chaise, jantar seis lugares, bancada alta, lounge e banco L | Intenção documentada; medidas/layout técnicos por compatibilizar |
+| Vãos e exterior | Pedido histórico de janelas da sala ao chão e três degraus exteriores | Verificar por vão e em corte; não substituir observações de obra |
+| Entregas históricas | 10 JPGs 3840×2160, PDF 12 páginas, vídeo 40 s / 960×540 / 12 fps | Estudos recuperados, não apresentação premium final |
+| Privacidade | GitHub privado; Sites histórico reporta público | Divergência registada; nenhuma publicação ou alteração de audiência nesta sessão |

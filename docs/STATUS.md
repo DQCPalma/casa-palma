@@ -1,3 +1,18 @@
+# Estado atual — 20 outubro 2026
+
+- Fonte original v1.6 e sete versões Git recuperadas: `apps/legacy-site/` e `history/source/site-history.bundle`.
+- DXF integral arquivado; manifesto de 72 assets verificado.
+- Master Blender preservado (98.297 objetos); referência 2D leve criada e reaberta (11 objetos).
+- Dez JPGs 3840×2160, PDF 12 páginas e vídeo 40 s / 960×540 / 12 fps recuperados e inspecionados tecnicamente. Entregas de estudo.
+- Testes lógicos da visita passaram; WebGL, mudança de piso e ponto do terraço testados localmente.
+- Pendente: cotas associadas por piso, unidades, níveis/alturas, geometria final, FF&E, renders premium e vídeo contínuo.
+- GitHub privado confirmado. Site histórico reportado como público; sem novas publicações ou alterações de acesso.
+- Relatório e plano: `AUDIT_2026-10-20.md`; utilização: `BLENDER_QUICKSTART.md`.
+
+---
+
+## Registos anteriores (históricos, superados onde indicado acima)
+
 # Estado do projeto — 19 outubro 2026
 
 | Frente | Estado | Evidência / próxima ação |

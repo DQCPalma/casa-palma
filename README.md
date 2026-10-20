@@ -2,7 +2,7 @@
 
 **Arquivo de arquitetura, interiores e base de desenvolvimento 3D do DUPLEX.**
 
-> **Estado:** arquivo inicial organizado em 19-10-2026. O conjunto é útil para continuidade do projeto, mas **não é** o código original da visita 3D publicada nem uma transcrição integral do chat antigo. Esses dois elementos têm importação pendente.
+> **Estado — 20-10-2026:** código original da visita até v1.6 recuperado em `apps/legacy-site/`, com histórico Git em `history/source/`. DXF e master Blender preservados; referência CAD 2D preparada. Modelo arquitetónico validado e chat literal continuam pendentes. Ver `docs/AUDIT_2026-10-20.md` e `docs/BLENDER_QUICKSTART.md`.
 
 Site anteriormente publicado: https://casa-palma.diogocpalma.chatgpt.site (referência externa, versão mencionada v1.5; disponibilidade não verificada nesta migração).
 
@@ -72,7 +72,7 @@ O visualizador mostra grelha técnica enquanto não existir geometria verificada
 ## O que falta recuperar
 
 - **Exportação integral do chat `DUPLEX`:** não existe acesso direto, por esta ferramenta, a todas as mensagens exatas. `docs/CHAT_EXPORT.md` explica a importação local em Markdown + JSON.
-- **Código exato da versão publicada do site:** a existência do site não equivale a disponibilizar seu código-fonte; fornecer o projeto de origem ou exportar o código do criador.
-- **Modelo 3D geométrico validado, renders 4K finais, vídeo walkthrough final:** não estão demonstravelmente disponíveis nos materiais recuperados; não são simulados neste arquivo.
+- **Código original recuperado:** `apps/legacy-site/` e bundle completo; separado do scaffold `apps/viewer/`.
+- **Modelo validado e visualização final:** pendentes. A v1.6 recuperada contém dez imagens 3840×2160 e vídeo de estudo de 40 s; não são renders fotorealistas finais nem percurso contínuo.
 
 Estado e inventário completo: `docs/STATUS.md` e `assets/MANIFEST.json`.

@@ -1,0 +1,231 @@
+{
+  "date": "2026-10-20",
+  "legacy_commit": "72c4d6dae8e19f86ec94b16407132559f55ed788",
+  "files": [
+    {
+      "path": "apps/legacy-site/.gitignore",
+      "bytes": 50,
+      "sha256": "09b0cb02a94a889908cae37e0a6797217bdcef9c51d5dd953f1ce7b1bda6af34"
+    },
+    {
+      "path": "apps/legacy-site/.openai/hosting.json",
+      "bytes": 112,
+      "sha256": "a031b747392598ec5203d66cfee6f9f45a3bf5d8327cd0e248a48beb3d83abb7"
+    },
+    {
+      "path": "apps/legacy-site/check.mjs",
+      "bytes": 4192,
+      "sha256": "047348e00b0cb91d742fa1a34d234b6f013aa2ee1391514456b49519e602d7b4"
+    },
+    {
+      "path": "apps/legacy-site/dist/app.js",
+      "bytes": 34012,
+      "sha256": "ed54ed8c2b3d1bf8838aa968d22024bb5e815cd191cba04e9ad337abaa18f89c"
+    },
+    {
+      "path": "apps/legacy-site/dist/apresentacao/bathkids-4k.jpg",
+      "bytes": 309594,
+      "sha256": "9c16bbf0e2024404d2f0e7e513a2e267280fc60efbec080c8111e80ba7809f8f"
+    },
+    {
+      "path": "apps/legacy-site/dist/apresentacao/bathparents-4k.jpg",
+      "bytes": 264891,
+      "sha256": "647acdfade76a46a0dc45789c7c632888ea10b18b72f813cb65bad16cec4ea24"
+    },
+    {
+      "path": "apps/legacy-site/dist/apresentacao/bathupper-4k.jpg",
+      "bytes": 256707,
+      "sha256": "904425358a1209820e373bddad363b59801e841b4e1b187f450133ab6f697060"
+    },
+    {
+      "path": "apps/legacy-site/dist/apresentacao/Casa_Palma_Apresentacao_Estudo_v1_6.mp4",
+      "bytes": 1233251,
+      "sha256": "0c18a0606a00b5a3edb95e806272a3828e9e07691561aa2e15bbc94aa498a88f"
+    },
+    {
+      "path": "apps/legacy-site/dist/apresentacao/Casa_Palma_Caderno_v1_6.pdf",
+      "bytes": 4676782,
+      "sha256": "106cbba24d9bcabe2236774aa775e4f9f84d45258761002b8514f5d997623684"
+    },
+    {
+      "path": "apps/legacy-site/dist/apresentacao/hall-4k.jpg",
+      "bytes": 274559,
+      "sha256": "b659128d7fff3ac546b4b396f2f06c5f926d46018dd51bf92dae35ee8ef2359d"
+    },
+    {
+      "path": "apps/legacy-site/dist/apresentacao/kids-4k.jpg",
+      "bytes": 422868,
+      "sha256": "701dad8055e365aefba0c68d2609f84ef6a23c84851f703f86d622c5ad774db0"
+    },
+    {
+      "path": "apps/legacy-site/dist/apresentacao/kitchen-4k.jpg",
+      "bytes": 374871,
+      "sha256": "2a56c18e9ddf25b5ef4eeca9045590b2c1eabf15524fbd067e088ed6c0f4a82b"
+    },
+    {
+      "path": "apps/legacy-site/dist/apresentacao/living-4k.jpg",
+      "bytes": 486557,
+      "sha256": "dfe92dc19935b07a84124a889878c56f32129b8fed87636840a2fa56dfea6f0c"
+    },
+    {
+      "path": "apps/legacy-site/dist/apresentacao/office-4k.jpg",
+      "bytes": 315709,
+      "sha256": "6ca79a39c69675cd5c39d1c5e6cbdbedbe4bd46d372b2819241a3d75cac446a3"
+    },
+    {
+      "path": "apps/legacy-site/dist/apresentacao/parents-4k.jpg",
+      "bytes": 436069,
+      "sha256": "9f5fb3468308542925a3a7177d34b9e12ad87c5d1f5a375dee2f2ac9f4c3d58f"
+    },
+    {
+      "path": "apps/legacy-site/dist/apresentacao/terrace-4k.jpg",
+      "bytes": 552488,
+      "sha256": "09ed4623af4f8cc947b207499693babf0a2949da10e15bff5150b1ec76b358f0"
+    },
+    {
+      "path": "apps/legacy-site/dist/apresentacao.html",
+      "bytes": 5267,
+      "sha256": "282fc0e62a3c574ad4ec23b36806112d8bd574493b9cba230bcd0f67eb0ac9f4"
+    },
+    {
+      "path": "apps/legacy-site/dist/caderno.pdf",
+      "bytes": 2625050,
+      "sha256": "23a84970ac787d51b259a1f910c1c68c6ccd563c02a2a194fb76b2225dbe47c2"
+    },
+    {
+      "path": "apps/legacy-site/dist/gallery.json",
+      "bytes": 710,
+      "sha256": "1107a83721a666da2ae35b62e124672d134f382158ebc9384955bf7dbec48873"
+    },
+    {
+      "path": "apps/legacy-site/dist/images/casal.png",
+      "bytes": 2282261,
+      "sha256": "6d77bfa8d2af459819690c8ff3e6219316ba7df7e76c98ca3c406714a696a5bd"
+    },
+    {
+      "path": "apps/legacy-site/dist/images/cozinha.png",
+      "bytes": 2119472,
+      "sha256": "362034647eb235899cc85c328dcf165572c812c13f63f1b1763443ea6124bafc"
+    },
+    {
+      "path": "apps/legacy-site/dist/images/criancas.png",
+      "bytes": 2178994,
+      "sha256": "1297be9678daa0ca170fd484b1edf4f1e666d1efbe449b98fc3426de778dc584"
+    },
+    {
+      "path": "apps/legacy-site/dist/images/entrada.png",
+      "bytes": 2092565,
+      "sha256": "58a99cc7656d470edcc1b8fee5528547e6a3387d313b9b69af09e3415a911fbf"
+    },
+    {
+      "path": "apps/legacy-site/dist/images/is-casal.png",
+      "bytes": 2728925,
+      "sha256": "59c062f16ad064620aa7666f4ae4d7b91550eeb1b8f86650e1c5690ebb9a6545"
+    },
+    {
+      "path": "apps/legacy-site/dist/images/is-criancas.png",
+      "bytes": 2453224,
+      "sha256": "602d76ca010613c86f87c1f61615d5911f77f68c4a2618091f6cd4e272443f86"
+    },
+    {
+      "path": "apps/legacy-site/dist/images/is-social.png",
+      "bytes": 2485197,
+      "sha256": "4df4ec50643d675e6985c26b34e8686ebe8b12328347c667ecf861e578a16a86"
+    },
+    {
+      "path": "apps/legacy-site/dist/images/sala.png",
+      "bytes": 2729898,
+      "sha256": "2cc27f84f96d28b67455e6d1dc68aef106f1e64d2b13039c0d49a59ca398e390"
+    },
+    {
+      "path": "apps/legacy-site/dist/images/terraco.png",
+      "bytes": 2445918,
+      "sha256": "7ba48a385fa2f12d438b6f4f8dddbf1a467f60d202b0e6f08a77e445284aa51b"
+    },
+    {
+      "path": "apps/legacy-site/dist/index.html",
+      "bytes": 5872,
+      "sha256": "4e3ab4e8eeb11dee89b62fdb7547c4d5beca23fe75735b16d8136641a3bf184f"
+    },
+    {
+      "path": "apps/legacy-site/dist/references/piso0-anotado.png",
+      "bytes": 164036,
+      "sha256": "6b807171be81baaadd7d158027b60d933ca914128c3310e03c4325bc44ccbe57"
+    },
+    {
+      "path": "apps/legacy-site/dist/references/piso0-arrumacao.png",
+      "bytes": 191283,
+      "sha256": "afdd2a47a98b002455ae267190bdcc7cdad0bcf4b3dd3ed9ca2c17abf04e5b2a"
+    },
+    {
+      "path": "apps/legacy-site/dist/references/piso0-base.png",
+      "bytes": 80740,
+      "sha256": "b3e8d09890f0a22df8a818f77d7aaed8d6a7474fe19d61f6878895bd811d6c3b"
+    },
+    {
+      "path": "apps/legacy-site/dist/references/piso1-revisao.png",
+      "bytes": 154663,
+      "sha256": "a82929b992d8a0455dc9e5bce4ecb9ec145c3a2124b7f96ec04cdac4f1f4a3eb"
+    },
+    {
+      "path": "apps/legacy-site/dist/references/piso1.png",
+      "bytes": 82423,
+      "sha256": "6124a36dcb942532eb2ea56f598b7f7a5a95aaa5e8d8c5eb5a93c53329767e83"
+    },
+    {
+      "path": "apps/legacy-site/dist/references/plantas-finais.png",
+      "bytes": 82230,
+      "sha256": "1609837486cb6d62d281845110406ccae056b766042ce3a2775706845c87b15a"
+    },
+    {
+      "path": "apps/legacy-site/dist/revisao.html",
+      "bytes": 9231,
+      "sha256": "2020c6d0c4dac7c3940c7a72587de5dccb55d9d0006c559725b0535b7a5ed220"
+    },
+    {
+      "path": "apps/legacy-site/dist/style.css",
+      "bytes": 4840,
+      "sha256": "d5e01a1afe49d7f03732e6f731eaa4f133bce6da7000ae892101e0e0bfc36436"
+    },
+    {
+      "path": "apps/legacy-site/dist/three.module.js",
+      "bytes": 1369252,
+      "sha256": "da7f8aecb0b1e4a55e820cce5dc5a5a8eb13dc379758f215e8fb07937be7a6a3"
+    },
+    {
+      "path": "apps/legacy-site/export-scene.mjs",
+      "bytes": 2427,
+      "sha256": "5e5e15cc5b43412705cdea66d23eaf4ae73cc93d98af323c424e34671d73b823"
+    },
+    {
+      "path": "apps/legacy-site/PROJECT_DECISIONS.md",
+      "bytes": 5146,
+      "sha256": "42ed2e88f65a40d92826f4d7557f697053b91f94f4b4dbdca6f3623a8a976e58"
+    },
+    {
+      "path": "apps/legacy-site/render-work/package.py",
+      "bytes": 9247,
+      "sha256": "107ee29e4346ffb6344aacecaa09eba9f3113cf91f6e33647be5d6575bd3c9e9"
+    },
+    {
+      "path": "apps/legacy-site/render-work/render.py",
+      "bytes": 4331,
+      "sha256": "dac4521b46c343263e419684e972977eb1710bde245458215fcebd541bd5ce5d"
+    },
+    {
+      "path": "model/blender/Casa_Palma_CAD_Reference.blend",
+      "bytes": 148050,
+      "sha256": "0c9e8fd176f89709b6b3258d25d6bf63dfdb3315543747e838fdf38d24a6f091"
+    },
+    {
+      "path": "model/blender/source/Casa_Palma_Master.blend",
+      "bytes": 12566034,
+      "sha256": "7dcedb5517600685babfa1aacb436804ce9317294b85faddf7a70fc3fbc324c1"
+    },
+    {
+      "path": "history/source/site-history.bundle",
+      "bytes": 31620152,
+      "sha256": "0b96fb4f7e427fdd126f1bbd0ac7c2e388e733517bdcdc48aadb83716367bdd1"
+    }
+  ]
+}

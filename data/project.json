@@ -1,6 +1,6 @@
 {
   "project": "CASA PALMA / DUPLEX",
-  "snapshot_date": "2026-10-19",
+  "snapshot_date": "2026-10-20",
   "property": {
     "type": "T2 duplex",
     "unit": "Fração L",
@@ -117,12 +117,41 @@
       "item": "Casas de banho",
       "value": "Geometria e posições conforme planta final, não segundo imagem ilustrativa",
       "status": "pending_validation"
+    },
+    {
+      "id": "F13",
+      "item": "Programa piso social recuperado v1.2–1.5",
+      "value": "Escritório junto às janelas, TV junto à escada, chaise, jantar seis lugares e bancada alta; lounge exterior e banco L",
+      "status": "confirmed_client_intent",
+      "source": "apps/legacy-site/PROJECT_DECISIONS.md",
+      "validation": "Dimensões, implantação, vãos e compatibilização CAD; mobiliário existente é proxy"
+    },
+    {
+      "id": "F14",
+      "item": "Vãos e transição exterior",
+      "value": "Intenção recuperada: janelas da sala ao chão e três degraus para o terraço",
+      "status": "confirmed_client_intent",
+      "source": "apps/legacy-site/PROJECT_DECISIONS.md, revisão 1.2",
+      "validation": "Confrontar vãos horizontais fotografados, localização por vão e níveis acabados; não aplicar indiscriminadamente"
     }
   ],
   "pending": [
     "Verificar cotas CAD e hierarquia de revisões",
-    "Código-fonte da visita web v1.5",
     "Exportação literal do histórico DUPLEX",
     "Renders finais e video walkthrough verificados"
-  ]
+  ],
+  "recovered_sources": {
+    "legacy_site": {
+      "path": "apps/legacy-site",
+      "commit": "72c4d6dae8e19f86ec94b16407132559f55ed788",
+      "revision": "1.6",
+      "status": "recovered_study_not_validated_architecture"
+    },
+    "blender_original": "model/blender/source/Casa_Palma_Master.blend",
+    "cad_reference": {
+      "path": "model/blender/Casa_Palma_CAD_Reference.blend",
+      "status": "2d_reference_only",
+      "units": "drawing_units_unvalidated"
+    }
+  }
 }

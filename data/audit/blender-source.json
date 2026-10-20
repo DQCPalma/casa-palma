@@ -1,0 +1,1495 @@
+{
+  "source": "E:\\OneDrive\\GD1\\Casa Alvalade\\DUPLEX\\casa-palma\\model\\blender\\source\\Casa_Palma_Master.blend",
+  "blender": "5.2.3 LTS Release Candidate",
+  "units": {
+    "system": "METRIC",
+    "scale_length": 1.0
+  },
+  "objects": 98297,
+  "types": {
+    "CURVE": 97439,
+    "CAMERA": 1,
+    "MESH": 163,
+    "EMPTY": 693,
+    "LIGHT": 1
+  },
+  "collections": [
+    {
+      "name": "0",
+      "objects": 5,
+      "hidden": false
+    },
+    {
+      "name": "0 SERV_est_BASE_ARQ",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "00_edificios",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "00_EST_P0",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "00_quarteiroes_LIMPA",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "04_Diâmetros",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "2026.10.15 - RCC - Medidas Duplex Alterado",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "2026.10.15 - RCC - Medidas Duplex Alterado_Blocks",
+      "objects": 0,
+      "hidden": true
+    },
+    {
+      "name": "@Arq_Paredes",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "@Asna",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "@Cotas",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "_ACESS",
+      "objects": 3,
+      "hidden": false
+    },
+    {
+      "name": "_AMARELOS",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "_ARQ_ESTRUTURA",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "_ARQ_VISTA-FINA_1",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "_ARQ_VISTA-FINA_2",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "_COTAS",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "_EIXOS",
+      "objects": 1,
+      "hidden": false
+    },
+    {
+      "name": "_ESQUADRIA",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "_HATCH",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "_HATCH_PAREDES",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "_IDENTIFICAÇÃO",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "_LEGENDA",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "_LEGENDA0",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "_MOBILIÁRIO",
+      "objects": 7,
+      "hidden": false
+    },
+    {
+      "name": "_PAREDES",
+      "objects": 51,
+      "hidden": false
+    },
+    {
+      "name": "_TRACEJADO",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "_VISTA +",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "_VISTA -",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "A-WALL-PATT",
+      "objects": 1,
+      "hidden": false
+    },
+    {
+      "name": "Abertura",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "ACE",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "AF",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "AP_texto",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "AQ",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "AREAS DRENAGEM",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "ARET",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "AUX",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U11",
+      "objects": 4,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U12",
+      "objects": 4,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U13",
+      "objects": 4,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U14",
+      "objects": 4,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U140",
+      "objects": 4,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U141",
+      "objects": 4,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U142",
+      "objects": 4,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U15",
+      "objects": 4,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U16",
+      "objects": 4,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U17",
+      "objects": 4,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U18",
+      "objects": 4,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U19",
+      "objects": 4,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U20",
+      "objects": 4,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U21",
+      "objects": 4,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U28",
+      "objects": 93,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U32",
+      "objects": 4,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U34",
+      "objects": 93,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U36",
+      "objects": 4,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U4",
+      "objects": 4,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U40",
+      "objects": 4,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U41",
+      "objects": 4,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U42",
+      "objects": 4,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U43",
+      "objects": 4,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U44",
+      "objects": 4,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U45",
+      "objects": 4,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U46",
+      "objects": 4,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U47",
+      "objects": 4,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U48",
+      "objects": 4,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U49",
+      "objects": 4,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U5",
+      "objects": 6,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U50",
+      "objects": 4,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U51",
+      "objects": 4,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U52",
+      "objects": 4,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U53",
+      "objects": 4,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U54",
+      "objects": 4,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U55",
+      "objects": 4,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U56",
+      "objects": 4,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U57",
+      "objects": 4,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U60",
+      "objects": 4,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U61",
+      "objects": 4,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U62",
+      "objects": 4,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U63",
+      "objects": 538,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U64",
+      "objects": 6,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U65",
+      "objects": 6,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U66",
+      "objects": 6,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U67",
+      "objects": 6,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U68",
+      "objects": 6,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U69",
+      "objects": 6,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U7",
+      "objects": 6,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U70",
+      "objects": 6,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U8",
+      "objects": 6,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_*U9",
+      "objects": 6,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_1642-1_sección",
+      "objects": 28,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_258592 Bis. marco inf.6 mm_P",
+      "objects": 48,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_263858 Bis. hoja inf.6 mm_P",
+      "objects": 66,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK__ArchTick",
+      "objects": 1,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK__OBLIQUE",
+      "objects": 1,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK__Open30",
+      "objects": 3,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_A",
+      "objects": 18412,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_A$C03D21EAA",
+      "objects": 6,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_A$C054C33DB",
+      "objects": 22,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_A$C0F981396",
+      "objects": 4,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_A$C137F25FB",
+      "objects": 20,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_A$C1C997E13",
+      "objects": 27,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_A$C2096e9f6",
+      "objects": 12,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_A$C2791058E",
+      "objects": 422,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_A$C2EFD6B19",
+      "objects": 55,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_A$C3C0E00E9",
+      "objects": 40,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_A$C3FDD2827-flat-3-flat-24-flat-7-flat-2-flat-3-flat-1-flat-3",
+      "objects": 4,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_A$C519B0E6F",
+      "objects": 816,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_A$C59921797",
+      "objects": 2062,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_A$C66E807DF",
+      "objects": 635,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_A$C6E5E1FAA",
+      "objects": 45,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_A$C76f78be9",
+      "objects": 98,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_A$C79BE1F58",
+      "objects": 3,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_A$Ccd4fc2dc",
+      "objects": 2,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_A$Ced843dda",
+      "objects": 4,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_A$Cfdfa4d84",
+      "objects": 4,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_AC",
+      "objects": 18,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_armario 2.75",
+      "objects": 181,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_ARQ_P1",
+      "objects": 2256,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_ARQUITETURA GERAL - BYD",
+      "objects": 63849,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_Audi",
+      "objects": 98,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_bide acessivel",
+      "objects": 11,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_Caixa de Esgoto",
+      "objects": 8,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_chuveiro planta",
+      "objects": 14,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_cinta pegado vidrio 14x1.6",
+      "objects": 2,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_CONTENTOR 120 LTS",
+      "objects": 230,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_Cota Altimétrica",
+      "objects": 3,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_cotas altimétricas",
+      "objects": 18,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_CP embebida-flat-2",
+      "objects": 7,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_DIMTICK",
+      "objects": 3,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_DL 163 - Z. Manobra 180º",
+      "objects": 173,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_DSS",
+      "objects": 3,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_Elevador",
+      "objects": 218,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_fogao",
+      "objects": 14,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_Folha Paramétricas - A4-1274380-Sala_Cozinha Fração D",
+      "objects": 10,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_frigorifico americano 1",
+      "objects": 13,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_frigorifico americano frente",
+      "objects": 63,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_gfggf",
+      "objects": 23,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_grelha frontal",
+      "objects": 27,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_grelha lateral",
+      "objects": 27,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_guara vidro corte",
+      "objects": 9,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_HOJA OCULTA",
+      "objects": 11,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_janela de correr 02",
+      "objects": 19,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_janela de corte",
+      "objects": 94,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_junta central HO",
+      "objects": 2,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_Legenda Tiago - Building Your Dreams - Legenda Tiago - Building Your Dreams-1249532-Sala_Cozinha Fração D",
+      "objects": 264,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_linhas de corte",
+      "objects": 48,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_MARCO A84 HO",
+      "objects": 19,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_pilar",
+      "objects": 3,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_pilarlam",
+      "objects": 3,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_piso 0",
+      "objects": 2624,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_plataforma elevatoria 02",
+      "objects": 17,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_Pluvial",
+      "objects": 8,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_porta de corer sem aduela",
+      "objects": 127,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_rotação de 180 graus",
+      "objects": 539,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_sanita bernstein pro + planta",
+      "objects": 8,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_SERV_EST_SIMBOLOGIA_PISO_DIRECAO",
+      "objects": 5,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_SETA",
+      "objects": 2,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_Seta1",
+      "objects": 2,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_seta2",
+      "objects": 3,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_TGHFGH",
+      "objects": 1832,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_torneira cozinha frente",
+      "objects": 19,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_torneira cozinha planta",
+      "objects": 16,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_TORNEIRA MIRROR",
+      "objects": 8,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_vao 1 folha fixa",
+      "objects": 10,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_vao 1.60",
+      "objects": 180,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_vao 2 folhas fixas",
+      "objects": 11,
+      "hidden": false
+    },
+    {
+      "name": "BLOCK_YTYRYY",
+      "objects": 1080,
+      "hidden": false
+    },
+    {
+      "name": "Blocos de margens e carimbo",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "BYD",
+      "objects": 4,
+      "hidden": false
+    },
+    {
+      "name": "BYD - ArqGeral",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "BYD - Eixo estrutural",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "BYD - Elétrica",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "BYD - Pilares",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "BYD - RMC",
+      "objects": 1,
+      "hidden": false
+    },
+    {
+      "name": "BYD - Viga",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "BYD - VIGAS SUPERIORES",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "Collection",
+      "objects": 3,
+      "hidden": false
+    },
+    {
+      "name": "Colunas",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "CORETES",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "COT_ACESS",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "COTAS",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "Cotas-50",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "Defpoints",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "Drenagem",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "Drenagem_T",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "Est_T",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "HAC - 252",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "HAC - 255",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "HAC - WHITE",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "HAT",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "HATCH",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "HATCH0",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "INV",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "INVISIVEL",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "INVISÍVEIS",
+      "objects": 18,
+      "hidden": false
+    },
+    {
+      "name": "Limite folha fino",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "Limite grosso",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "MOB",
+      "objects": 116,
+      "hidden": false
+    },
+    {
+      "name": "MOB00",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "MOBILIÁRIO",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "Moldura_Montante",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "Painel",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "PDF_Geometry",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "PDF_Solid Fills",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "PDF_Text",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "perfil de janela",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "PINTURAS",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "RAP_CX",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "SERV_est_COTAS",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "SERV_est_LAMINADO - PILARES",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "SERV_est_LAMINADO - PILARESII",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "SERV_est_PC_C140",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "SERV_est_R_1xOM150x152+2xC140",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "SERV_est_R_1xVB+2xPA",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "SERV_est_R_2xOM150x152",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "SERV_est_SIMBOLOGIA",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "SERV_est_TEXTO",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "TAR",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "TID",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "TRAMA_TELHADO_1",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "VAO",
+      "objects": 1,
+      "hidden": false
+    },
+    {
+      "name": "VIF",
+      "objects": 28,
+      "hidden": false
+    },
+    {
+      "name": "VIF02",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "VIS",
+      "objects": 17,
+      "hidden": false
+    },
+    {
+      "name": "VISTA -",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "VISTA+",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "VP-ARQ",
+      "objects": 0,
+      "hidden": false
+    },
+    {
+      "name": "VÃOS",
+      "objects": 27,
+      "hidden": false
+    },
+    {
+      "name": "z",
+      "objects": 0,
+      "hidden": false
+    }
+  ],
+  "viewports": [
+    {
+      "distance": 14.988801002502441,
+      "location": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "clip_start": 0.009999999776482582,
+      "clip_end": 1000.0
+    },
+    {
+      "distance": 14.988801002502441,
+      "location": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "clip_start": 0.009999999776482582,
+      "clip_end": 1000.0
+    },
+    {
+      "distance": 18.11529541015625,
+      "location": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "clip_start": 0.009999999776482582,
+      "clip_end": 1000.0
+    },
+    {
+      "distance": 3.86104154586792,
+      "location": [
+        3.5985219478607178,
+        -2.9601683616638184,
+        2.9519309997558594
+      ],
+      "clip_start": 0.009999999776482582,
+      "clip_end": 1000.0
+    },
+    {
+      "distance": 17.986562728881836,
+      "location": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "clip_start": 0.009999999776482582,
+      "clip_end": 1000.0
+    },
+    {
+      "distance": 17.986562728881836,
+      "location": [
+        -0.7651057839393616,
+        0.3687860071659088,
+        1.7045780420303345
+      ],
+      "clip_start": 0.009999999776482582,
+      "clip_end": 1000.0
+    },
+    {
+      "distance": 7.239797592163086,
+      "location": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "clip_start": 0.009999999776482582,
+      "clip_end": 1000.0
+    },
+    {
+      "distance": 17.986562728881836,
+      "location": [
+        -0.1315583437681198,
+        0.4085177183151245,
+        1.2417727708816528
+      ],
+      "clip_start": 0.009999999776482582,
+      "clip_end": 1000.0
+    },
+    {
+      "distance": 12.490668296813965,
+      "location": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "clip_start": 0.009999999776482582,
+      "clip_end": 1000.0
+    },
+    {
+      "distance": 14.988801002502441,
+      "location": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "clip_start": 0.009999999776482582,
+      "clip_end": 1000.0
+    }
+  ],
+  "bounds": {
+    "min": [
+      -100.36566925048828,
+      -107.93988800048828,
+      -7730942976.0
+    ],
+    "max": [
+      3.8066563606262207,
+      2.4429874420166016,
+      6442452480.0
+    ]
+  },
+  "collection_bounds": {
+    "_PAREDES": {
+      "min": [
+        0.1339874267578125,
+        -0.25878334045410156,
+        0.0
+      ],
+      "max": [
+        0.15629959106445312,
+        -0.2440319061279297,
+        0.0
+      ]
+    },
+    "VÃOS": {
+      "min": [
+        0.13472747802734375,
+        -0.2570056915283203,
+        0.0
+      ],
+      "max": [
+        0.15457916259765625,
+        -0.2439861297607422,
+        0.0
+      ]
+    },
+    "MOB": {
+      "min": [
+        0.13576698303222656,
+        -0.258331298828125,
+        0.0
+      ],
+      "max": [
+        0.15467262268066406,
+        -0.24437713623046875,
+        0.0
+      ]
+    },
+    "Collection": {
+      "min": [
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "max": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "sample_items": [
+    {
+      "name": "_PAREDES_Joined",
+      "type": "CURVE",
+      "collections": [
+        "_PAREDES"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "hidden": false,
+      "hide_render": false,
+      "vertices": null,
+      "edges": null,
+      "polygons": null,
+      "min": [
+        0.15491104125976562,
+        -0.254547119140625,
+        0.0
+      ],
+      "max": [
+        0.155181884765625,
+        -0.2539024353027344,
+        0.0
+      ]
+    },
+    {
+      "name": "_PAREDES_Joined.001",
+      "type": "CURVE",
+      "collections": [
+        "_PAREDES"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "hidden": false,
+      "hide_render": false,
+      "vertices": null,
+      "edges": null,
+      "polygons": null,
+      "min": [
+        0.1539764404296875,
+        -0.2531013488769531,
+        0.0
+      ],
+      "max": [
+        0.15448379516601562,
+        -0.25139808654785156,
+        0.0
+      ]
+    },
+    {
+      "name": "_PAREDES_Joined.002",
+      "type": "CURVE",
+      "collections": [
+        "_PAREDES"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "hidden": false,
+      "hide_render": false,
+      "vertices": null,
+      "edges": null,
+      "polygons": null,
+      "min": [
+        0.1544036865234375,
+        -0.2542533874511719,
+        0.0
+      ],
+      "max": [
+        0.1544628143310547,
+        -0.2541160583496094,
+        0.0
+      ]
+    },
+    {
+      "name": "_PAREDES_Joined.003",
+      "type": "CURVE",
+      "collections": [
+        "_PAREDES"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "hidden": false,
+      "hide_render": false,
+      "vertices": null,
+      "edges": null,
+      "polygons": null,
+      "min": [
+        0.1506366729736328,
+        -0.25586509704589844,
+        0.0
+      ],
+      "max": [
+        0.15299606323242188,
+        -0.2548713684082031,
+        0.0
+      ]
+    },
+    {
+      "name": "_PAREDES_Joined.004",
+      "type": "CURVE",
+      "collections": [
+        "_PAREDES"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "hidden": false,
+      "hide_render": false,
+      "vertices": null,
+      "edges": null,
+      "polygons": null,
+      "min": [
+        0.1450061798095703,
+        -0.2570343017578125,
+        0.0
+      ],
+      "max": [
+        0.1492748260498047,
+        -0.24748611450195312,
+        0.0
+      ]
+    }
+  ],
+  "scope": "All data objects, including hidden block definitions; bounds are not evaluated visible-scene bounds."
+}

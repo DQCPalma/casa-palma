@@ -1,3 +1,7 @@
+# Atualização de 20-10-2026
+
+O DXF integral já foi integrado e verificado no manifesto. O master Blender foi preservado e existe uma referência 2D filtrada. Consultar `BLENDER_QUICKSTART.md` e `AUDIT_2026-10-20.md`. As notas abaixo documentam o diagnóstico anterior; o upload deixou de estar pendente.
+
 # Casa Palma — pipeline CAD → Blender
 
 ## Fonte geométrica

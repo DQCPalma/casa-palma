@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-10-19",
-  "total_files": 71,
-  "total_bytes": 105084958,
+  "generated_at": "2026-10-20",
+  "total_files": 72,
+  "total_bytes": 140643106,
   "files": [
     {
       "path": "assets/architecture/cad/2026.10.15 - RCC - Medidas Duplex Alterado.dwg",
@@ -570,6 +570,14 @@
       "sha256": "70bc0d7c2a2b39eba982a584f0a51b8bc36528b9d61b95470c82d5bb8dbfef50",
       "origin": "ChatGPT Library (retrieved 2026-10-19)",
       "classification": "assets/site-photos/originals"
+    },
+    {
+      "path": "assets/architecture/cad/2026.10.15 - RCC - Medidas Duplex Alterado.dxf",
+      "source_filename": "2026.10.15 - RCC - Medidas Duplex Alterado.dxf",
+      "bytes": 35558148,
+      "sha256": "b1e266b94d32449d9bfb6253309d5351d7a9501d11ce30b68b3027acc936007c",
+      "origin": "Local Casa Alvalade/Plantas; copied unchanged 2026-10-20",
+      "classification": "assets/architecture/cad"
     }
   ]
 }
