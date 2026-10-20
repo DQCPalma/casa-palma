@@ -24,3 +24,10 @@
 - Ficheiros originais recuperados: **37 originais + 34 fotografias extraídas**; fotografia de obra incluída em ZIP com **34 entradas**.
 - Integridade: `python scripts/verify_assets.py`.
 - Inventário: `assets/MANIFEST.json`.
+
+## Atualização — 20 outubro 2026: inspeção DXF
+
+- DXF 2D de 15/10 fornecido no chat e inspecionado: **1.003 entidades, 101 layers, 35 cotas**. Relatório em `data/cad/2026-10-15-inspection.json` e script em `scripts/cad/inspect_dxf.py`.
+- O DWG original da mesma revisão já estava arquivado em `assets/architecture/cad/`.
+- **DXF integral: upload pendente** (não foi carregado no GitHub nesta atualização); ver `docs/CAD_PIPELINE.md`.
+- Alerta de escala: cabeçalho em milímetros, medidas brutas com aspeto de metros. Separação por piso, validação arquitetónica, modelo Blender e renders continuam pendentes.

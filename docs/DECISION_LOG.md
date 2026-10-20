@@ -15,4 +15,6 @@
 | 19-10-2026 | Guarda da escada | **Vidro apenas do lado aberto para o hall**. Do lado da parede não adicionar guarda de vidro. | **Pedido do cliente; detalhamento por confirmar** |
 | 19-10-2026 | Visualização | Solicita renders de todas as divisões, modelo 3D global decorado, vídeo de apresentação e experiência 3D navegável. | **Objetivo ainda não verificado como entrega final** |
 
+| 20-10-2026 | Base técnica CAD para Blender | Usar o DWG arquivado e o novo diagnóstico DXF como base de análise; validar unidades e geometria por piso **antes** de reconstruir o 3D. | **Análise integrada; DXF integral e 3D ainda pendentes** |
+
 **Ao atualizar:** acrescentar nova linha; não eliminar a decisão anterior; identificar fundamento, estado e impacto no modelo.
