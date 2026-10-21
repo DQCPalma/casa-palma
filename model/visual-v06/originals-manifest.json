@@ -1,0 +1,64 @@
+{
+  "files": [
+    {
+      "path": "model/visual-v06/originals/children-a.png",
+      "bytes": 7666460,
+      "sha256": "7021ca09954d9e80e4d2b8ebb2104d40bb86a7e3f8b06ee954f10c98b7ed41ef",
+      "resolution": [
+        3840,
+        2160
+      ],
+      "git_storage": "local_only_reproducible"
+    },
+    {
+      "path": "model/visual-v06/originals/kitchen-a.png",
+      "bytes": 7271584,
+      "sha256": "37a802c310fe011d0bd262d90d27ddf86d95018122870ca3224663a1c17300dd",
+      "resolution": [
+        3840,
+        2160
+      ],
+      "git_storage": "local_only_reproducible"
+    },
+    {
+      "path": "model/visual-v06/originals/living-a.png",
+      "bytes": 7832927,
+      "sha256": "4c011b40b0bdb66611156ab14d859148d5ac7e833e1d4003e0236a6d66951ca1",
+      "resolution": [
+        3840,
+        2160
+      ],
+      "git_storage": "local_only_reproducible"
+    },
+    {
+      "path": "model/visual-v06/originals/suite-a.png",
+      "bytes": 7301747,
+      "sha256": "4e32d60d56b11faa84ca0fc7a526e1619ef211c118baa259bfe8625c2e59251d",
+      "resolution": [
+        3840,
+        2160
+      ],
+      "git_storage": "local_only_reproducible"
+    },
+    {
+      "path": "model/visual-v06/originals/terrace-a.png",
+      "bytes": 8025142,
+      "sha256": "3c67c9a5558922cfbd4886b3e4f33e042e982e80a525e3faba5f4cd5b0843c16",
+      "resolution": [
+        3840,
+        2160
+      ],
+      "git_storage": "local_only_reproducible"
+    },
+    {
+      "path": "model/visual-v06/originals/wide-a.png",
+      "bytes": 7747321,
+      "sha256": "bf48ac68d38a3ea17563e09fdfea8ccc9c39da9323605eaa568c8a847d0cfe8f",
+      "resolution": [
+        3840,
+        2160
+      ],
+      "git_storage": "local_only_reproducible"
+    }
+  ]
+}

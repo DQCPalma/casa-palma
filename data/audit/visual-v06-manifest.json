@@ -1,0 +1,241 @@
+{
+  "date": "2026-10-21",
+  "status": "24_previews_6_native_4k_studies_not_approved_final",
+  "files": [
+    {
+      "path": "model/blender/Casa_Palma_Master_v06.blend",
+      "bytes": 4049173,
+      "sha256": "9fe042cb69d1c1d51bbe6e25fef6dbb12479e95586bf732aefe189bf7a8563b3"
+    },
+    {
+      "path": "docs/VISUAL_V06.md",
+      "bytes": 6789,
+      "sha256": "67a143a683559a44a3c4749b4f2540eba9de3651e5c09cbdb9ec3878fa830e94"
+    },
+    {
+      "path": "tests/test_v06_deliverables.py",
+      "bytes": 1975,
+      "sha256": "b80a640131457df64c3f8452ff049ec6fbd440345a268ad212c7832c86debcff"
+    },
+    {
+      "path": "scripts/blender_build_v06.py",
+      "bytes": 17484,
+      "sha256": "aca962b8504ccb3597da09b056b1543b9374fe1d3020cc6c3d78499ba48774bd"
+    },
+    {
+      "path": "scripts/blender_children_fit_v06.py",
+      "bytes": 2045,
+      "sha256": "e1a56138a4c034320ac60ca2de386c9144da4b03b289f3730de8cd6bc3559921"
+    },
+    {
+      "path": "scripts/blender_refine_v06.py",
+      "bytes": 6005,
+      "sha256": "f8b60bc64722abfd328e3fb3bcda1ac490823b9806ebfc0c01f8f4211eb439bf"
+    },
+    {
+      "path": "scripts/blender_render_v06.py",
+      "bytes": 2349,
+      "sha256": "b46ee4a6ab9c7ebb43391adb4ce7f3de21d98799cf5252b8da37a097e50a90ba"
+    },
+    {
+      "path": "scripts/blender_verify_v06.py",
+      "bytes": 2696,
+      "sha256": "23ec6d62262f30ddadd8bfc9596a449bf086f17b9864371267dbf394b33b10a3"
+    },
+    {
+      "path": "scripts/gallery_v06.py",
+      "bytes": 11855,
+      "sha256": "2717e582ae50770f937b3351c9076b43c5a40f2bf63ca8505e1347184131ee1a"
+    },
+    {
+      "path": "model/visual-v06/4k/children-a.jpg",
+      "bytes": 1049799,
+      "sha256": "fb711c4607486f35814c0108332bbc669862d8591a3ab16941398be65521edcd"
+    },
+    {
+      "path": "model/visual-v06/4k/kitchen-a.jpg",
+      "bytes": 814057,
+      "sha256": "3c4f53534a7e124fa5a2deec5dc1fe816b964491ef365cc46b0573be6ef8a38a"
+    },
+    {
+      "path": "model/visual-v06/4k/living-a.jpg",
+      "bytes": 1123164,
+      "sha256": "5e75e45e9db21ef7f2f1363f1e095e06cd8f76fb7e7ead17915653f49eb2c84f"
+    },
+    {
+      "path": "model/visual-v06/4k/suite-a.jpg",
+      "bytes": 833702,
+      "sha256": "7508a3f2a4a1261e7e37b8bf875fd21424b397d8746ffe51008e3336b2dd3aef"
+    },
+    {
+      "path": "model/visual-v06/4k/terrace-a.jpg",
+      "bytes": 1155274,
+      "sha256": "299cacaf9aa288c78be446931ed0d60c1f7c3c449b86f8ccab41c8f388eea652"
+    },
+    {
+      "path": "model/visual-v06/4k/wide-a.jpg",
+      "bytes": 1081690,
+      "sha256": "679503bbf9f974c5132fca99136c4dd598961ae260d2eb66fc014c235000ca7e"
+    },
+    {
+      "path": "model/visual-v06/build-report.json",
+      "bytes": 23939,
+      "sha256": "8d5bbcca6974bc437efefe821f0d01b0dc63763a3f9a537c036b364ea463e5e8"
+    },
+    {
+      "path": "model/visual-v06/children-layout-study.json",
+      "bytes": 269,
+      "sha256": "9e9001ca4dae42c951348191dd323ae9123eda5c4a350da9d768d5acdf226738"
+    },
+    {
+      "path": "model/visual-v06/index.html",
+      "bytes": 20581,
+      "sha256": "c9ba89ee1dc34411b7259d51af8bd2fd6865aa66c91b4c61dcf7fd9c68b1fab7"
+    },
+    {
+      "path": "model/visual-v06/originals-manifest.json",
+      "bytes": 1719,
+      "sha256": "2c7065a28703fcfa0897305ff677da179d0b564ae9a37bbd235337fdb204a1dc"
+    },
+    {
+      "path": "model/visual-v06/preflight.json",
+      "bytes": 6162,
+      "sha256": "275e564bec0cff020e35a786370046602fcb93ee79bbc23b47aad72073a06efd"
+    },
+    {
+      "path": "model/visual-v06/previews/children-a.jpg",
+      "bytes": 156786,
+      "sha256": "7550e124d12dddb8fe8c560f3eb057a187cdf81bed2c105d0d02e6c8092e8e00"
+    },
+    {
+      "path": "model/visual-v06/previews/children-b.jpg",
+      "bytes": 142033,
+      "sha256": "d1e1036fc7806d5253522cd689d47512472bf555fb3f5c6f481d7758415137d6"
+    },
+    {
+      "path": "model/visual-v06/previews/dining-a.jpg",
+      "bytes": 174595,
+      "sha256": "afc0f5c803714ee090d61530e0574d8eac4d17a91427103b80e98cd37383cbab"
+    },
+    {
+      "path": "model/visual-v06/previews/dining-b.jpg",
+      "bytes": 178450,
+      "sha256": "50a35618c6de3162938b7095b15d52d62d267a964e572923f34f001f05d15b45"
+    },
+    {
+      "path": "model/visual-v06/previews/hall-a.jpg",
+      "bytes": 97406,
+      "sha256": "f4d91a7057bd880eb418c1bda826b9e7c6f38905c20d68b7c3bbb0ebf92e36e6"
+    },
+    {
+      "path": "model/visual-v06/previews/hall-b.jpg",
+      "bytes": 84657,
+      "sha256": "5c161e7da67f1d5395d87fe1ba0d55e5d2e4ea83926944d4d331f1b0e9bcb21c"
+    },
+    {
+      "path": "model/visual-v06/previews/kitchen-a.jpg",
+      "bytes": 113723,
+      "sha256": "c251b26f373a22877e1aad3c501934c557ed59a8a46e6490251e45360e251c51"
+    },
+    {
+      "path": "model/visual-v06/previews/kitchen-b.jpg",
+      "bytes": 104444,
+      "sha256": "80795549c6ec99aa7d2712049d0f3e3c9f16d11e03d5c4519da4f317685973cb"
+    },
+    {
+      "path": "model/visual-v06/previews/living-a.jpg",
+      "bytes": 166915,
+      "sha256": "269a27ca61789063b762fd54cccd8712ed381e5394a5e297466c358fc1676ae9"
+    },
+    {
+      "path": "model/visual-v06/previews/living-b.jpg",
+      "bytes": 140520,
+      "sha256": "8cb5dfdb0c89d65e29327c555c40a38217db29983b88c015bbe475f80d8926a5"
+    },
+    {
+      "path": "model/visual-v06/previews/office-a.jpg",
+      "bytes": 125186,
+      "sha256": "cc4581b14bebd91a9de5c03bbf2195e4f5e210cc31bc2d6109171245ccb4a879"
+    },
+    {
+      "path": "model/visual-v06/previews/office-b.jpg",
+      "bytes": 151824,
+      "sha256": "ab08e995a534518e29e4fca0d4495fd81a530f57f3b78d3dc894b2eae35f12f2"
+    },
+    {
+      "path": "model/visual-v06/previews/suite-a.jpg",
+      "bytes": 115419,
+      "sha256": "23e685c4f43c0f35d1e6e4b293e2e5b99a03bb89d0d97a7cf60a26501d353cf9"
+    },
+    {
+      "path": "model/visual-v06/previews/suite-b.jpg",
+      "bytes": 141999,
+      "sha256": "e9b85dd9f7807ad91a8a03e95ab19321a2f294826f7fd64fee3b72694c8a1789"
+    },
+    {
+      "path": "model/visual-v06/previews/terrace-a.jpg",
+      "bytes": 165265,
+      "sha256": "1dc78a684d85f18b3e0634ccc32cd7ab3cdb9416e6cd39c4c5867353ac118359"
+    },
+    {
+      "path": "model/visual-v06/previews/terrace-b.jpg",
+      "bytes": 166951,
+      "sha256": "0eaede4f41454eaff30e554130e6e638f1bd460d079d26423649b47d7f1d2a9a"
+    },
+    {
+      "path": "model/visual-v06/previews/wc-child-a.jpg",
+      "bytes": 95314,
+      "sha256": "ccff657c45cb6a81b0716da4030fc36090deef9cf57f87d7c0a36d8c3537d8f2"
+    },
+    {
+      "path": "model/visual-v06/previews/wc-child-b.jpg",
+      "bytes": 85728,
+      "sha256": "7d67f6e123a71bb48b140255e7236915ec1e2182b5d6e436fe915d05bfdaaca1"
+    },
+    {
+      "path": "model/visual-v06/previews/wc-master-a.jpg",
+      "bytes": 78130,
+      "sha256": "c7ade5271ce6d6aa0ada9ac8b06fc7f13d2828ef56c08176af78c0e394298d40"
+    },
+    {
+      "path": "model/visual-v06/previews/wc-master-b.jpg",
+      "bytes": 92293,
+      "sha256": "b164ee735f4613b3fb76de56d1c113d948d2f3008525be27d69f8cf99deb5887"
+    },
+    {
+      "path": "model/visual-v06/previews/wc-social-a.jpg",
+      "bytes": 74484,
+      "sha256": "4f4d7dc5193adab4fc4d6c50bc3df817679e4c7d846bdb48d76eb80f79285fc3"
+    },
+    {
+      "path": "model/visual-v06/previews/wc-social-b.jpg",
+      "bytes": 109883,
+      "sha256": "e89a5e2f6c5658479d09972e4ed009fc45dcad20daf0e38e387dfec68371a95b"
+    },
+    {
+      "path": "model/visual-v06/previews/wide-a.jpg",
+      "bytes": 160387,
+      "sha256": "e36ec5d24ac02ebfd5e509317bafa5a87bcfdb28a3c418d278aee7669586e79d"
+    },
+    {
+      "path": "model/visual-v06/previews/wide-b.jpg",
+      "bytes": 153762,
+      "sha256": "fc90e3607ab310cc84da3fe8db050e874a4b20bd7e73fc3b7f701ebc77575b7c"
+    },
+    {
+      "path": "model/visual-v06/render-log.json",
+      "bytes": 13642,
+      "sha256": "d90f058c473cfef78feb7143fc6990b8dafee77c9cfb06c4c555345b010ed56e"
+    },
+    {
+      "path": "model/visual-v06/views.json",
+      "bytes": 9834,
+      "sha256": "16afe9599247e4e73a16611dd389896c681c80a48f5ca111ae338c0263de8fc0"
+    },
+    {
+      "path": "model/visual-v06/visual-qa-corrections.json",
+      "bytes": 1343,
+      "sha256": "59e3d688d8a23bffbfc94a0373c56316ba9c6c2b7e5fd29a23687b9bb0f68847"
+    }
+  ]
+}
