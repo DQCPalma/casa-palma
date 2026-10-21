@@ -19,8 +19,8 @@
     },
     {
       "path": "model/interiors-v05/finish-matrix.csv",
-      "bytes": 28590,
-      "sha256": "4f98c303530ee13a1af688b5437e4e0256a1aba3332aece0b7098bf4836c26e6"
+      "bytes": 28507,
+      "sha256": "a6a8fe94bc4bf1768cd2a8b11a66ea31522a6cc55513547b106c0ec670e40642"
     },
     {
       "path": "model/interiors-v05/finish-matrix.json",
@@ -114,8 +114,8 @@
     },
     {
       "path": "scripts/prepare_finishes_v05.py",
-      "bytes": 5568,
-      "sha256": "4ccce50590e7ee9c56b32159d75fda86ff8f4125268e8ceb6532017fcec6fda1"
+      "bytes": 5588,
+      "sha256": "f02effb040a3e08ef428d835ddf714e850a95537e3a12c4d6a05d26c21951a6f"
     },
     {
       "path": "scripts/report_interiors_v05.py",

@@ -42,5 +42,5 @@ add('Terraco','Banco construido','Porcelanico limestone e almofadas',0,'V05_B_Po
 add('Sala/terraco','Estofos','Linho/tecido exterior areia',0,'V05_C_Linho_areia',status='proposta_decorativa')
 (O/'finish-matrix.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2)+'\n',encoding='utf-8',newline='\n')
 with (O/'finish-matrix.csv').open('w',encoding='utf-8-sig',newline='') as f:
- w=csv.DictWriter(f,fieldnames=rows[0].keys());w.writeheader();w.writerows(rows)
+ w=csv.DictWriter(f,fieldnames=rows[0].keys(),lineterminator='\n');w.writeheader();w.writerows(rows)
 print(len(rows),'source/application entries')
