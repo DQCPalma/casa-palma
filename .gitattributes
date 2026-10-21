@@ -18,3 +18,4 @@
 *.bundle binary
 # Preserve recovered source bytes exactly, including original line endings.
 apps/legacy-site/** -text
+*.csv text eol=lf
