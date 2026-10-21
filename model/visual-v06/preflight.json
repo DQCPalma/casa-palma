@@ -1,0 +1,212 @@
+{
+  "cad_and_roof_checks": [
+    {
+      "object": "V06_CAD_P0_W01",
+      "max_vertex_error_m": 0.0
+    },
+    {
+      "object": "V06_CAD_P0_W02",
+      "max_vertex_error_m": 0.0
+    },
+    {
+      "object": "V06_CAD_P0_W03",
+      "max_vertex_error_m": 0.0
+    },
+    {
+      "object": "V06_CAD_P0_W04",
+      "max_vertex_error_m": 0.0
+    },
+    {
+      "object": "V06_CAD_P0_W05",
+      "max_vertex_error_m": 0.0
+    },
+    {
+      "object": "V06_CAD_P0_W06",
+      "max_vertex_error_m": 0.0
+    },
+    {
+      "object": "V06_CAD_P0_W07",
+      "max_vertex_error_m": 0.0
+    },
+    {
+      "object": "V06_CAD_P0_W08",
+      "max_vertex_error_m": 0.0
+    },
+    {
+      "object": "V06_CAD_P0_W09",
+      "max_vertex_error_m": 0.0
+    },
+    {
+      "object": "V06_CAD_DOOR_LEAF_8CD5CB",
+      "max_vertex_error_m": 0.0
+    },
+    {
+      "object": "V06_CAD_DOOR_LEAF_9FA184C2",
+      "max_vertex_error_m": 0.0
+    },
+    {
+      "object": "V06_CAD_DOOR_LEAF_9FA184D6",
+      "max_vertex_error_m": 0.0
+    },
+    {
+      "object": "V06_CAD_DOOR_LEAF_9FA184D9",
+      "max_vertex_error_m": 0.0
+    },
+    {
+      "object": "V06_CAD_DOOR_LEAF_9FA184E2",
+      "max_vertex_error_m": 0.0
+    },
+    {
+      "object": "V06_CAD_P0_SLAB",
+      "max_vertex_error_m": 0.0
+    },
+    {
+      "object": "V06_CAD_P1_W01",
+      "max_vertex_error_m": 0.0
+    },
+    {
+      "object": "V06_CAD_P1_W02",
+      "max_vertex_error_m": 0.0
+    },
+    {
+      "object": "V06_CAD_P1_W03",
+      "max_vertex_error_m": 0.0
+    },
+    {
+      "object": "V06_CAD_P1_W04",
+      "max_vertex_error_m": 0.0
+    },
+    {
+      "object": "V06_CAD_P1_W05",
+      "max_vertex_error_m": 0.0
+    },
+    {
+      "object": "V06_CAD_P1_W06",
+      "max_vertex_error_m": 0.0
+    },
+    {
+      "object": "V06_CAD_P1_W07",
+      "max_vertex_error_m": 0.0
+    },
+    {
+      "object": "V06_CAD_P1_W08",
+      "max_vertex_error_m": 0.0
+    },
+    {
+      "object": "V06_CAD_P1_W09",
+      "max_vertex_error_m": 0.0
+    },
+    {
+      "object": "V06_CAD_P1_FACADE_POST_9FB35684",
+      "max_vertex_error_m": 0.0
+    },
+    {
+      "object": "V06_CAD_P1_FACADE_POST_9FB3568A",
+      "max_vertex_error_m": 0.0
+    },
+    {
+      "object": "V06_CAD_P1_FACADE_POST_9FB3568C",
+      "max_vertex_error_m": 0.0
+    },
+    {
+      "object": "V06_CAD_P1_FACADE_POST_9FB356A1",
+      "max_vertex_error_m": 0.0
+    },
+    {
+      "object": "V06_CAD_P1_FACADE_POST_9FB35964",
+      "max_vertex_error_m": 0.0
+    },
+    {
+      "object": "V06_CAD_DOOR_LEAF_9FB356BB",
+      "max_vertex_error_m": 0.0
+    },
+    {
+      "object": "V06_CAD_P1_SLAB_WITH_STAIR_VOID",
+      "max_vertex_error_m": 0.0
+    },
+    {
+      "object": "V06_CAD_P1_TERRACE_ENVELOPE",
+      "max_vertex_error_m": 0.0
+    },
+    {
+      "object": "V06_ROOF_SLOPE_0",
+      "max_vertex_error_m": 0.0
+    },
+    {
+      "object": "V06_ROOF_SLOPE_1",
+      "max_vertex_error_m": 0.0
+    }
+  ],
+  "pool_water_mesh_size_m": [
+    2.997999668121338,
+    1.997999668121338,
+    0.7190001010894775
+  ],
+  "priority_image_reviews": [
+    {
+      "id": "suite-a",
+      "preview_inspected": true,
+      "scale": "source CAD architecture retained, furniture proposed in metres",
+      "materials": "builder categories retained; exact product references provisional",
+      "lighting": "rendered study; physical installation not validated",
+      "geometry": "no newly observed camera blockage; inherited architectural issues remain",
+      "approval": "4K study allowed; not final approved"
+    },
+    {
+      "id": "children-a",
+      "preview_inspected": true,
+      "scale": "source CAD architecture retained, furniture proposed in metres",
+      "materials": "builder categories retained; exact product references provisional",
+      "lighting": "rendered study; physical installation not validated",
+      "geometry": "no newly observed camera blockage; inherited architectural issues remain",
+      "approval": "4K study allowed; not final approved"
+    },
+    {
+      "id": "living-a",
+      "preview_inspected": true,
+      "scale": "source CAD architecture retained, furniture proposed in metres",
+      "materials": "builder categories retained; exact product references provisional",
+      "lighting": "rendered study; physical installation not validated",
+      "geometry": "no newly observed camera blockage; inherited architectural issues remain",
+      "approval": "4K study allowed; not final approved"
+    },
+    {
+      "id": "wide-a",
+      "preview_inspected": true,
+      "scale": "source CAD architecture retained, furniture proposed in metres",
+      "materials": "builder categories retained; exact product references provisional",
+      "lighting": "rendered study; physical installation not validated",
+      "geometry": "no newly observed camera blockage; inherited architectural issues remain",
+      "approval": "4K study allowed; not final approved"
+    },
+    {
+      "id": "kitchen-a",
+      "preview_inspected": true,
+      "scale": "source CAD architecture retained, furniture proposed in metres",
+      "materials": "builder categories retained; exact product references provisional",
+      "lighting": "rendered study; physical installation not validated",
+      "geometry": "no newly observed camera blockage; inherited architectural issues remain",
+      "approval": "4K study allowed; not final approved"
+    },
+    {
+      "id": "terrace-a",
+      "preview_inspected": true,
+      "scale": "source CAD architecture retained, furniture proposed in metres",
+      "materials": "builder categories retained; exact product references provisional",
+      "lighting": "rendered study; physical installation not validated",
+      "geometry": "no newly observed camera blockage; inherited architectural issues remain",
+      "approval": "4K study allowed; not final approved"
+    }
+  ],
+  "v05_preserved": true,
+  "architectural_approval": false,
+  "known_issues": [
+    "terrace upper-step headroom 1.64m",
+    "stair landing compatibility",
+    "door and facade reveal detailing",
+    "fixture product selection",
+    "bathroom cladding extents",
+    "pool structure and guards"
+  ],
+  "all_24_previews_rendered": true
+}

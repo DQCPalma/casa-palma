@@ -262,5 +262,19 @@
       1600,
       900
     ]
+  },
+  "visual_v06": {
+    "master": "model/blender/Casa_Palma_Master_v06.blend",
+    "gallery": "model/visual-v06/index.html",
+    "status": "presentation_studies_not_approved_final",
+    "previews": 24,
+    "native_4k_studies": 6,
+    "resolution": [
+      3840,
+      2160
+    ],
+    "architecture_validated": false,
+    "lossless_masters": "local_ignored_originals_with_manifest",
+    "children_layout": "working_assumption_reversible_furniture_fit"
   }
 }

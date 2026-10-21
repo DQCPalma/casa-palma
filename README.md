@@ -1,5 +1,7 @@
 # CASA PALMA
 
+> **Visita visual v06:** [galeria de todos os espaços](model/visual-v06/index.html) · [relatório](docs/VISUAL_V06.md). 24 previews e seis estudos 4K nativos; validação arquitetónica e aprovação final pendentes.
+
 > **Master v05:** [relatório](docs/INTERIORS_V05.md) · [galeria local](model/interiors-v05/index.html). Materiais do construtor, vidro recuado e piscina específica; três pilotos Cycles. Produção e validação ainda incompletas.
 
 

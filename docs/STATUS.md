@@ -1,3 +1,10 @@
+# Edição visual v06 — 21 outubro 2026
+
+- Master v06 independente, 24 enquadramentos cobrindo todos os espaços; seis estudos 4K nativos Cycles/OptiX.
+- Galeria local `model/visual-v06/index.html` com pisos, ampliação, downloads e comparação v04/v05/v06.
+- Mobiliário, têxteis, WCs, arte e vegetação refinados; nenhum render marcado como final aprovado.
+- Permanecem escada, altura no acesso ao terraço, remates de vãos, produtos exatos e detalhes construtivos. Ver `VISUAL_V06.md`.
+
 # Estado atual — 21 outubro 2026
 
 ## Master v05 — primeira produção e pilotos, validação incompleta

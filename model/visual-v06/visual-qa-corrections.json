@@ -1,0 +1,45 @@
+{
+  "issues_fixed": [
+    "duplicated basin meshes",
+    "non-reflective mirror proxies",
+    "generic WC cistern blocks",
+    "missing ceiling over children WC",
+    "upper floor absent in P0 stair shot",
+    "cloth intersections",
+    "bevel faceting",
+    "blank artwork",
+    "master plant blobs"
+  ],
+  "still_pending": [
+    "CAD wall gaps/door reveal detailing",
+    "stair landing and headroom",
+    "product selections and exact fixture fittings",
+    "pool structural design"
+  ],
+  "added_details": [
+    "V06_D_P0_WC_ceiling",
+    "V06_D_P0_fitting_215_tap",
+    "V06_D_P0_fitting_192_tap",
+    "V06_D_P1_fitting_514_tap",
+    "V06_D_P0_fitting_223_suspended_body",
+    "V06_D_P0_fitting_223_seat",
+    "V06_D_P0_fitting_223_flush_plate",
+    "V06_D_P0_fitting_200_suspended_body",
+    "V06_D_P0_fitting_200_seat",
+    "V06_D_P0_fitting_200_flush_plate",
+    "V06_D_P1_fitting_509_suspended_body",
+    "V06_D_P1_fitting_509_seat",
+    "V06_D_P1_fitting_509_flush_plate",
+    "V06_D_master_shower_lining",
+    "V06_D_child_shower_lining",
+    "V06_D_social_shower_lining",
+    "V06_D_master_art_ground",
+    "V06_D_master_art_shape",
+    "V06_D_master_art_shape.001",
+    "V06_D_master_art_shape.002",
+    "V06_D_child_art_ground",
+    "V06_D_child_art_shape",
+    "V06_D_child_art_shape.001",
+    "V06_D_child_art_shape.002"
+  ]
+}

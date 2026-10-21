@@ -1,0 +1,10 @@
+{
+  "source_issue": "Inherited bed and crib bounding boxes overlap",
+  "bed_x_shift_m": -0.55,
+  "proposed_crib_outer_m": [
+    0.7,
+    1.36
+  ],
+  "nominal_bed_crib_gap_m": 0.5899999999999999,
+  "status": "loose_furniture_proposal_not_product_safety_certification"
+}

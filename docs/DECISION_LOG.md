@@ -103,3 +103,14 @@
 | Banco L | Teste deteta ~15 mm fora do envelope; deslocar provisoriamente X −.02 / Y +.03 m | Cabimento corrigido; circulação por validar |
 | Área | Envelope CAD 27.412315 m² difere da referência 28.73 m² | Registar divergência; não redimensionar terraço |
 | Visualização | Pilotos reais Cycles; luz de estúdio distinta de iluminação instalada | 1600 × 900, sem anúncio de final 4K |
+
+## 21-10-2026 — produção visual v06
+
+| Tema | Decisão / evidência | Estado |
+|---|---|---|
+| Abrangência | Pedido de duas vistas por espaço, mais seis 4K prioritárias | 24 previews e seis estudos 4K; aprovação final pendente |
+| Mobiliário | Refinar peças autorais sem alterar CAD | Propostas decorativas, não produtos contratados |
+| Infantil | Corrigir colisão cama/berço herdada; cama X −.55m, berço .70 × 1.36m | Proposta reversível; folga nominal .59m; não certificação |
+| WCs | Bacias sobre referências CAD; pedra sinterizada/cromados/lacado | Produtos e extensão dos acabamentos por validar |
+| Piscina | Manter 3 × 2 × ~.72m; aproximar linguagem da referência sem ampliar terraço | Comparação explícita; plataforma/vegetação não copiadas integralmente |
+| Arquivo | JPGs 4K e fontes no Git; PNGs sem perda locais com hashes | Evitar duplicação pesada no histórico; reprodução por script |

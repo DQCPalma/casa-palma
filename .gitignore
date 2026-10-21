@@ -28,3 +28,6 @@ __pycache__/
 !apps/legacy-site/dist/**
 *.blend1
 *.blend2
+
+# Reproducible lossless 4K masters; gallery JPGs and hashes are versioned.
+model/visual-v06/originals/
