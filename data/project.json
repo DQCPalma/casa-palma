@@ -221,5 +221,30 @@
       "child_bedroom_clearances",
       "interior_assembly_fit"
     ]
+  },
+  "architecture_v04": {
+    "file": "model/blender/Casa_Palma_Master_v04.blend",
+    "status": "roof_glazing_corrected_architectural_validation_incomplete",
+    "report": "docs/ARCHITECTURE_V04.md",
+    "gallery": "model/architecture-v04/index.html",
+    "roof": {
+      "ridge": "parallel_to_CAD_X_facades",
+      "eaves_m": 2,
+      "ridge_m": 3,
+      "datum": "living_room_floor_confirmed_by_client",
+      "height_status": "working_assumption"
+    },
+    "openings": 13,
+    "reversible_wall_cuts": 14,
+    "terrace_access": {
+      "width_m": 3.78,
+      "exterior_plane_shift_m": -0.8550057604,
+      "terrace_level_m": 0.36,
+      "level_status": "working_assumption",
+      "clear_height_m": 1.55,
+      "functional_access_validated": false
+    },
+    "footprints_preserved": 32,
+    "premium_next": "Await level/landing compatibility; then replace source furnishings while retaining traceability"
   }
 }

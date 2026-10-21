@@ -1,0 +1,350 @@
+{
+  "roof": {
+    "x0": -10.498000381,
+    "x1": -0.787000009,
+    "y0": -3.583542653,
+    "y1": 3.57164456,
+    "eaves": 2.0,
+    "ridge": 3.0,
+    "eaves_datum": "living_room_finished_floor_confirmed_by_client_2026-10-21",
+    "technical_band_width": 1.4,
+    "technical_band_bottom": 2.76,
+    "thickness": 0.12,
+    "direction": [
+      1.0,
+      -1.6579330500976547e-12
+    ],
+    "status": "orientation_client_corrected_heights_working_assumptions",
+    "evidence": [
+      "9FB35ADE",
+      "9FB35AE3",
+      "9FB35C1E",
+      "sala e cozinha c vista terraço.jpeg",
+      "app.js:102-105"
+    ]
+  },
+  "windows": [
+    {
+      "id": "P0_V01",
+      "floor": "P0",
+      "x0": 1.6951932984074538,
+      "x1": 3.775195777146452,
+      "y": 3.3466428808031075,
+      "source_symbol_y": 3.3466428808031075,
+      "width": 2.080002478738998,
+      "sill": 0.65,
+      "head": 2.2,
+      "kind": "window_with_sill",
+      "source_handles": [
+        "8FF180",
+        "8FF181"
+      ],
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "glass_thickness": 0.006,
+      "frame_width": 0.045,
+      "frame_depth": 0.07,
+      "plane_status": "retained_CAD_symbol_plane"
+    },
+    {
+      "id": "P0_V02",
+      "floor": "P0",
+      "x0": 10.310190819694512,
+      "x1": 11.025190819578109,
+      "y": 3.3466443184490204,
+      "source_symbol_y": 3.3466443184490204,
+      "width": 0.714999999883597,
+      "sill": 0.65,
+      "head": 2.2,
+      "kind": "window_with_sill",
+      "source_handles": [
+        "9FB34D16",
+        "9FB34D17"
+      ],
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "glass_thickness": 0.006,
+      "frame_width": 0.045,
+      "frame_depth": 0.07,
+      "plane_status": "retained_CAD_symbol_plane"
+    },
+    {
+      "id": "P0_V03",
+      "floor": "P0",
+      "x0": 8.330190819671422,
+      "x1": 9.800190819663925,
+      "y": 3.3466443184531425,
+      "source_symbol_y": 3.3466443184531425,
+      "width": 1.4699999999925026,
+      "sill": 0.65,
+      "head": 2.2,
+      "kind": "window_with_sill",
+      "source_handles": [
+        "8B4A41:1",
+        "8B4A41:2"
+      ],
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "glass_thickness": 0.006,
+      "frame_width": 0.045,
+      "frame_depth": 0.07,
+      "plane_status": "retained_CAD_symbol_plane"
+    },
+    {
+      "id": "P0_V04",
+      "floor": "P0",
+      "x0": 6.360190819633566,
+      "x1": 7.820190819638011,
+      "y": 3.346644318442178,
+      "source_symbol_y": 3.346644318442178,
+      "width": 1.4600000000044453,
+      "sill": 0.65,
+      "head": 2.2,
+      "kind": "window_with_sill",
+      "source_handles": [
+        "8B4A4C:1",
+        "8B4A4C:2"
+      ],
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "glass_thickness": 0.006,
+      "frame_width": 0.045,
+      "frame_depth": 0.07,
+      "plane_status": "retained_CAD_symbol_plane"
+    },
+    {
+      "id": "P0_V05",
+      "floor": "P0",
+      "x0": 4.360190819590325,
+      "x1": 5.850190819585414,
+      "y": 3.3466443184480994,
+      "source_symbol_y": 3.3466443184480994,
+      "width": 1.4899999999950895,
+      "sill": 0.65,
+      "head": 2.2,
+      "kind": "window_with_sill",
+      "source_handles": [
+        "8B4A57:1",
+        "8B4A57:2"
+      ],
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "glass_thickness": 0.006,
+      "frame_width": 0.045,
+      "frame_depth": 0.07,
+      "plane_status": "retained_CAD_symbol_plane"
+    },
+    {
+      "id": "P1_V06",
+      "floor": "P1",
+      "x0": -10.198000093739857,
+      "x1": -8.03200009374995,
+      "y": 2.645456046823533,
+      "source_symbol_y": 2.645456046823533,
+      "width": 2.165999999989907,
+      "sill": 0.35,
+      "head": 1.95,
+      "kind": "low_sill_window",
+      "source_handles": [
+        "9FB35530",
+        "9FB35538"
+      ],
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "glass_thickness": 0.006,
+      "frame_width": 0.045,
+      "frame_depth": 0.07,
+      "plane_status": "retained_CAD_symbol_plane"
+    },
+    {
+      "id": "P1_V07",
+      "floor": "P1",
+      "x0": -3.7470000937134733,
+      "x1": -2.1820000937024586,
+      "y": 2.645456046821658,
+      "source_symbol_y": 2.645456046821658,
+      "width": 1.5650000000110147,
+      "sill": 0.35,
+      "head": 1.95,
+      "kind": "low_sill_window",
+      "source_handles": [
+        "9FB35533",
+        "9FB3553B"
+      ],
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "glass_thickness": 0.006,
+      "frame_width": 0.045,
+      "frame_depth": 0.07,
+      "plane_status": "retained_CAD_symbol_plane"
+    },
+    {
+      "id": "P1_V08",
+      "floor": "P1",
+      "x0": -7.757000008585949,
+      "x1": -3.9770000086203128,
+      "y": -3.583542653124123,
+      "source_symbol_y": -2.7285368927277225,
+      "width": 3.7799999999656366,
+      "sill": 0.36,
+      "head": 2.0,
+      "kind": "sliding_terrace_door",
+      "source_handles": [
+        "9FB355D5",
+        "9FB355D6",
+        "9FB35C1E",
+        "9FB35674",
+        "9FB355CD",
+        "9FB355EB",
+        "9FB355EC",
+        "9FB355ED"
+      ],
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "glass_thickness": 0.006,
+      "frame_width": 0.045,
+      "frame_depth": 0.07,
+      "plane_status": "client_requested_outer_facade_interpretation_conflicts_with_inset_CAD_symbol"
+    },
+    {
+      "id": "P1_V09",
+      "floor": "P1",
+      "x0": -1.9020000086056439,
+      "x1": -0.7870000084671069,
+      "y": -3.42854266584279,
+      "source_symbol_y": -3.42854266584279,
+      "width": 1.115000000138537,
+      "sill": 0.35,
+      "head": 1.95,
+      "kind": "fixed_glazing_provisional",
+      "source_handles": [
+        "9FB35676",
+        "9FB3567B"
+      ],
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "glass_thickness": 0.006,
+      "frame_width": 0.045,
+      "frame_depth": 0.07,
+      "plane_status": "retained_CAD_symbol_plane"
+    },
+    {
+      "id": "P1_V10",
+      "floor": "P1",
+      "x0": -1.9370000936953824,
+      "x1": -0.937000093701733,
+      "y": 3.0454649759001695,
+      "source_symbol_y": 3.0454649759001695,
+      "width": 0.9999999999936494,
+      "sill": 0.35,
+      "head": 1.95,
+      "kind": "fixed_glazing_provisional",
+      "source_handles": [
+        "9FB3569F",
+        "9FB356A0"
+      ],
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "glass_thickness": 0.006,
+      "frame_width": 0.045,
+      "frame_depth": 0.07,
+      "plane_status": "retained_CAD_symbol_plane"
+    },
+    {
+      "id": "P1_V11",
+      "floor": "P1",
+      "x0": -3.7070000085957275,
+      "x1": -2.1220000086068374,
+      "y": -3.428542665860517,
+      "source_symbol_y": -3.428542665860517,
+      "width": 1.5849999999888902,
+      "sill": 0.35,
+      "head": 1.95,
+      "kind": "low_sill_window",
+      "source_handles": [
+        "9FB35878",
+        "9FB35879"
+      ],
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "glass_thickness": 0.006,
+      "frame_width": 0.045,
+      "frame_depth": 0.07,
+      "plane_status": "retained_CAD_symbol_plane"
+    },
+    {
+      "id": "P1_V12",
+      "floor": "P1",
+      "x0": -7.777000093737922,
+      "x1": -6.007000093729198,
+      "y": 2.945456046695966,
+      "source_symbol_y": 2.945456046695966,
+      "width": 1.7700000000087233,
+      "sill": 1.05,
+      "head": 1.65,
+      "kind": "horizontal_window",
+      "source_handles": [
+        "9FB35ADE",
+        "9FB35ADF"
+      ],
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "glass_thickness": 0.006,
+      "frame_width": 0.045,
+      "frame_depth": 0.07,
+      "plane_status": "retained_CAD_symbol_plane"
+    },
+    {
+      "id": "P1_V13",
+      "floor": "P1",
+      "x0": -5.7770000937181525,
+      "x1": -4.007000093722576,
+      "y": 2.9454560466992366,
+      "source_symbol_y": 2.9454560466992366,
+      "width": 1.7699999999955764,
+      "sill": 1.05,
+      "head": 1.65,
+      "kind": "horizontal_window",
+      "source_handles": [
+        "9FB35AE3",
+        "9FB35AE4"
+      ],
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "glass_thickness": 0.006,
+      "frame_width": 0.045,
+      "frame_depth": 0.07,
+      "plane_status": "retained_CAD_symbol_plane"
+    }
+  ],
+  "registration": {
+    "P0": [
+      0,
+      0,
+      0
+    ],
+    "P1": [
+      11.907190828,
+      1.245186972,
+      2.8
+    ],
+    "status": "working_assumption_NOT_VALIDATED",
+    "basis": "X: common right wall and 1m stair width; Y: rear outside WC walls; Z: 2.50m clear + hypothetical 0.30m slab",
+    "conflicts": [
+      "P0 and P1 stair cut representations do not establish continuous rise or shared landing.",
+      "Front facade is offset after rear-wall registration; eaves and roof projection unresolved.",
+      "P0 initial winding treads conflict with literal straight-stair intent; retain CAD references."
+    ]
+  },
+  "terrace": {
+    "level": 0.36,
+    "step_rise": 0.12,
+    "tread": 0.26,
+    "step_lines": [
+      "9FB355ED",
+      "9FB355EC",
+      "9FB355EB"
+    ],
+    "status": "plan_treads_CAD_rises_hypothesis"
+  },
+  "conflicts": [
+    "At +0.36m terrace, 2.00m eaves leave only 1.64m opening height. Requires level/head/eaves clarification; no safe-clearance claim.",
+    "Terrace CAD glazing symbol is at stair foot, 0.855m inside the exterior line; client requests exterior plane, corroborated qualitatively by photos.",
+    "P0/P1 stair registration and landing remain provisional; no floor plan deformation allowed."
+  ],
+  "photos": [
+    "sala1.jpeg",
+    "sala3 com vista terraço.jpeg",
+    "sala e cozinha c vista terraço.jpeg",
+    "terraço3.jpeg",
+    "quarto1-3.jpeg"
+  ],
+  "preserved_v03_sha256": "b195eaeeba3c077488b5af7b1abed71ac489b74489409bf3c4912ded0f8445f6"
+}

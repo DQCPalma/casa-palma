@@ -1,0 +1,121 @@
+{
+  "date": "2026-10-21",
+  "status": "architecture_incomplete_known_headroom_conflict",
+  "files": [
+    {
+      "path": "model/blender/Casa_Palma_Master_v04.blend",
+      "bytes": 2446621,
+      "sha256": "f9e65a7e9bcec51e25a07a0c4c34ad10a1b0ca819d421fe826a5ef2627c8dbde"
+    },
+    {
+      "path": "model/architecture-v04/build-report.json",
+      "bytes": 19362,
+      "sha256": "5710bce34787b630a7ea53079068174c7cd37707d4e68689b81ab0d0603fe64d"
+    },
+    {
+      "path": "model/architecture-v04/footprint-projections.json",
+      "bytes": 67455,
+      "sha256": "44b0d9f15983933e4fb92206eb5b90c93eeed4409fe4f1b93f64ed123f2e89e5"
+    },
+    {
+      "path": "model/architecture-v04/footprint-verification.json",
+      "bytes": 3353,
+      "sha256": "279507bce977465df585c1ba3aabb715f177e77c4ab60be2287b5d20fcb28ecd"
+    },
+    {
+      "path": "model/architecture-v04/geometric-verification.json",
+      "bytes": 6307,
+      "sha256": "c5fa123e32fd7af78e1dcda3855e259cb71bff3fc9add0db690e2a1192af7de5"
+    },
+    {
+      "path": "model/architecture-v04/index.html",
+      "bytes": 4048,
+      "sha256": "feb6016b2f1ee967a450f81ecbdeedec52abe65f5cbd1ff052b1dcd41ebfb5fa"
+    },
+    {
+      "path": "model/architecture-v04/opening-cuts.json",
+      "bytes": 2121,
+      "sha256": "f3283450cb8137f6e858f6b96c985f18664171c2c2e5179a86a1b86958568b4d"
+    },
+    {
+      "path": "model/architecture-v04/parameters.json",
+      "bytes": 9957,
+      "sha256": "d5ae3d5ee91b34fb96c3c1344accfd00e32cd7d0080382edd5c8b6dc4b6d994d"
+    },
+    {
+      "path": "model/architecture-v04/program-audit.json",
+      "bytes": 38915,
+      "sha256": "449cd0d8e057f8d6d176397490b312de9e5de6789efeb9762c8c512a5e8b993c"
+    },
+    {
+      "path": "model/architecture-v04/section-access-conflict.png",
+      "bytes": 70055,
+      "sha256": "ad0aad8a1dceb73aae051edfca769cdd47754be9a914902ec55951ee09b867bc"
+    },
+    {
+      "path": "model/architecture-v04/section-roof.png",
+      "bytes": 90188,
+      "sha256": "5e2297bc8e13013a19f8a9e16dd5fec4c2815b869fcaf18457dd61bdc4bf6cc4"
+    },
+    {
+      "path": "model/architecture-v04/v03-roof-matched.png",
+      "bytes": 1476078,
+      "sha256": "c650a2f60e4711b98c9585690a278ba400eb4ad71c6f9197621e4723d6ee28c3"
+    },
+    {
+      "path": "model/architecture-v04/v04-axon-P0.png",
+      "bytes": 1515908,
+      "sha256": "e0be9e6306703b198cf8c48acc1a2dfe7fec01f4d9c559f5cf820b54bd071c89"
+    },
+    {
+      "path": "model/architecture-v04/v04-axon-P1.png",
+      "bytes": 1608926,
+      "sha256": "fa4bfbdfecfc7faf7be2d63dc6ff8b77871e68ba3c9a2a4eda140dba96186941"
+    },
+    {
+      "path": "model/architecture-v04/v04-duplex-roof.png",
+      "bytes": 1434583,
+      "sha256": "22e22185f37a6246a22fe1c0c3064f3dbb70fc104be9925efbdb08d246fe7ce2"
+    },
+    {
+      "path": "model/architecture-v04/v04-kitchen.png",
+      "bytes": 1352479,
+      "sha256": "1100966181e20a9586472cfb0a825d8bcd50cccc242ecdf1811e2084c3bcfc91"
+    },
+    {
+      "path": "model/architecture-v04/v04-living.png",
+      "bytes": 1425173,
+      "sha256": "412db8f467591a7fb0173bebc573ca353c5f97550ab11637d81c221b48fb1542"
+    },
+    {
+      "path": "model/architecture-v04/v04-plan-P0.png",
+      "bytes": 1499149,
+      "sha256": "27d3b5349fb9c52009ca9f743b0d0cefaf50c766f1f8793eb02e6a1130a3c9c0"
+    },
+    {
+      "path": "model/architecture-v04/v04-plan-P1.png",
+      "bytes": 1519161,
+      "sha256": "37bb310882bff1c6267d5720db70bfbc9b2a4ee326a8a8c647d611b57a383de4"
+    },
+    {
+      "path": "model/architecture-v04/v04-roof.png",
+      "bytes": 1420596,
+      "sha256": "6968b7ade3b5861951df4a211dbf6b72c35fa7341446b38dcb5acff77a3e911c"
+    },
+    {
+      "path": "model/architecture-v04/v04-terrace-exterior.png",
+      "bytes": 1285790,
+      "sha256": "6b921256478708cf446405e980a1d2f8fac29daa389cb7c14625e4ec25f81d66"
+    },
+    {
+      "path": "model/architecture-v04/v04-terrace-interior.png",
+      "bytes": 1291574,
+      "sha256": "df92f529c92992f8ba2a7620436d13364c9b5e5819d48678560473cd35b7343a"
+    },
+    {
+      "path": "model/architecture-v04/v04-threshold.png",
+      "bytes": 1310002,
+      "sha256": "50e7650c624f34d39490258f53fe4c98d0f33f871b6516f3ba7c2a98cbe15ffd"
+    }
+  ]
+}

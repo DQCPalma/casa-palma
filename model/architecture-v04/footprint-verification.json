@@ -1,0 +1,134 @@
+{
+  "passed": true,
+  "components": [
+    {
+      "object": "V04_CAD_P0_W01",
+      "footprint_symmetric_difference_m2": 0.0
+    },
+    {
+      "object": "V04_CAD_P0_W02",
+      "footprint_symmetric_difference_m2": 0.0
+    },
+    {
+      "object": "V04_CAD_P0_W03",
+      "footprint_symmetric_difference_m2": 0.0
+    },
+    {
+      "object": "V04_CAD_P0_W04",
+      "footprint_symmetric_difference_m2": 0.0
+    },
+    {
+      "object": "V04_CAD_P0_W05",
+      "footprint_symmetric_difference_m2": 0.0
+    },
+    {
+      "object": "V04_CAD_P0_W06",
+      "footprint_symmetric_difference_m2": 0.0
+    },
+    {
+      "object": "V04_CAD_P0_W07",
+      "footprint_symmetric_difference_m2": 0.0
+    },
+    {
+      "object": "V04_CAD_P0_W08",
+      "footprint_symmetric_difference_m2": 0.0
+    },
+    {
+      "object": "V04_CAD_P0_W09",
+      "footprint_symmetric_difference_m2": 0.0
+    },
+    {
+      "object": "V04_CAD_DOOR_LEAF_8CD5CB",
+      "footprint_symmetric_difference_m2": 0.0
+    },
+    {
+      "object": "V04_CAD_DOOR_LEAF_9FA184C2",
+      "footprint_symmetric_difference_m2": 0.0
+    },
+    {
+      "object": "V04_CAD_DOOR_LEAF_9FA184D6",
+      "footprint_symmetric_difference_m2": 0.0
+    },
+    {
+      "object": "V04_CAD_DOOR_LEAF_9FA184D9",
+      "footprint_symmetric_difference_m2": 0.0
+    },
+    {
+      "object": "V04_CAD_DOOR_LEAF_9FA184E2",
+      "footprint_symmetric_difference_m2": 0.0
+    },
+    {
+      "object": "V04_CAD_P0_SLAB",
+      "footprint_symmetric_difference_m2": 0.0
+    },
+    {
+      "object": "V04_CAD_P1_W01",
+      "footprint_symmetric_difference_m2": 0.0
+    },
+    {
+      "object": "V04_CAD_P1_W02",
+      "footprint_symmetric_difference_m2": 0.0
+    },
+    {
+      "object": "V04_CAD_P1_W03",
+      "footprint_symmetric_difference_m2": 0.0
+    },
+    {
+      "object": "V04_CAD_P1_W04",
+      "footprint_symmetric_difference_m2": 0.0
+    },
+    {
+      "object": "V04_CAD_P1_W05",
+      "footprint_symmetric_difference_m2": 0.0
+    },
+    {
+      "object": "V04_CAD_P1_W06",
+      "footprint_symmetric_difference_m2": 0.0
+    },
+    {
+      "object": "V04_CAD_P1_W07",
+      "footprint_symmetric_difference_m2": 0.0
+    },
+    {
+      "object": "V04_CAD_P1_W08",
+      "footprint_symmetric_difference_m2": 0.0
+    },
+    {
+      "object": "V04_CAD_P1_W09",
+      "footprint_symmetric_difference_m2": 0.0
+    },
+    {
+      "object": "V04_CAD_P1_FACADE_POST_9FB35684",
+      "footprint_symmetric_difference_m2": 0.0
+    },
+    {
+      "object": "V04_CAD_P1_FACADE_POST_9FB3568A",
+      "footprint_symmetric_difference_m2": 0.0
+    },
+    {
+      "object": "V04_CAD_P1_FACADE_POST_9FB3568C",
+      "footprint_symmetric_difference_m2": 0.0
+    },
+    {
+      "object": "V04_CAD_P1_FACADE_POST_9FB356A1",
+      "footprint_symmetric_difference_m2": 0.0
+    },
+    {
+      "object": "V04_CAD_P1_FACADE_POST_9FB35964",
+      "footprint_symmetric_difference_m2": 0.0
+    },
+    {
+      "object": "V04_CAD_DOOR_LEAF_9FB356BB",
+      "footprint_symmetric_difference_m2": 0.0
+    },
+    {
+      "object": "V04_CAD_P1_SLAB_WITH_STAIR_VOID",
+      "footprint_symmetric_difference_m2": 0.0
+    },
+    {
+      "object": "V04_CAD_P1_TERRACE_ENVELOPE",
+      "footprint_symmetric_difference_m2": 0.0
+    }
+  ],
+  "scope": "Full projected base mesh footprints; cutters intentionally alter opening volumes, not wall placement."
+}

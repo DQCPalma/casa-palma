@@ -1,0 +1,270 @@
+{
+  "roof_ridge_parallel_to_facades": true,
+  "eaves_above_living_floor_m": 2.0000001907348635,
+  "ridge_above_living_floor_m": 3.0000001907348635,
+  "CAD_xy_bounds": [
+    {
+      "object": "V04_CAD_P0_W01",
+      "xy_bounds_preserved": true
+    },
+    {
+      "object": "V04_CAD_P0_W02",
+      "xy_bounds_preserved": true
+    },
+    {
+      "object": "V04_CAD_P0_W03",
+      "xy_bounds_preserved": true
+    },
+    {
+      "object": "V04_CAD_P0_W04",
+      "xy_bounds_preserved": true
+    },
+    {
+      "object": "V04_CAD_P0_W05",
+      "xy_bounds_preserved": true
+    },
+    {
+      "object": "V04_CAD_P0_W06",
+      "xy_bounds_preserved": true
+    },
+    {
+      "object": "V04_CAD_P0_W07",
+      "xy_bounds_preserved": true
+    },
+    {
+      "object": "V04_CAD_P0_W08",
+      "xy_bounds_preserved": true
+    },
+    {
+      "object": "V04_CAD_P0_W09",
+      "xy_bounds_preserved": true
+    },
+    {
+      "object": "V04_CAD_DOOR_LEAF_8CD5CB",
+      "xy_bounds_preserved": true
+    },
+    {
+      "object": "V04_CAD_DOOR_LEAF_9FA184C2",
+      "xy_bounds_preserved": true
+    },
+    {
+      "object": "V04_CAD_DOOR_LEAF_9FA184D6",
+      "xy_bounds_preserved": true
+    },
+    {
+      "object": "V04_CAD_DOOR_LEAF_9FA184D9",
+      "xy_bounds_preserved": true
+    },
+    {
+      "object": "V04_CAD_DOOR_LEAF_9FA184E2",
+      "xy_bounds_preserved": true
+    },
+    {
+      "object": "V04_CAD_P0_SLAB",
+      "xy_bounds_preserved": true
+    },
+    {
+      "object": "V04_CAD_P1_W01",
+      "xy_bounds_preserved": true
+    },
+    {
+      "object": "V04_CAD_P1_W02",
+      "xy_bounds_preserved": true
+    },
+    {
+      "object": "V04_CAD_P1_W03",
+      "xy_bounds_preserved": true
+    },
+    {
+      "object": "V04_CAD_P1_W04",
+      "xy_bounds_preserved": true
+    },
+    {
+      "object": "V04_CAD_P1_W05",
+      "xy_bounds_preserved": true
+    },
+    {
+      "object": "V04_CAD_P1_W06",
+      "xy_bounds_preserved": true
+    },
+    {
+      "object": "V04_CAD_P1_W07",
+      "xy_bounds_preserved": true
+    },
+    {
+      "object": "V04_CAD_P1_W08",
+      "xy_bounds_preserved": true
+    },
+    {
+      "object": "V04_CAD_P1_W09",
+      "xy_bounds_preserved": true
+    },
+    {
+      "object": "V04_CAD_P1_FACADE_POST_9FB35684",
+      "xy_bounds_preserved": true
+    },
+    {
+      "object": "V04_CAD_P1_FACADE_POST_9FB3568A",
+      "xy_bounds_preserved": true
+    },
+    {
+      "object": "V04_CAD_P1_FACADE_POST_9FB3568C",
+      "xy_bounds_preserved": true
+    },
+    {
+      "object": "V04_CAD_P1_FACADE_POST_9FB356A1",
+      "xy_bounds_preserved": true
+    },
+    {
+      "object": "V04_CAD_P1_FACADE_POST_9FB35964",
+      "xy_bounds_preserved": true
+    },
+    {
+      "object": "V04_CAD_DOOR_LEAF_9FB356BB",
+      "xy_bounds_preserved": true
+    },
+    {
+      "object": "V04_CAD_P1_SLAB_WITH_STAIR_VOID",
+      "xy_bounds_preserved": true
+    },
+    {
+      "object": "V04_CAD_P1_TERRACE_ENVELOPE",
+      "xy_bounds_preserved": true
+    }
+  ],
+  "openings": [
+    {
+      "id": "P0_V01",
+      "opening_ray_blockers": [],
+      "wall_opening_clear": true,
+      "glass_max_plane_offset_m": 0.00899997270679398
+    },
+    {
+      "id": "P0_V02",
+      "opening_ray_blockers": [],
+      "wall_opening_clear": true,
+      "glass_max_plane_offset_m": 0.008999979841232353
+    },
+    {
+      "id": "P0_V03",
+      "opening_ray_blockers": [],
+      "wall_opening_clear": true,
+      "glass_max_plane_offset_m": 0.008999979845354389
+    },
+    {
+      "id": "P0_V04",
+      "opening_ray_blockers": [],
+      "wall_opening_clear": true,
+      "glass_max_plane_offset_m": 0.008999979834389826
+    },
+    {
+      "id": "P0_V05",
+      "opening_ray_blockers": [],
+      "wall_opening_clear": true,
+      "glass_max_plane_offset_m": 0.008999979840311312
+    },
+    {
+      "id": "P1_V06",
+      "opening_ray_blockers": [],
+      "wall_opening_clear": true,
+      "glass_max_plane_offset_m": 0.00899996195402597
+    },
+    {
+      "id": "P1_V07",
+      "opening_ray_blockers": [],
+      "wall_opening_clear": true,
+      "glass_max_plane_offset_m": 0.008999961952151025
+    },
+    {
+      "id": "P1_V08",
+      "opening_ray_blockers": [],
+      "wall_opening_clear": true,
+      "glass_max_plane_offset_m": 0.008999964418800577
+    },
+    {
+      "id": "P1_V09",
+      "opening_ray_blockers": [],
+      "wall_opening_clear": true,
+      "glass_max_plane_offset_m": 0.008999948527238288
+    },
+    {
+      "id": "P1_V10",
+      "opening_ray_blockers": [],
+      "wall_opening_clear": true,
+      "glass_max_plane_offset_m": 0.009000212594383328
+    },
+    {
+      "id": "P1_V11",
+      "opening_ray_blockers": [],
+      "wall_opening_clear": true,
+      "glass_max_plane_offset_m": 0.008999948544965441
+    },
+    {
+      "id": "P1_V12",
+      "opening_ray_blockers": [],
+      "wall_opening_clear": true,
+      "glass_max_plane_offset_m": 0.009000009510174323
+    },
+    {
+      "id": "P1_V13",
+      "opening_ray_blockers": [],
+      "wall_opening_clear": true,
+      "glass_max_plane_offset_m": 0.009000009513445484
+    }
+  ],
+  "terrace_horizontal_aperture_clear": true,
+  "terrace_clear_width_m": 1.8899999999828183,
+  "terrace_clear_height_m": 1.55,
+  "terrace_adequate_headroom": false,
+  "architectural_validation_complete": false,
+  "known_failures": [
+    "Terrace door clear height only 1.55m: +0.36m terrace vs 2.00m eaves; needs measured section. This must not be presented as a functional validated access.",
+    "Stair connection/landing still provisional."
+  ],
+  "roof_vertices": [
+    [
+      [
+        1.4091904163360596,
+        -2.338355779647827,
+        4.800000190734863
+      ],
+      [
+        11.120190620422363,
+        -2.338355779647827,
+        4.800000190734863
+      ],
+      [
+        11.120190620422363,
+        1.239237904548645,
+        5.800000190734863
+      ],
+      [
+        1.4091904163360596,
+        1.239237904548645,
+        5.800000190734863
+      ]
+    ],
+    [
+      [
+        1.4091904163360596,
+        1.239237904548645,
+        5.800000190734863
+      ],
+      [
+        11.120190620422363,
+        1.239237904548645,
+        5.800000190734863
+      ],
+      [
+        11.120190620422363,
+        4.816831588745117,
+        4.800000190734863
+      ],
+      [
+        1.4091904163360596,
+        4.816831588745117,
+        4.800000190734863
+      ]
+    ]
+  ]
+}

@@ -1,5 +1,15 @@
 # Estado atual — 21 outubro 2026
 
+## Master v04 — cobertura/vãos corrigidos, conflito vertical pendente
+
+- Novo `Casa_Palma_Master_v04.blend` guardado via Blender MCP; v03 preservada.
+- Cumeeira reconstruída paralela às fachadas, perfil 2/3/2 m, faixa técnica e fechos superiores; alturas de estudo.
+- Treze vãos diferenciados, caixilharia antracite, vidro com espessura, 14 recortes booleanos reversíveis e testes de abertura.
+- Grande vão levado à linha exterior, deslocamento 0,855 m, mantendo largura CAD 3,78 m. Divergência com símbolo CAD registada.
+- **Não validado:** cliente confirmou 2 m acima da sala; com patamar hipotético +0,36 m ficam apenas 1,55 m úteis. Corte e teste assinalam a falha. Escada/patamar e guarda exterior também pendentes.
+- 32 pegadas CAD preservadas (diferença de área zero), imagens inspecionadas e pilotos Cycles atualizados.
+- Relatório `ARCHITECTURE_V04.md`; galeria local `model/architecture-v04/index.html`. Não declarar arquitetura v04 concluída.
+
 ## Master v03 — híbrido e pilotos executados
 
 - Novo `model/blender/Casa_Palma_Master_v03.blend`, criado e guardado via Blender MCP; originais preservados.

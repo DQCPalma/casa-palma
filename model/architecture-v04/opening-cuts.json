@@ -1,0 +1,86 @@
+[
+  {
+    "wall": "V04_CAD_P0_W07",
+    "opening": "P0_V02",
+    "modifier": "OPENING_P0_V02",
+    "status": "non_destructive_CAD_width_cut"
+  },
+  {
+    "wall": "V04_CAD_P0_W07",
+    "opening": "P0_V03",
+    "modifier": "OPENING_P0_V03",
+    "status": "non_destructive_CAD_width_cut"
+  },
+  {
+    "wall": "V04_CAD_P0_W02",
+    "opening": "P0_V04",
+    "modifier": "OPENING_P0_V04",
+    "status": "non_destructive_CAD_width_cut"
+  },
+  {
+    "wall": "V04_CAD_P0_W02",
+    "opening": "P0_V05",
+    "modifier": "OPENING_P0_V05",
+    "status": "non_destructive_CAD_width_cut"
+  },
+  {
+    "wall": "V04_CAD_P1_W06",
+    "opening": "P1_V06",
+    "modifier": "OPENING_P1_V06",
+    "status": "non_destructive_CAD_width_cut"
+  },
+  {
+    "wall": "V04_CAD_P1_FACADE_POST_9FB3568C",
+    "opening": "P1_V07",
+    "modifier": "OPENING_P1_V07",
+    "status": "non_destructive_CAD_width_cut"
+  },
+  {
+    "wall": "V04_CAD_P1_W01",
+    "opening": "P1_V08",
+    "modifier": "OPENING_P1_V08",
+    "status": "non_destructive_CAD_width_cut"
+  },
+  {
+    "wall": "V04_CAD_P1_W08",
+    "opening": "P1_V09",
+    "modifier": "OPENING_P1_V09",
+    "status": "non_destructive_CAD_width_cut"
+  },
+  {
+    "wall": "V04_CAD_P1_FACADE_POST_9FB35964",
+    "opening": "P1_V09",
+    "modifier": "OPENING_P1_V09",
+    "status": "non_destructive_CAD_width_cut"
+  },
+  {
+    "wall": "V04_CAD_P1_FACADE_POST_9FB356A1",
+    "opening": "P1_V10",
+    "modifier": "OPENING_P1_V10",
+    "status": "non_destructive_CAD_width_cut"
+  },
+  {
+    "wall": "V04_CAD_P1_W03",
+    "opening": "P1_V11",
+    "modifier": "OPENING_P1_V11",
+    "status": "non_destructive_CAD_width_cut"
+  },
+  {
+    "wall": "V04_CAD_P1_FACADE_POST_9FB35964",
+    "opening": "P1_V11",
+    "modifier": "OPENING_P1_V11",
+    "status": "non_destructive_CAD_width_cut"
+  },
+  {
+    "wall": "V04_CAD_P1_FACADE_POST_9FB35684",
+    "opening": "P1_V12",
+    "modifier": "OPENING_P1_V12",
+    "status": "non_destructive_CAD_width_cut"
+  },
+  {
+    "wall": "V04_CAD_P1_FACADE_POST_9FB3568A",
+    "opening": "P1_V13",
+    "modifier": "OPENING_P1_V13",
+    "status": "non_destructive_CAD_width_cut"
+  }
+]

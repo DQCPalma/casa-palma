@@ -1,5 +1,18 @@
 # Decision Log
 
+## 21-10-2026 — correções arquitetónicas v04
+
+| Tema | Decisão / evidência | Estado |
+|---|---|---|
+| Cumeeira | Paralela às fachadas laterais; linhas CAD orientadas em X e fotografias confirmam interpretação | Geometria reconstruída, não rotação do objeto antigo |
+| Referencial vertical | Cliente respondeu «2,00 m acima do piso da sala» | Referencial confirmado; alturas aproximadas continuam hipóteses |
+| Vão sala–terraço | Manter largura CAD 3,78m e levar ao limite exterior `9FB35C1E`, −0,855m em Y | Correção solicitada; conflito com símbolo recuado explicitamente registado |
+| Níveis do acesso | Não aumentar cobertura nem baixar terraço para esconder incompatibilidade | Com +0,36m hipotéticos e 2m de cobertura: 1,55m úteis; NÃO acesso validado |
+| Caixilharias | Diferenciar horizontais, peitoril baixo e correr; perfis antracite, vidro de 6mm, remates e blackouts indicativos | Tipologias/alturas finais e fabricante pendentes |
+| Paredes | 14 recortes booleanos reversíveis, prolongamento vertical P1 até à cobertura | Pegadas de 32 componentes conservadas, erro de área zero |
+| Inspeção | Imagens comparativas, corte 2/3/2 e corte de conflito; testes geométricos executados | Correções verificadas, validação arquitetónica global incompleta |
+
+
 ## 21-10-2026 — integração v03 efetivamente executada
 
 | Tema | Ação / fundamento | Estado |
