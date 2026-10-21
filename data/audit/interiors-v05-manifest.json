@@ -1,0 +1,136 @@
+{
+  "date": "2026-10-21",
+  "status": "production_iteration_not_final",
+  "files": [
+    {
+      "path": "model/blender/Casa_Palma_Master_v05.blend",
+      "bytes": 2945414,
+      "sha256": "cca465deed0040644ea9bf74318e94200bb56b633fb5ad5d367657bd32a9931d"
+    },
+    {
+      "path": "model/interiors-v05/build-report.json",
+      "bytes": 1867,
+      "sha256": "488544a79d55687526c096f7372a7784a582cad26e4ebe86caefacc37203429e"
+    },
+    {
+      "path": "model/interiors-v05/Casa_Palma_Materials_v05.blend",
+      "bytes": 675452,
+      "sha256": "6a8197419a215d69335a98e7d924c992ae77960be2080b79ea1c26d33c0709c7"
+    },
+    {
+      "path": "model/interiors-v05/finish-matrix.csv",
+      "bytes": 28590,
+      "sha256": "4f98c303530ee13a1af688b5437e4e0256a1aba3332aece0b7098bf4836c26e6"
+    },
+    {
+      "path": "model/interiors-v05/finish-matrix.json",
+      "bytes": 50217,
+      "sha256": "94e636a6829e5fb0077b1c2a32107f489eb9b21d1269072dcfba804c1df05d29"
+    },
+    {
+      "path": "model/interiors-v05/finishes.json",
+      "bytes": 5754,
+      "sha256": "6ee8a5a28cb90aa4db3469914a0dbdc5d0672e0da420ac307bf854f668b93724"
+    },
+    {
+      "path": "model/interiors-v05/geometry-audit.json",
+      "bytes": 381941,
+      "sha256": "33532efba716d3a7ef25f923a80634a49b6d183b2fadcd82bfb56acd74232508"
+    },
+    {
+      "path": "model/interiors-v05/glazing-cad-comparison.png",
+      "bytes": 93761,
+      "sha256": "0ab787363823d4e4f53a2039e58cb7992cba0ffd2c524b410e26ceac56bd1736"
+    },
+    {
+      "path": "model/interiors-v05/index.html",
+      "bytes": 20751,
+      "sha256": "a36abd2b94ee3f8c17caeea6d5d3cdde7d1e7638e563d44b2997332e563f9a5b"
+    },
+    {
+      "path": "model/interiors-v05/material-library.json",
+      "bytes": 14779,
+      "sha256": "2e606c657ac8cb19a72f04f0d9a163fae8089a142b4884b3bfc8c01144fed268"
+    },
+    {
+      "path": "model/interiors-v05/pool-cad-fit.png",
+      "bytes": 51580,
+      "sha256": "04ac026aa243357ce615ac4bb38b783da43b9c51617c72a24a7c1ef6c0152655"
+    },
+    {
+      "path": "model/interiors-v05/pool-compatibility.json",
+      "bytes": 2374,
+      "sha256": "4a53e333c55428c195f41ef4e6b72031b694e4ce444eee32a3a6d92ad7bb1572"
+    },
+    {
+      "path": "model/interiors-v05/preservation-checks.json",
+      "bytes": 405,
+      "sha256": "eebea3a53006f76e6965bab3bcc87fe4746fcc9f3f22a0b64e29c8b4b9e8c18b"
+    },
+    {
+      "path": "model/interiors-v05/v05-kitchen.png",
+      "bytes": 1639133,
+      "sha256": "e25231f35dea89ee4a127e287ce863cc06152717c80f3ef4126846f7548fdbbd"
+    },
+    {
+      "path": "model/interiors-v05/v05-living.png",
+      "bytes": 1776682,
+      "sha256": "cf49925c33d38255d1f0bd765570fba96256868ecc4b1c46808882cd4319be6d"
+    },
+    {
+      "path": "model/interiors-v05/v05-terrace.png",
+      "bytes": 1772875,
+      "sha256": "bb698f560d65d9e27e2da69b478407b8b59c7ea41901e8b78a432a30ce8441a8"
+    },
+    {
+      "path": "scripts/blender_build_v05.py",
+      "bytes": 12021,
+      "sha256": "2763e108815a4e4176de85d35c3953bd989ed0f3552a418e04fdb76c24129a55"
+    },
+    {
+      "path": "scripts/blender_detail_v05.py",
+      "bytes": 8099,
+      "sha256": "f13d263d921601612082570e689b5324a01996c3bb8981833054278a12f99f48"
+    },
+    {
+      "path": "scripts/blender_finish_v05.py",
+      "bytes": 3257,
+      "sha256": "4800d6b9069cb17b0332c1c8eb1cbb5cee268fb69d5ffd4451a5909fcc1cf518"
+    },
+    {
+      "path": "scripts/blender_fit_v05.py",
+      "bytes": 543,
+      "sha256": "4a95ed2f95c2751aea821fa803af78b1a0e80ba47ce65f16e8455bdff98ab838"
+    },
+    {
+      "path": "scripts/blender_render_v05.py",
+      "bytes": 711,
+      "sha256": "11f21884455c6b7898b5dd94158293516e0219b35de9333a7a16c54ed6e1806b"
+    },
+    {
+      "path": "scripts/blender_verify_v05.py",
+      "bytes": 2831,
+      "sha256": "8815f1ea6f0910bec5f885098b7ab09fb9ea140f7af69b4156e44eaad7199e01"
+    },
+    {
+      "path": "scripts/prepare_finishes_v05.py",
+      "bytes": 5568,
+      "sha256": "4ccce50590e7ee9c56b32159d75fda86ff8f4125268e8ceb6532017fcec6fda1"
+    },
+    {
+      "path": "scripts/report_interiors_v05.py",
+      "bytes": 8446,
+      "sha256": "193caea1f67f46a2f906e97dfd5d9bed8315cd61ec9ca78db26396dee6110d17"
+    },
+    {
+      "path": "tests/test_v05_deliverables.py",
+      "bytes": 1628,
+      "sha256": "c8535022d57dfe6ce684d4c3dc60ecdd698bc3148f24647347561c6a1e933c52"
+    },
+    {
+      "path": "docs/INTERIORS_V05.md",
+      "bytes": 6777,
+      "sha256": "54444c218e79f5cba26b2b456238b815a5a147df80f5352b4f95cf07030401d3"
+    }
+  ]
+}

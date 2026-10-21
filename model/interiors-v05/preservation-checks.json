@@ -1,0 +1,22 @@
+[
+  {
+    "manifest": "architecture-v04-manifest.json",
+    "entries_checked": 23
+  },
+  {
+    "manifest": "hybrid-v03-manifest.json",
+    "entries_checked": 20
+  },
+  {
+    "manifest": "production-manifest.json",
+    "entries_checked": 5
+  },
+  {
+    "manifest": "production-v02-manifest.json",
+    "entries_checked": 14
+  },
+  {
+    "manifest": "recovery-manifest.json",
+    "entries_checked": 45
+  }
+]

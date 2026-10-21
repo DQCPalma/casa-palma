@@ -1,0 +1,86 @@
+{
+  "cad_envelope_area_m2": 27.412315,
+  "reference_area_m2": 28.73,
+  "difference_m2": -1.3176850000000009,
+  "pool_inside_envelope": true,
+  "pool_boundary_clearance_m": 0.15381302800000007,
+  "pool_shell_thickness_m": 0.1,
+  "shell_thickness_status": "geometric_placeholder_not_structural_sizing",
+  "pool_water_depth_actual_m": 0.7190001010894775,
+  "assemblies": [
+    {
+      "assembly": "P1_pool_v05",
+      "bounds": [
+        1.9500000476837158,
+        -7.78000020980835,
+        5.150000095367432,
+        -5.579999923706055
+      ],
+      "outside_envelope_area_m2": 0.0,
+      "within_envelope_tolerance_1mm": true,
+      "pool_overlap_area_m2": 0
+    },
+    {
+      "assembly": "P1_terrace_bench",
+      "bounds": [
+        5.460190296173096,
+        -5.119241714477539,
+        7.960190296173096,
+        -2.5708417892456055
+      ],
+      "outside_envelope_area_m2": 0.0,
+      "within_envelope_tolerance_1mm": true,
+      "pool_overlap_area_m2": 0.0
+    },
+    {
+      "assembly": "P1_terrace_table",
+      "bounds": [
+        6.482189655303955,
+        -4.32135534286499,
+        7.068190097808838,
+        -3.585355520248413
+      ],
+      "outside_envelope_area_m2": 0.0,
+      "within_envelope_tolerance_1mm": true,
+      "pool_overlap_area_m2": 0.0
+    },
+    {
+      "assembly": "P1_lounge",
+      "bounds": [
+        2.432190179824829,
+        -4.611355304718018,
+        3.9181902408599854,
+        -2.6753551959991455
+      ],
+      "outside_envelope_area_m2": 0.0,
+      "within_envelope_tolerance_1mm": true,
+      "pool_overlap_area_m2": 0.0
+    },
+    {
+      "assembly": "P1_pergola",
+      "bounds": [
+        2.390190362930298,
+        -5.233355522155762,
+        4.10019063949585,
+        -2.6933553218841553
+      ],
+      "outside_envelope_area_m2": 0.0,
+      "within_envelope_tolerance_1mm": true,
+      "pool_overlap_area_m2": 0.0
+    },
+    {
+      "assembly": "P1_barbecue",
+      "bounds": [
+        1.660190463066101,
+        -3.323354959487915,
+        2.250190496444702,
+        -2.6833550930023193
+      ],
+      "outside_envelope_area_m2": 0.0,
+      "within_envelope_tolerance_1mm": true,
+      "pool_overlap_area_m2": 0.0
+    }
+  ],
+  "method": "Conservative evaluated XY bounding rectangles by assembly; guards excluded as boundary elements. This is NOT circulation or load validation.",
+  "all_exterior_validated": false
+}
