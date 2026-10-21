@@ -75,7 +75,7 @@ for (f,key),items in groups.items():
     if kind in ['artwork','terrace_steps']:status='provisional_wall_mount_or_threshold_pending'
     placements.append(dict(assembly='P'+str(f)+'_'+key,floor=f,kind=kind,source_ids=[i['id'] for i in items],source_lines=sorted(set(i['line'] for i in items)),base_translation=base[f],local_adjustment=[dx,dy,0],plan_conflict_area_before_m2=before,plan_conflict_area_after_m2=after,status=status,scale=[sx,sy,1],scale_origin=list(scale_origin),adaptation=adaptation))
 result=dict(source_sha256=W['source_sha256'],coordinate_rule='CAD local X = originX - Three Z; CAD local Y = originY - Three X; CAD local Z = Three Y - floor level. Proper rigid rotation after Y-up conversion.',placements=placements,excluded=excluded,cad_registration=C['registration'],limitations=['Bounding-envelope wall/outer-contour screen only, not clearance or accessibility validation.','No global scale fit; sizes retained except explicitly recorded built-in wardrobe and L-bench adaptations.','Stair preserved as web hypothesis; landing and CAD void unresolved.','All interior placements remain provisional; CAD walls unchanged.'])
-(OUT/'placement.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+(OUT/'placement.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf-8',newline='\n')
 print('selected',sum(len(p['source_ids']) for p in placements),'assemblies',len(placements),'excluded',len(excluded));print(Counter(p['status'] for p in placements))
 for p in placements:
     if p['status']=='conflict_requires_review':print(p['assembly'],round(p['plan_conflict_area_after_m2'],3))

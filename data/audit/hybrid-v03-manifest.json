@@ -9,13 +9,13 @@
     },
     {
       "path": "model/hybrid-v03/blender-verification.json",
-      "bytes": 306264,
-      "sha256": "fa558d8326aeae6086b684292f247ee07becbcce039516abea40635829de1d7f"
+      "bytes": 291375,
+      "sha256": "1ad5d9d7f7eae8dc6ead5f739c59730f5cd2a22f0f7296e9ef086ba5f6d9c6ad"
     },
     {
       "path": "model/hybrid-v03/bounds.json",
-      "bytes": 171477,
-      "sha256": "1f459f24512fb047f10a7d14dc8623cd1151837d4dec08323ff73b3b8e4802ec"
+      "bytes": 163001,
+      "sha256": "abfcb6b074148feec126cf2f74bff6d9381c6242a692a1a69d61f0ecf2f88717"
     },
     {
       "path": "model/hybrid-v03/CAD-overlay-P0.png",
@@ -79,8 +79,8 @@
     },
     {
       "path": "model/hybrid-v03/independent-verification.json",
-      "bytes": 51361,
-      "sha256": "599e8c888bce10a2b6decb119429de108450152bd609aadced15b976942e8271"
+      "bytes": 48995,
+      "sha256": "e2c0a28edb4b1154484ae10806ad3b46c141cfb42ce4afae343f99c32496a1c3"
     },
     {
       "path": "model/hybrid-v03/index.html",
@@ -89,18 +89,18 @@
     },
     {
       "path": "model/hybrid-v03/pilot-verification.json",
-      "bytes": 1785,
-      "sha256": "b5cebb2f1cdab5b3f75433b6cdddc00c80d5d4b0392a7bb7576d176a3e2ee671"
+      "bytes": 1728,
+      "sha256": "d533e859d850b7952c2949878919ff5828a0f2c97831364152f27dc986472daf"
     },
     {
       "path": "model/hybrid-v03/placement.json",
-      "bytes": 71684,
-      "sha256": "2b0bc6ec9b0690ef28a61077b85f8b215bb77e89c5571119ade2b86863928189"
+      "bytes": 68241,
+      "sha256": "db1cf92ad574cfffb7b335e423578f5db0a3169862c326db9620a37e2334c9a6"
     },
     {
       "path": "model/hybrid-v03/review-report.json",
-      "bytes": 7546,
-      "sha256": "3814c5e16a7f8c9d8e778cc14ea7bdd88fa1de840b484a98676edac8aa688dfc"
+      "bytes": 7263,
+      "sha256": "3069558655965b209ff51939a97226bc0c325ab2e8e3fa361642000292379a19"
     }
   ]
 }

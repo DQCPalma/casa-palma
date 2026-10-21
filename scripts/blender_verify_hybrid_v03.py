@@ -27,6 +27,6 @@ for o in bpy.data.objects:
     err=max((v.co-w.co).length for v,w in zip(o.data.vertices,src.data.vertices));assert err==0
     assert [(m.type,m.thickness,m.offset) for m in o.modifiers]==[(m.type,m.thickness,m.offset) for m in src.modifiers]
     cad.append({'id':o['cad_component_id'],'vertex_error':err})
-(OUT/'bounds.json').write_text(json.dumps(bounds,indent=2)+'\n')
-(OUT/'independent-verification.json').write_text(json.dumps({'mesh_checks':checks,'cad_checks':cad,'passed':True,'note':'Verifies migration/transforms/material preservation, not architectural feasibility.'},indent=2)+'\n')
+(OUT/'bounds.json').write_text(json.dumps(bounds,indent=2)+'\n',newline='\n')
+(OUT/'independent-verification.json').write_text(json.dumps({'mesh_checks':checks,'cad_checks':cad,'passed':True,'note':'Verifies migration/transforms/material preservation, not architectural feasibility.'},indent=2)+'\n',newline='\n')
 print(json.dumps({'passed':True,'web_meshes':len(checks),'CAD_components':len(cad),'max_matrix_error':max(e['matrix_error'] for e in checks)}))

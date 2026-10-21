@@ -55,6 +55,6 @@ for v in views:
 for name,pos,target in [('living',(9.5,3.1,4.35),(5.5,.9,3.65)),('kitchen',(5.5,-.8,4.35),(2.5,1.8,3.65))]:
     o=bpy.data.objects['PILOT_'+name];o.location=pos;o.rotation_euler=(Vector(target)-o.location).to_track_quat('-Z','Y').to_euler()
 s.camera=bpy.data.objects['PILOT_living'];bpy.context.window.scene=s
-(OUT/'pilot-verification.json').write_text(json.dumps({'engine':s.render.engine,'device':s.cycles.device,'samples':s.cycles.samples,'resolution':[1280,900],'copied_meshes':len(copies),'refined_meshes':refined,'procedural_materials':[m.name for m in mats.values()],'limitations':['Initial procedural material and edge-detail study, not final manufacturer furniture.','Roof, glazing heights and floor alignment remain hypotheses.','Natural-light study is not a daylight compliance calculation.']},indent=2)+'\n')
+(OUT/'pilot-verification.json').write_text(json.dumps({'engine':s.render.engine,'device':s.cycles.device,'samples':s.cycles.samples,'resolution':[1280,900],'copied_meshes':len(copies),'refined_meshes':refined,'procedural_materials':[m.name for m in mats.values()],'limitations':['Initial procedural material and edge-detail study, not final manufacturer furniture.','Roof, glazing heights and floor alignment remain hypotheses.','Natural-light study is not a daylight compliance calculation.']},indent=2)+'\n',newline='\n')
 bpy.ops.wm.save_as_mainfile(filepath=bpy.data.filepath)
 print('Pilot scene saved; '+str(len(refined))+' independently refined meshes')

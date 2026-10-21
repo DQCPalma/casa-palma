@@ -88,7 +88,7 @@ master.view_layers[0].update();review.view_layers[0].update()
 for e in placed:
     o=bpy.data.objects[e['object']];err=max(abs(o.matrix_world[i][j]-e['expected_world_matrix'][i][j]) for i in range(4) for j in range(4));e['matrix_error']=err;assert err<1e-5
 report={'cad_checks':checks,'web_objects':placed,'copied_web_meshes':len(placed),'review_meshes':sum(e['in_review'] for e in placed),'cad_components':len(checks),'glazing_symbols':13,'status':'provisional_hybrid_not_validated_architecture'}
-(OUT/'blender-verification.json').write_text(json.dumps(report,indent=2)+'\n')
+(OUT/'blender-verification.json').write_text(json.dumps(report,indent=2)+'\n',newline='\n')
 bpy.context.window.scene=bpy.data.scenes['CP_V03_P1']
 for a in bpy.context.screen.areas:
     if a.type=='VIEW_3D':a.spaces.active.region_3d.view_perspective='CAMERA'
