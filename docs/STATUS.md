@@ -1,5 +1,13 @@
 # Estado atual — 20 outubro 2026
 
+## 21 outubro — migração do modelo web
+
+- Importação v1.6 executada via Blender MCP: 647 malhas individuais, 47 materiais e cinco texturas.
+- Ficheiro novo `Casa_Palma_Web_v16_Imported.blend`, JSON estruturado e GLB interoperável.
+- Comparação de 132.240 vértices com exportador histórico sem diferenças; limites Blender conferidos.
+- Ambos os pisos e interiores renderizados e comparados com o website original local.
+- Integração CAD/híbrido e piloto Cycles em desenvolvimento. Relatório `WEB_V16_MIGRATION.md`.
+
 ## Reconstrução revista — v02
 
 - Criado e verificado via Blender MCP `Casa_Palma_3D_Production_v02.blend`.

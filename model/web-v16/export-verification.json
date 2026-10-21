@@ -1,0 +1,11 @@
+{
+  "source_sha256": "ed54ed8c2b3d1bf8838aa968d22024bb5e815cd191cba04e9ad337abaa18f89c",
+  "nodes": 693,
+  "meshes": 647,
+  "geometries": 647,
+  "materials": 47,
+  "textures": 5,
+  "vertices_compared_with_historical_export": 132240,
+  "max_world_coordinate_error": 0,
+  "source_unchanged": true
+}

@@ -1,5 +1,14 @@
 # Decision Log
 
+## 21-10-2026 — mudança de estratégia solicitada
+
+| Tema | Decisão | Estado |
+|---|---|---|
+| Migração v1.6 | Recuperar primeiro a cena real Three.js com objetos e materiais individuais; só integrar após verificar | Importação executada e verificada, 647 malhas |
+| Fontes | Manter código histórico, CAD, master e v02 intactos | Novos scripts separados, cópias de produção |
+| Híbrido | CAD determina arquitetura; web fornece referências e objetos provisórios; não ajustar escala global para ocultar diferenças | Regra de integração |
+| Visualização | Preparar piloto Cycles de sala/cozinha após integração funcional | Resolução de teste; não declarar 4K final |
+
 | Data | Tema | Decisão / pedido | Estado |
 | --- | --- | --- | --- |
 | 17-10-2026 | Método | Reconstruir arquitetura antes de mobilar; plantas técnicas são fonte de verdade; distinguir confirmado, em estudo e a confirmar. | **Regra confirmada** |
