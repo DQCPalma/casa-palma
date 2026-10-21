@@ -1,4 +1,14 @@
-# Estado atual — 20 outubro 2026
+# Estado atual — 21 outubro 2026
+
+## Master v03 — híbrido e pilotos executados
+
+- Novo `model/blender/Casa_Palma_Master_v03.blend`, criado e guardado via Blender MCP; originais preservados.
+- 446 malhas web copiadas, 32 componentes CAD preservados e 13 vãos representados; 13 malhas do roupeiro infantil ficam apenas na coleção de revisão.
+- Pisos mobilados, duplex, cobertura hipotética, overlays CAD e comparação de quatro etapas em `model/hybrid-v03/index.html`.
+- Verificação independente de matrizes, malhas e materiais concluída; 64 entradas dos manifestos anteriores preservadas.
+- Sala/cozinha: cinco materiais PBR procedurais, 33 malhas refinadas e dois pilotos Cycles GPU 1280 × 900 executados. Não são renders finais.
+- Pendentes: escada/patamares, níveis, fecho da cobertura, detalhes de vãos, guarda do terraço, quarto infantil e revisão dos nove pares candidatos a interferência.
+- Relatório: `HYBRID_V03.md`. A arquitetura e a implantação continuam provisórias onde indicado.
 
 ## 21 outubro — migração do modelo web
 
@@ -6,7 +16,7 @@
 - Ficheiro novo `Casa_Palma_Web_v16_Imported.blend`, JSON estruturado e GLB interoperável.
 - Comparação de 132.240 vértices com exportador histórico sem diferenças; limites Blender conferidos.
 - Ambos os pisos e interiores renderizados e comparados com o website original local.
-- Integração CAD/híbrido e piloto Cycles em desenvolvimento. Relatório `WEB_V16_MIGRATION.md`.
+- Integração CAD/híbrido e pilotos Cycles executados como estudo v03 (ver acima). Relatório da importação `WEB_V16_MIGRATION.md`.
 
 ## Reconstrução revista — v02
 

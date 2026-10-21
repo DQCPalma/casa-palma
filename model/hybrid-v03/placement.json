@@ -1,0 +1,3443 @@
+{
+  "source_sha256": "ed54ed8c2b3d1bf8838aa968d22024bb5e815cd191cba04e9ad337abaa18f89c",
+  "coordinate_rule": "CAD local X = originX - Three Z; CAD local Y = originY - Three X; CAD local Z = Three Y - floor level. Proper rigid rotation after Y-up conversion.",
+  "placements": [
+    {
+      "assembly": "P0_bed_72",
+      "floor": 0,
+      "kind": "bed",
+      "source_ids": [
+        "N0056",
+        "N0057",
+        "N0058",
+        "N0059",
+        "N0060",
+        "N0061"
+      ],
+      "source_lines": [
+        47
+      ],
+      "base_translation": [
+        10.97019082,
+        3.311644319,
+        0
+      ],
+      "local_adjustment": [
+        0,
+        0,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.0,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        2.6701908199999984,
+        1.661644319
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P0_lighting",
+      "floor": 0,
+      "kind": "lighting",
+      "source_ids": [
+        "N0062",
+        "N0067",
+        "N0256",
+        "N0258",
+        "N0260",
+        "N0262",
+        "N0264",
+        "N0266",
+        "N0268"
+      ],
+      "source_lines": [
+        47,
+        87
+      ],
+      "base_translation": [
+        10.97019082,
+        3.311644319,
+        0
+      ],
+      "local_adjustment": [
+        0,
+        0,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.0,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        3.0573952486083003,
+        1.2417382531593433
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P0_lamp_80",
+      "floor": 0,
+      "kind": "lamp",
+      "source_ids": [
+        "N0063",
+        "N0064",
+        "N0065"
+      ],
+      "source_lines": [
+        47
+      ],
+      "base_translation": [
+        10.97019082,
+        3.311644319,
+        0
+      ],
+      "local_adjustment": [
+        0,
+        0,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.0,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        1.9501908199999998,
+        2.7216443190000006
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P0_lamp_85",
+      "floor": 0,
+      "kind": "lamp",
+      "source_ids": [
+        "N0068",
+        "N0069",
+        "N0070"
+      ],
+      "source_lines": [
+        47
+      ],
+      "base_translation": [
+        10.97019082,
+        3.311644319,
+        0
+      ],
+      "local_adjustment": [
+        0,
+        0,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.0,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        1.9501908199999998,
+        0.5516443189999998
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P0_rug_89",
+      "floor": 0,
+      "kind": "rug",
+      "source_ids": [
+        "N0072"
+      ],
+      "source_lines": [
+        47
+      ],
+      "base_translation": [
+        10.97019082,
+        3.311644319,
+        0
+      ],
+      "local_adjustment": [
+        0.15000000000000002,
+        0.0,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.3486204439807205,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        2.6201908199999995,
+        1.561644319
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P0_masterWardrobe_91",
+      "floor": 0,
+      "kind": "masterWardrobe",
+      "source_ids": [
+        "N0073",
+        "N0074",
+        "N0075",
+        "N0076",
+        "N0077",
+        "N0078",
+        "N0079",
+        "N0080",
+        "N0081",
+        "N0082",
+        "N0083"
+      ],
+      "source_lines": [
+        47
+      ],
+      "base_translation": [
+        10.97019082,
+        3.311644319,
+        0
+      ],
+      "local_adjustment": [
+        -0.05753932709343834,
+        -0.030494168701055174,
+        0
+      ],
+      "plan_conflict_area_before_m2": 4.367184111262126e-05,
+      "plan_conflict_area_after_m2": 4.367184111262126e-05,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        0.9494534302979433,
+        0.784313710632958,
+        1
+      ],
+      "scale_origin": [
+        2.855154327093439,
+        -0.13787583129894493
+      ],
+      "adaptation": "Individual built-in wardrobe XY resized to CAD crossed-diagonal footprint; no global fit"
+    },
+    {
+      "assembly": "P0_artwork_103",
+      "floor": 0,
+      "kind": "artwork",
+      "source_ids": [
+        "N0085",
+        "N0086"
+      ],
+      "source_lines": [
+        47
+      ],
+      "base_translation": [
+        10.97019082,
+        3.311644319,
+        0
+      ],
+      "local_adjustment": [
+        0,
+        0,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.0,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_wall_mount_or_threshold_pending",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        1.670037553637712,
+        1.6366443190000002
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P0_plant_106",
+      "floor": 0,
+      "kind": "plant",
+      "source_ids": [
+        "N0087",
+        "N0088",
+        "N0089",
+        "N0090",
+        "N0091",
+        "N0092",
+        "N0093",
+        "N0094",
+        "N0095",
+        "N0096",
+        "N0097",
+        "N0098",
+        "N0099",
+        "N0100",
+        "N0101",
+        "N0102",
+        "N0103",
+        "N0104",
+        "N0105",
+        "N0106"
+      ],
+      "source_lines": [
+        47
+      ],
+      "base_translation": [
+        10.97019082,
+        3.311644319,
+        0
+      ],
+      "local_adjustment": [
+        0,
+        0,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.0,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        4.558148476702947,
+        2.956202099523872
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P0_bed_127",
+      "floor": 0,
+      "kind": "bed",
+      "source_ids": [
+        "N0108",
+        "N0109",
+        "N0110",
+        "N0111",
+        "N0112"
+      ],
+      "source_lines": [
+        49
+      ],
+      "base_translation": [
+        10.97019082,
+        3.311644319,
+        0
+      ],
+      "local_adjustment": [
+        1.7,
+        -1.9,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.0,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        4.8701908199999995,
+        3.3116443190000004
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P0_crib",
+      "floor": 0,
+      "kind": "crib",
+      "source_ids": [
+        "N0113",
+        "N0114",
+        "N0115",
+        "N0116",
+        "N0117",
+        "N0118",
+        "N0119",
+        "N0120",
+        "N0121",
+        "N0122",
+        "N0123",
+        "N0124",
+        "N0125",
+        "N0126",
+        "N0127",
+        "N0128",
+        "N0129",
+        "N0130",
+        "N0131",
+        "N0132",
+        "N0133",
+        "N0134",
+        "N0135",
+        "N0136",
+        "N0137",
+        "N0138",
+        "N0139",
+        "N0140",
+        "N0141",
+        "N0142",
+        "N0143",
+        "N0144",
+        "N0145",
+        "N0146",
+        "N0158",
+        "N0159"
+      ],
+      "source_lines": [
+        50
+      ],
+      "base_translation": [
+        10.97019082,
+        3.311644319,
+        0
+      ],
+      "local_adjustment": [
+        0,
+        0,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.0,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        7.399931898974918,
+        1.657774237639147
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P0_rug_167",
+      "floor": 0,
+      "kind": "rug",
+      "source_ids": [
+        "N0147"
+      ],
+      "source_lines": [
+        50
+      ],
+      "base_translation": [
+        10.97019082,
+        3.311644319,
+        0
+      ],
+      "local_adjustment": [
+        0,
+        0,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.0,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        6.645190819999999,
+        1.211644319
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P0_corridorWardrobe_169",
+      "floor": 0,
+      "kind": "corridorWardrobe",
+      "source_ids": [
+        "N0148",
+        "N0149",
+        "N0150",
+        "N0151",
+        "N0152",
+        "N0153",
+        "N0154"
+      ],
+      "source_lines": [
+        50
+      ],
+      "base_translation": [
+        10.97019082,
+        3.311644319,
+        0
+      ],
+      "local_adjustment": [
+        0.0,
+        0.15000000000000002,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.2187999762263187,
+      "plan_conflict_area_after_m2": 0.0009600000241398801,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        6.050180535074649,
+        -0.6938364547179696
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P0_artwork_177",
+      "floor": 0,
+      "kind": "artwork",
+      "source_ids": [
+        "N0156",
+        "N0157"
+      ],
+      "source_lines": [
+        50
+      ],
+      "base_translation": [
+        10.97019082,
+        3.311644319,
+        0
+      ],
+      "local_adjustment": [
+        0,
+        0,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.04874999876918619,
+      "plan_conflict_area_after_m2": 0.04874999876918619,
+      "status": "provisional_wall_mount_or_threshold_pending",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        5.1600271428510345,
+        1.5116443190000002
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P0_shower_183",
+      "floor": 0,
+      "kind": "shower",
+      "source_ids": [
+        "N0161",
+        "N0162",
+        "N0163",
+        "N0164",
+        "N0165",
+        "N0166",
+        "N0167"
+      ],
+      "source_lines": [
+        52
+      ],
+      "base_translation": [
+        10.97019082,
+        3.311644319,
+        0
+      ],
+      "local_adjustment": [
+        0.05,
+        -0.15000000000000002,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.027801032231612878,
+      "plan_conflict_area_after_m2": 0.0018003865782440405,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        10.425190820000001,
+        2.371644319
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P0_fitting_192",
+      "floor": 0,
+      "kind": "fitting",
+      "source_ids": [
+        "N0169",
+        "N0170",
+        "N0171",
+        "N0172",
+        "N0173",
+        "N0174"
+      ],
+      "source_lines": [
+        53
+      ],
+      "base_translation": [
+        10.97019082,
+        3.311644319,
+        0
+      ],
+      "local_adjustment": [
+        0,
+        0,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.0,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        8.760190819999998,
+        1.671644319
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P0_fitting_200",
+      "floor": 0,
+      "kind": "fitting",
+      "source_ids": [
+        "N0176",
+        "N0177",
+        "N0178"
+      ],
+      "source_lines": [
+        54
+      ],
+      "base_translation": [
+        10.97019082,
+        3.311644319,
+        0
+      ],
+      "local_adjustment": [
+        0,
+        0,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.0,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        9.590190819999998,
+        1.7216443190000004
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P0_shower_206",
+      "floor": 0,
+      "kind": "shower",
+      "source_ids": [
+        "N0180",
+        "N0181",
+        "N0182",
+        "N0183",
+        "N0184",
+        "N0185",
+        "N0186"
+      ],
+      "source_lines": [
+        55
+      ],
+      "base_translation": [
+        10.97019082,
+        3.311644319,
+        0
+      ],
+      "local_adjustment": [
+        0,
+        0,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.0,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        2.050190822896412,
+        -1.4033556809999999
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P0_fitting_215",
+      "floor": 0,
+      "kind": "fitting",
+      "source_ids": [
+        "N0188",
+        "N0189",
+        "N0190",
+        "N0191",
+        "N0192",
+        "N0193"
+      ],
+      "source_lines": [
+        56
+      ],
+      "base_translation": [
+        10.97019082,
+        3.311644319,
+        0
+      ],
+      "local_adjustment": [
+        0,
+        0,
+        0
+      ],
+      "plan_conflict_area_before_m2": 1.0704362855926615e-05,
+      "plan_conflict_area_after_m2": 1.0704362855926615e-05,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        3.400190819999999,
+        -0.8783556810000004
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P0_fitting_223",
+      "floor": 0,
+      "kind": "fitting",
+      "source_ids": [
+        "N0195",
+        "N0196",
+        "N0197"
+      ],
+      "source_lines": [
+        57
+      ],
+      "base_translation": [
+        10.97019082,
+        3.311644319,
+        0
+      ],
+      "local_adjustment": [
+        0.0,
+        -0.05,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.003653810180895864,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        2.68019082,
+        -0.9283556810000001
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P0_stair",
+      "floor": 0,
+      "kind": "stair",
+      "source_ids": [
+        "N0198",
+        "N0199",
+        "N0200",
+        "N0201",
+        "N0202",
+        "N0203",
+        "N0204",
+        "N0205",
+        "N0206",
+        "N0207",
+        "N0208",
+        "N0209",
+        "N0210",
+        "N0211",
+        "N0212",
+        "N0213",
+        "N0214",
+        "N0215",
+        "N0216"
+      ],
+      "source_lines": [
+        63,
+        66
+      ],
+      "base_translation": [
+        10.97019082,
+        3.311644319,
+        0
+      ],
+      "local_adjustment": [
+        0,
+        0,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.15270439586530105,
+      "plan_conflict_area_after_m2": 0.15270439586530105,
+      "status": "provisional_stair_and_revision_compatibility_pending",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        10.34119082004344,
+        -0.18835568310782605
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P0_kids_wardrobe",
+      "floor": 0,
+      "kind": "kids_wardrobe",
+      "source_ids": [
+        "N0217",
+        "N0218",
+        "N0219",
+        "N0220",
+        "N0221",
+        "N0222",
+        "N0223",
+        "N0224",
+        "N0225",
+        "N0226",
+        "N0227",
+        "N0228",
+        "N0229"
+      ],
+      "source_lines": [
+        70,
+        71
+      ],
+      "base_translation": [
+        10.97019082,
+        3.311644319,
+        0
+      ],
+      "local_adjustment": [
+        -0.4,
+        -0.4,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.2666196545018648,
+      "plan_conflict_area_after_m2": 0.04550161960618423,
+      "status": "conflict_requires_review",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        8.399353243883127,
+        0.18664153111670603
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P0_under_stair_storage",
+      "floor": 0,
+      "kind": "under_stair_storage",
+      "source_ids": [
+        "N0230",
+        "N0231",
+        "N0232",
+        "N0233",
+        "N0234",
+        "N0235",
+        "N0236",
+        "N0237",
+        "N0238",
+        "N0239",
+        "N0240",
+        "N0241",
+        "N0242",
+        "N0243",
+        "N0244",
+        "N0245",
+        "N0246",
+        "N0247"
+      ],
+      "source_lines": [
+        78
+      ],
+      "base_translation": [
+        10.97019082,
+        3.311644319,
+        0
+      ],
+      "local_adjustment": [
+        0,
+        0,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.07790422681962876,
+      "plan_conflict_area_after_m2": 0.07790422681962876,
+      "status": "provisional_stair_and_revision_compatibility_pending",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        10.34136778860152,
+        0.36656303195208884
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P0_hall_return",
+      "floor": 0,
+      "kind": "hall_return",
+      "source_ids": [
+        "N0248",
+        "N0249",
+        "N0250",
+        "N0251",
+        "N0252"
+      ],
+      "source_lines": [
+        81,
+        82
+      ],
+      "base_translation": [
+        10.97019082,
+        3.311644319,
+        0
+      ],
+      "local_adjustment": [
+        0,
+        0,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.07680415596738542,
+      "plan_conflict_area_after_m2": 0.07680415596738542,
+      "status": "provisional_stair_and_revision_compatibility_pending",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        9.340233991695785,
+        0.9610900129408987
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P0_entry",
+      "floor": 0,
+      "kind": "entry",
+      "source_ids": [
+        "N0253",
+        "N0254"
+      ],
+      "source_lines": [
+        86
+      ],
+      "base_translation": [
+        10.97019082,
+        3.311644319,
+        0
+      ],
+      "local_adjustment": [
+        0,
+        0,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.0,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        7.370746375517537,
+        -2.0739112358331866
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P0_curtain_687",
+      "floor": 0,
+      "kind": "curtain",
+      "source_ids": [
+        "N0293"
+      ],
+      "source_lines": [
+        174
+      ],
+      "base_translation": [
+        10.97019082,
+        3.311644319,
+        0
+      ],
+      "local_adjustment": [
+        0,
+        0,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.0,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        7.7101908199999984,
+        3.2616443189999997
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P0_curtain_688",
+      "floor": 0,
+      "kind": "curtain",
+      "source_ids": [
+        "N0294"
+      ],
+      "source_lines": [
+        174
+      ],
+      "base_translation": [
+        10.97019082,
+        3.311644319,
+        0
+      ],
+      "local_adjustment": [
+        0,
+        0,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.0,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        5.610190819999999,
+        3.2616443189999997
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P0_curtain_689",
+      "floor": 0,
+      "kind": "curtain",
+      "source_ids": [
+        "N0295"
+      ],
+      "source_lines": [
+        174
+      ],
+      "base_translation": [
+        10.97019082,
+        3.311644319,
+        0
+      ],
+      "local_adjustment": [
+        0,
+        0,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.0,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        4.510190819999999,
+        3.2616443189999997
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P0_curtain_690",
+      "floor": 0,
+      "kind": "curtain",
+      "source_ids": [
+        "N0296"
+      ],
+      "source_lines": [
+        174
+      ],
+      "base_translation": [
+        10.97019082,
+        3.311644319,
+        0
+      ],
+      "local_adjustment": [
+        0,
+        0,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.0,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        2.0101908199999983,
+        3.2616443189999997
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P1_rug_379",
+      "floor": 1,
+      "kind": "rug",
+      "source_ids": [
+        "N0366"
+      ],
+      "source_lines": [
+        110
+      ],
+      "base_translation": [
+        -0.817000009,
+        2.771457347,
+        -2.8
+      ],
+      "local_adjustment": [
+        0,
+        0,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.0,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        -4.192000008999999,
+        -0.30354265300000005
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P1_sofa",
+      "floor": 1,
+      "kind": "sofa",
+      "source_ids": [
+        "N0367",
+        "N0368",
+        "N0369",
+        "N0370",
+        "N0371",
+        "N0372",
+        "N0373",
+        "N0374",
+        "N0375",
+        "N0376"
+      ],
+      "source_lines": [
+        111,
+        112,
+        113,
+        114,
+        115
+      ],
+      "base_translation": [
+        -0.817000009,
+        2.771457347,
+        -2.8
+      ],
+      "local_adjustment": [
+        0,
+        0,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.0,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        -4.486214165261683,
+        0.05328741459914003
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P1_coffee_table",
+      "floor": 1,
+      "kind": "coffee_table",
+      "source_ids": [
+        "N0377"
+      ],
+      "source_lines": [
+        117
+      ],
+      "base_translation": [
+        -0.817000009,
+        2.771457347,
+        -2.8
+      ],
+      "local_adjustment": [
+        0,
+        0,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.0,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        -3.657000009,
+        -0.5685426530000002
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P1_TV",
+      "floor": 1,
+      "kind": "TV",
+      "source_ids": [
+        "N0378",
+        "N0379",
+        "N0380",
+        "N0381"
+      ],
+      "source_lines": [
+        118
+      ],
+      "base_translation": [
+        -0.817000009,
+        2.771457347,
+        -2.8
+      ],
+      "local_adjustment": [
+        0.0,
+        0.1,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.011900367203118796,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        -2.2570000126507845,
+        -0.2285426529999999
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P1_dining_table",
+      "floor": 1,
+      "kind": "dining_table",
+      "source_ids": [
+        "N0382",
+        "N0383",
+        "N0384",
+        "N0385",
+        "N0386"
+      ],
+      "source_lines": [
+        121
+      ],
+      "base_translation": [
+        -0.817000009,
+        2.771457347,
+        -2.8
+      ],
+      "local_adjustment": [
+        0,
+        0,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.0,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        -6.567000009,
+        0.12145734700000024
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P1_chair_401",
+      "floor": 1,
+      "kind": "chair",
+      "source_ids": [
+        "N0388",
+        "N0389",
+        "N0390",
+        "N0391",
+        "N0392",
+        "N0393"
+      ],
+      "source_lines": [
+        122
+      ],
+      "base_translation": [
+        -0.817000009,
+        2.771457347,
+        -2.8
+      ],
+      "local_adjustment": [
+        0,
+        0,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.0,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        -5.809576719700372,
+        0.5714573470000001
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P1_chair_408",
+      "floor": 1,
+      "kind": "chair",
+      "source_ids": [
+        "N0395",
+        "N0396",
+        "N0397",
+        "N0398",
+        "N0399",
+        "N0400"
+      ],
+      "source_lines": [
+        122
+      ],
+      "base_translation": [
+        -0.817000009,
+        2.771457347,
+        -2.8
+      ],
+      "local_adjustment": [
+        0,
+        0,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.0,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        -7.324423298299627,
+        0.571457347
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P1_chair_415",
+      "floor": 1,
+      "kind": "chair",
+      "source_ids": [
+        "N0402",
+        "N0403",
+        "N0404",
+        "N0405",
+        "N0406",
+        "N0407"
+      ],
+      "source_lines": [
+        122
+      ],
+      "base_translation": [
+        -0.817000009,
+        2.771457347,
+        -2.8
+      ],
+      "local_adjustment": [
+        0,
+        0,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.0,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        -5.809576719700372,
+        -0.32854265299999996
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P1_chair_422",
+      "floor": 1,
+      "kind": "chair",
+      "source_ids": [
+        "N0409",
+        "N0410",
+        "N0411",
+        "N0412",
+        "N0413",
+        "N0414"
+      ],
+      "source_lines": [
+        122
+      ],
+      "base_translation": [
+        -0.817000009,
+        2.771457347,
+        -2.8
+      ],
+      "local_adjustment": [
+        0,
+        0,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.0,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        -7.324423298299627,
+        -0.32854265299999996
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P1_chair_429",
+      "floor": 1,
+      "kind": "chair",
+      "source_ids": [
+        "N0416",
+        "N0417",
+        "N0418",
+        "N0419",
+        "N0420",
+        "N0421"
+      ],
+      "source_lines": [
+        122
+      ],
+      "base_translation": [
+        -0.817000009,
+        2.771457347,
+        -2.8
+      ],
+      "local_adjustment": [
+        0,
+        0,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.0,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        -6.567000009000001,
+        1.3988806362996287
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P1_chair_436",
+      "floor": 1,
+      "kind": "chair",
+      "source_ids": [
+        "N0423",
+        "N0424",
+        "N0425",
+        "N0426",
+        "N0427",
+        "N0428"
+      ],
+      "source_lines": [
+        122
+      ],
+      "base_translation": [
+        -0.817000009,
+        2.771457347,
+        -2.8
+      ],
+      "local_adjustment": [
+        0,
+        0,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.0,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        -6.567000009,
+        -1.155965942299628
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P1_office",
+      "floor": 1,
+      "kind": "office",
+      "source_ids": [
+        "N0429",
+        "N0430",
+        "N0431",
+        "N0432",
+        "N0433",
+        "N0441",
+        "N0442",
+        "N0443"
+      ],
+      "source_lines": [
+        125,
+        126,
+        127
+      ],
+      "base_translation": [
+        -0.817000009,
+        2.771457347,
+        -2.8
+      ],
+      "local_adjustment": [
+        -0.05,
+        0.0,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.03400000658572852,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        -1.7389649940750975,
+        -2.8727278208451548
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P1_chair_448",
+      "floor": 1,
+      "kind": "chair",
+      "source_ids": [
+        "N0435",
+        "N0436",
+        "N0437",
+        "N0438",
+        "N0439",
+        "N0440"
+      ],
+      "source_lines": [
+        126
+      ],
+      "base_translation": [
+        -0.817000009,
+        2.771457347,
+        -2.8
+      ],
+      "local_adjustment": [
+        0,
+        0,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.0,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        -1.9670000090000004,
+        -2.3711193637003722
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P1_plant_458",
+      "floor": 1,
+      "kind": "plant",
+      "source_ids": [
+        "N0444",
+        "N0445",
+        "N0446",
+        "N0447",
+        "N0448",
+        "N0449",
+        "N0450",
+        "N0451",
+        "N0452",
+        "N0453",
+        "N0454",
+        "N0455",
+        "N0456",
+        "N0457",
+        "N0458",
+        "N0459",
+        "N0460",
+        "N0461",
+        "N0462",
+        "N0463"
+      ],
+      "source_lines": [
+        129
+      ],
+      "base_translation": [
+        -0.817000009,
+        2.771457347,
+        -2.8
+      ],
+      "local_adjustment": [
+        0,
+        0,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.0,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        -7.331200744237277,
+        2.3548113418787824
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P1_kitchen_base",
+      "floor": 1,
+      "kind": "kitchen_base",
+      "source_ids": [
+        "N0464",
+        "N0465",
+        "N0466",
+        "N0467",
+        "N0468",
+        "N0469",
+        "N0470",
+        "N0471",
+        "N0472"
+      ],
+      "source_lines": [
+        131
+      ],
+      "base_translation": [
+        -0.817000009,
+        2.771457347,
+        -2.8
+      ],
+      "local_adjustment": [
+        0.1,
+        0.0,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.4405499301258835,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        -9.972000008999998,
+        0.5164573470000003
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P1_kitchen_tall",
+      "floor": 1,
+      "kind": "kitchen_tall",
+      "source_ids": [
+        "N0473",
+        "N0474",
+        "N0475",
+        "N0476"
+      ],
+      "source_lines": [
+        132
+      ],
+      "base_translation": [
+        -0.817000009,
+        2.771457347,
+        -2.8
+      ],
+      "local_adjustment": [
+        0.0,
+        0.05,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.056698470156025416,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        -8.80681769501554,
+        -1.4933128127204471
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P1_kitchen_tap",
+      "floor": 1,
+      "kind": "kitchen_tap",
+      "source_ids": [
+        "N0477",
+        "N0478",
+        "N0479"
+      ],
+      "source_lines": [
+        133
+      ],
+      "base_translation": [
+        -0.817000009,
+        2.771457347,
+        -2.8
+      ],
+      "local_adjustment": [
+        0,
+        0,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.0,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        -9.967000008999998,
+        1.4614573470000003
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P1_island",
+      "floor": 1,
+      "kind": "island",
+      "source_ids": [
+        "N0480",
+        "N0481",
+        "N0482",
+        "N0483"
+      ],
+      "source_lines": [
+        134
+      ],
+      "base_translation": [
+        -0.817000009,
+        2.771457347,
+        -2.8
+      ],
+      "local_adjustment": [
+        0,
+        0,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.0,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        -8.11700000423163,
+        0.6214573470000002
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P1_shower_500",
+      "floor": 1,
+      "kind": "shower",
+      "source_ids": [
+        "N0485",
+        "N0486",
+        "N0487",
+        "N0488",
+        "N0489",
+        "N0490",
+        "N0491"
+      ],
+      "source_lines": [
+        135
+      ],
+      "base_translation": [
+        -0.817000009,
+        2.771457347,
+        -2.8
+      ],
+      "local_adjustment": [
+        0.0,
+        0.1,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.05199962260042106,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        -9.787000009,
+        -2.673542652999999
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P1_fitting_509",
+      "floor": 1,
+      "kind": "fitting",
+      "source_ids": [
+        "N0493",
+        "N0494",
+        "N0495"
+      ],
+      "source_lines": [
+        135
+      ],
+      "base_translation": [
+        -0.817000009,
+        2.771457347,
+        -2.8
+      ],
+      "local_adjustment": [
+        0.0,
+        0.15000000000000002,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.06064777392655209,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        -8.977000009000001,
+        -3.098542653
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P1_fitting_514",
+      "floor": 1,
+      "kind": "fitting",
+      "source_ids": [
+        "N0497",
+        "N0498",
+        "N0499",
+        "N0500",
+        "N0501",
+        "N0502"
+      ],
+      "source_lines": [
+        135
+      ],
+      "base_translation": [
+        -0.817000009,
+        2.771457347,
+        -2.8
+      ],
+      "local_adjustment": [
+        0.0,
+        0.15000000000000002,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.09249963550206006,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        -8.367000009,
+        -3.1485426530000002
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P1_breakfast",
+      "floor": 1,
+      "kind": "breakfast",
+      "source_ids": [
+        "N0503",
+        "N0504",
+        "N0505",
+        "N0506",
+        "N0507",
+        "N0508",
+        "N0509",
+        "N0510",
+        "N0511",
+        "N0512",
+        "N0513",
+        "N0514",
+        "N0515",
+        "N0516",
+        "N0517",
+        "N0518",
+        "N0519",
+        "N0520"
+      ],
+      "source_lines": [
+        137,
+        138
+      ],
+      "base_translation": [
+        -0.817000009,
+        2.771457347,
+        -2.8
+      ],
+      "local_adjustment": [
+        0,
+        0,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.0,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        -8.997220157636889,
+        2.1646128107954183
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P1_terrace_steps",
+      "floor": 1,
+      "kind": "terrace_steps",
+      "source_ids": [
+        "N0523",
+        "N0524",
+        "N0525"
+      ],
+      "source_lines": [
+        144
+      ],
+      "base_translation": [
+        -0.817000009,
+        2.771457347,
+        -2.8
+      ],
+      "local_adjustment": [
+        -0.14,
+        0,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.5617546168915558,
+      "plan_conflict_area_after_m2": 0.5617546168915558,
+      "status": "provisional_wall_mount_or_threshold_pending",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        -6.192000008999999,
+        -3.728542653
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P1_terrace_bench",
+      "floor": 1,
+      "kind": "terrace_bench",
+      "source_ids": [
+        "N0536",
+        "N0537",
+        "N0538",
+        "N0539"
+      ],
+      "source_lines": [
+        147,
+        148
+      ],
+      "base_translation": [
+        -0.817000009,
+        2.771457347,
+        -2.8
+      ],
+      "local_adjustment": [
+        -0.14,
+        -0.27,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.0010650229113904595,
+      "plan_conflict_area_after_m2": 0.0010650229113904595,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        0.92,
+        1
+      ],
+      "scale_origin": [
+        -4.578419499612428,
+        -5.272123155411808
+      ],
+      "adaptation": "Individual L bench depth compressed 8% to fit interpreted terrace arm; provisional"
+    },
+    {
+      "assembly": "P1_terrace_table",
+      "floor": 1,
+      "kind": "terrace_table",
+      "source_ids": [
+        "N0540",
+        "N0541"
+      ],
+      "source_lines": [
+        150
+      ],
+      "base_translation": [
+        -0.817000009,
+        2.771457347,
+        -2.8
+      ],
+      "local_adjustment": [
+        -0.14,
+        -0.36,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.0,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        -4.992000009,
+        -4.838542653
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P1_pool",
+      "floor": 1,
+      "kind": "pool",
+      "source_ids": [
+        "N0542",
+        "N0543",
+        "N0544",
+        "N0545",
+        "N0546",
+        "N0547"
+      ],
+      "source_lines": [
+        152,
+        153
+      ],
+      "base_translation": [
+        -0.817000009,
+        2.771457347,
+        -2.8
+      ],
+      "local_adjustment": [
+        -0.14,
+        -0.28,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.0,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        -8.267000008999998,
+        -7.828542656691529
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P1_lounge",
+      "floor": 1,
+      "kind": "lounge",
+      "source_ids": [
+        "N0548",
+        "N0549",
+        "N0550",
+        "N0551",
+        "N0552",
+        "N0553"
+      ],
+      "source_lines": [
+        156,
+        157
+      ],
+      "base_translation": [
+        -0.817000009,
+        2.771457347,
+        -2.8
+      ],
+      "local_adjustment": [
+        -0.14,
+        -0.36,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.0,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        -8.583122763341414,
+        -4.461177392515202
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P1_chair_578",
+      "floor": 1,
+      "kind": "chair",
+      "source_ids": [
+        "N0556",
+        "N0557",
+        "N0558",
+        "N0559",
+        "N0560",
+        "N0561"
+      ],
+      "source_lines": [
+        159
+      ],
+      "base_translation": [
+        -0.817000009,
+        2.771457347,
+        -2.8
+      ],
+      "local_adjustment": [
+        -0.14,
+        -0.36,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.0,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        -8.277000009,
+        -5.8359659422996275
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P1_chair_585",
+      "floor": 1,
+      "kind": "chair",
+      "source_ids": [
+        "N0564",
+        "N0565",
+        "N0566",
+        "N0567",
+        "N0568",
+        "N0569"
+      ],
+      "source_lines": [
+        159
+      ],
+      "base_translation": [
+        -0.817000009,
+        2.771457347,
+        -2.8
+      ],
+      "local_adjustment": [
+        -0.14,
+        -0.36,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.0,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        -8.867000009,
+        -5.8359659422996275
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P1_pergola",
+      "floor": 1,
+      "kind": "pergola",
+      "source_ids": [
+        "N0570",
+        "N0571",
+        "N0572",
+        "N0573",
+        "N0574",
+        "N0575",
+        "N0576",
+        "N0577",
+        "N0578",
+        "N0579",
+        "N0580",
+        "N0581",
+        "N0582",
+        "N0583",
+        "N0584",
+        "N0585",
+        "N0586",
+        "N0587",
+        "N0588"
+      ],
+      "source_lines": [
+        162,
+        163
+      ],
+      "base_translation": [
+        -0.817000009,
+        2.771457347,
+        -2.8
+      ],
+      "local_adjustment": [
+        -0.14,
+        -0.36,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.0,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        -8.522000008999997,
+        -4.848542653
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P1_barbecue",
+      "floor": 1,
+      "kind": "barbecue",
+      "source_ids": [
+        "N0589",
+        "N0590",
+        "N0591",
+        "N0592",
+        "N0593",
+        "N0594",
+        "N0595",
+        "N0596",
+        "N0597",
+        "N0598",
+        "N0599"
+      ],
+      "source_lines": [
+        164
+      ],
+      "base_translation": [
+        -0.817000009,
+        2.771457347,
+        -2.8
+      ],
+      "local_adjustment": [
+        -0.14,
+        -0.36,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.0,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        -9.812000008999998,
+        -3.8885426529999996
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P1_plant_622",
+      "floor": 1,
+      "kind": "plant",
+      "source_ids": [
+        "N0600",
+        "N0601",
+        "N0602",
+        "N0603",
+        "N0604",
+        "N0605",
+        "N0606",
+        "N0607",
+        "N0608",
+        "N0609",
+        "N0610",
+        "N0611",
+        "N0612",
+        "N0613",
+        "N0614",
+        "N0615",
+        "N0616",
+        "N0617",
+        "N0618",
+        "N0619"
+      ],
+      "source_lines": [
+        165
+      ],
+      "base_translation": [
+        -0.817000009,
+        2.771457347,
+        -2.8
+      ],
+      "local_adjustment": [
+        -0.29000000000000004,
+        -0.15999999999999998,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.08030720372181879,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        -6.47425859659356,
+        -8.63300212419212
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P1_styling_167",
+      "floor": 1,
+      "kind": "styling_167",
+      "source_ids": [
+        "N0620",
+        "N0622",
+        "N0624",
+        "N0626",
+        "N0628",
+        "N0630"
+      ],
+      "source_lines": [
+        167
+      ],
+      "base_translation": [
+        -0.817000009,
+        2.771457347,
+        -2.8
+      ],
+      "local_adjustment": [
+        0,
+        0,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.0,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        -5.817000008999999,
+        -0.32854265299999985
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P1_curtain_691",
+      "floor": 1,
+      "kind": "curtain",
+      "source_ids": [
+        "N0649"
+      ],
+      "source_lines": [
+        175
+      ],
+      "base_translation": [
+        -0.817000009,
+        2.771457347,
+        -2.8
+      ],
+      "local_adjustment": [
+        0,
+        0,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.0,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        -4.367000009000001,
+        -3.3185426529999997
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P1_curtain_692",
+      "floor": 1,
+      "kind": "curtain",
+      "source_ids": [
+        "N0650"
+      ],
+      "source_lines": [
+        175
+      ],
+      "base_translation": [
+        -0.817000009,
+        2.771457347,
+        -2.8
+      ],
+      "local_adjustment": [
+        0,
+        0,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.0,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        -7.497000009000001,
+        -3.3185426529999997
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P1_styling_176",
+      "floor": 1,
+      "kind": "styling_176",
+      "source_ids": [
+        "N0651",
+        "N0652",
+        "N0653",
+        "N0654",
+        "N0655",
+        "N0656",
+        "N0657",
+        "N0658",
+        "N0659"
+      ],
+      "source_lines": [
+        176
+      ],
+      "base_translation": [
+        -0.817000009,
+        2.771457347,
+        -2.8
+      ],
+      "local_adjustment": [
+        0,
+        0,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.0,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        -3.3236666756666664,
+        -0.3652093196666665
+      ],
+      "adaptation": null
+    },
+    {
+      "assembly": "P1_styling_177",
+      "floor": 1,
+      "kind": "styling_177",
+      "source_ids": [
+        "N0660",
+        "N0661"
+      ],
+      "source_lines": [
+        177
+      ],
+      "base_translation": [
+        -0.817000009,
+        2.771457347,
+        -2.8
+      ],
+      "local_adjustment": [
+        0,
+        0,
+        0
+      ],
+      "plan_conflict_area_before_m2": 0.0,
+      "plan_conflict_area_after_m2": 0.0,
+      "status": "provisional_rigid_placement",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "scale_origin": [
+        -6.557000009000001,
+        0.021457347000000127
+      ],
+      "adaptation": null
+    }
+  ],
+  "excluded": [
+    {
+      "id": "N0002",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0003",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0004",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0005",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0006",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0007",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0008",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0009",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0010",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0011",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0012",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0013",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0014",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0015",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0016",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0017",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0018",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0019",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0020",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0021",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0022",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0023",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0024",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0025",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0026",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0027",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0028",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0029",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0030",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0031",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0032",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0033",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0034",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0035",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0036",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0037",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0038",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0039",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0040",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0041",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0042",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0043",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0044",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0045",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0046",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0047",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0048",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0049",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0050",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0051",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0052",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0053",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0054",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0055",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0160",
+      "reason": "wet_floor_surface_not_duplicated"
+    },
+    {
+      "id": "N0179",
+      "reason": "wet_floor_surface_not_duplicated"
+    },
+    {
+      "id": "N0269",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0270",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0271",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0272",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0273",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0274",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0275",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0276",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0277",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0278",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0279",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0280",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0281",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0282",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0283",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0284",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0285",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0286",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0287",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0288",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0289",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0290",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0291",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0292",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0298",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0299",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0300",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0301",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0302",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0303",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0304",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0305",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0306",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0307",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0308",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0309",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0310",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0311",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0312",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0313",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0314",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0315",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0316",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0317",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0318",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0319",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0320",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0321",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0322",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0323",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0324",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0325",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0326",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0327",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0328",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0329",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0330",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0331",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0332",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0333",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0334",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0335",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0336",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0337",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0338",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0339",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0340",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0341",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0342",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0343",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0344",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0345",
+      "reason": "unclassified_preserved_in_reference"
+    },
+    {
+      "id": "N0346",
+      "reason": "unclassified_preserved_in_reference"
+    },
+    {
+      "id": "N0347",
+      "reason": "unclassified_preserved_in_reference"
+    },
+    {
+      "id": "N0348",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0349",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0350",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0351",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0352",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0353",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0354",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0355",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0356",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0357",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0358",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0359",
+      "reason": "CAD_openings_take_precedence"
+    },
+    {
+      "id": "N0360",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0361",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0362",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0363",
+      "reason": "CAD_walls_take_precedence"
+    },
+    {
+      "id": "N0364",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0365",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0484",
+      "reason": "wet_floor_surface_not_duplicated"
+    },
+    {
+      "id": "N0521",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0522",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0526",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0527",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0528",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0529",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0530",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0531",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0532",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0533",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0534",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0535",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0636",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0637",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0638",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0639",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0640",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0641",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0642",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0643",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0644",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0645",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0646",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0647",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0648",
+      "reason": "architecture_or_skirting_replaced_by_CAD"
+    },
+    {
+      "id": "N0663",
+      "reason": "roof_or_environment_preserved_in_reference"
+    },
+    {
+      "id": "N0664",
+      "reason": "roof_or_environment_preserved_in_reference"
+    },
+    {
+      "id": "N0665",
+      "reason": "roof_or_environment_preserved_in_reference"
+    },
+    {
+      "id": "N0666",
+      "reason": "roof_or_environment_preserved_in_reference"
+    },
+    {
+      "id": "N0667",
+      "reason": "roof_or_environment_preserved_in_reference"
+    },
+    {
+      "id": "N0668",
+      "reason": "roof_or_environment_preserved_in_reference"
+    },
+    {
+      "id": "N0672",
+      "reason": "roof_or_environment_preserved_in_reference"
+    },
+    {
+      "id": "N0673",
+      "reason": "roof_or_environment_preserved_in_reference"
+    },
+    {
+      "id": "N0674",
+      "reason": "roof_or_environment_preserved_in_reference"
+    },
+    {
+      "id": "N0675",
+      "reason": "roof_or_environment_preserved_in_reference"
+    },
+    {
+      "id": "N0676",
+      "reason": "roof_or_environment_preserved_in_reference"
+    },
+    {
+      "id": "N0677",
+      "reason": "roof_or_environment_preserved_in_reference"
+    },
+    {
+      "id": "N0678",
+      "reason": "roof_or_environment_preserved_in_reference"
+    },
+    {
+      "id": "N0679",
+      "reason": "roof_or_environment_preserved_in_reference"
+    },
+    {
+      "id": "N0680",
+      "reason": "roof_or_environment_preserved_in_reference"
+    },
+    {
+      "id": "N0681",
+      "reason": "roof_or_environment_preserved_in_reference"
+    },
+    {
+      "id": "N0682",
+      "reason": "roof_or_environment_preserved_in_reference"
+    },
+    {
+      "id": "N0683",
+      "reason": "roof_or_environment_preserved_in_reference"
+    },
+    {
+      "id": "N0684",
+      "reason": "roof_or_environment_preserved_in_reference"
+    },
+    {
+      "id": "N0685",
+      "reason": "roof_or_environment_preserved_in_reference"
+    },
+    {
+      "id": "N0686",
+      "reason": "roof_or_environment_preserved_in_reference"
+    },
+    {
+      "id": "N0687",
+      "reason": "roof_or_environment_preserved_in_reference"
+    },
+    {
+      "id": "N0688",
+      "reason": "roof_or_environment_preserved_in_reference"
+    },
+    {
+      "id": "N0689",
+      "reason": "roof_or_environment_preserved_in_reference"
+    },
+    {
+      "id": "N0690",
+      "reason": "roof_or_environment_preserved_in_reference"
+    },
+    {
+      "id": "N0691",
+      "reason": "roof_or_environment_preserved_in_reference"
+    },
+    {
+      "id": "N0692",
+      "reason": "roof_or_environment_preserved_in_reference"
+    }
+  ],
+  "cad_registration": {
+    "P0": [
+      0,
+      0,
+      0
+    ],
+    "P1": [
+      11.907190828,
+      1.245186972,
+      2.8
+    ],
+    "status": "working_assumption_NOT_VALIDATED",
+    "basis": "X: common right wall and 1m stair width; Y: rear outside WC walls; Z: 2.50m clear + hypothetical 0.30m slab",
+    "conflicts": [
+      "P0 and P1 stair cut representations do not establish continuous rise or shared landing.",
+      "Front facade is offset after rear-wall registration; eaves and roof projection unresolved.",
+      "P0 initial winding treads conflict with literal straight-stair intent; retain CAD references."
+    ]
+  },
+  "limitations": [
+    "Bounding-envelope wall/outer-contour screen only, not clearance or accessibility validation.",
+    "No global scale fit; sizes retained except explicitly recorded built-in wardrobe and L-bench adaptations.",
+    "Stair preserved as web hypothesis; landing and CAD void unresolved.",
+    "All interior placements remain provisional; CAD walls unchanged."
+  ]
+}

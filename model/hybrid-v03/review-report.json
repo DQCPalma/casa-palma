@@ -1,0 +1,283 @@
+{
+  "bbox_interference_candidates": [
+    {
+      "a": "P1_kitchen_base",
+      "b": "P1_kitchen_tall",
+      "max_bbox_overlap_m3": 0.0183043110294541,
+      "pairs": [
+        {
+          "a": "N0464",
+          "b": "N0473",
+          "bbox_overlap_m3": 0.0183043110294541
+        },
+        {
+          "a": "N0465",
+          "b": "N0473",
+          "bbox_overlap_m3": 0.0017325187905383285
+        },
+        {
+          "a": "N0472",
+          "b": "N0473",
+          "bbox_overlap_m3": 0.00010368064750618503
+        }
+      ],
+      "status": "candidate_only_may_be_intentional_contact_or_bbox_false_positive"
+    },
+    {
+      "a": "P1_kitchen_base",
+      "b": "P1_breakfast",
+      "max_bbox_overlap_m3": 0.01265474922997543,
+      "pairs": [
+        {
+          "a": "N0464",
+          "b": "N0505",
+          "bbox_overlap_m3": 0.002200006580345598
+        },
+        {
+          "a": "N0464",
+          "b": "N0516",
+          "bbox_overlap_m3": 0.01265474922997543
+        },
+        {
+          "a": "N0464",
+          "b": "N0517",
+          "bbox_overlap_m3": 0.0007257829859648643
+        },
+        {
+          "a": "N0464",
+          "b": "N0518",
+          "bbox_overlap_m3": 0.0009331080606477818
+        },
+        {
+          "a": "N0464",
+          "b": "N0519",
+          "bbox_overlap_m3": 0.0007257829859648643
+        },
+        {
+          "a": "N0464",
+          "b": "N0520",
+          "bbox_overlap_m3": 0.0009331080606477818
+        },
+        {
+          "a": "N0465",
+          "b": "N0505",
+          "bbox_overlap_m3": 0.00011250051260008149
+        }
+      ],
+      "status": "candidate_only_may_be_intentional_contact_or_bbox_false_positive"
+    },
+    {
+      "a": "P1_pool",
+      "b": "P1_plant_622",
+      "max_bbox_overlap_m3": 0.011424002792349187,
+      "pairs": [
+        {
+          "a": "N0542",
+          "b": "N0600",
+          "bbox_overlap_m3": 0.006527990478515974
+        },
+        {
+          "a": "N0543",
+          "b": "N0602",
+          "bbox_overlap_m3": 0.00043195858242508903
+        },
+        {
+          "a": "N0544",
+          "b": "N0600",
+          "bbox_overlap_m3": 0.011424002792349187
+        },
+        {
+          "a": "N0544",
+          "b": "N0602",
+          "bbox_overlap_m3": 0.0006879367115474332
+        },
+        {
+          "a": "N0544",
+          "b": "N0603",
+          "bbox_overlap_m3": 0.000660999257380701
+        },
+        {
+          "a": "N0544",
+          "b": "N0605",
+          "bbox_overlap_m3": 0.008831337296772136
+        },
+        {
+          "a": "N0544",
+          "b": "N0611",
+          "bbox_overlap_m3": 0.008429971125248055
+        },
+        {
+          "a": "N0544",
+          "b": "N0616",
+          "bbox_overlap_m3": 0.006106605996004332
+        },
+        {
+          "a": "N0544",
+          "b": "N0618",
+          "bbox_overlap_m3": 0.0037498827863911696
+        },
+        {
+          "a": "N0544",
+          "b": "N0619",
+          "bbox_overlap_m3": 0.0007106525070649933
+        }
+      ],
+      "status": "candidate_only_may_be_intentional_contact_or_bbox_false_positive"
+    },
+    {
+      "a": "P0_bed_127",
+      "b": "P0_crib",
+      "max_bbox_overlap_m3": 0.007864313613270337,
+      "pairs": [
+        {
+          "a": "N0108",
+          "b": "N0158",
+          "bbox_overlap_m3": 0.007864313613270337
+        },
+        {
+          "a": "N0108",
+          "b": "N0159",
+          "bbox_overlap_m3": 0.0018585600746856609
+        }
+      ],
+      "status": "candidate_only_may_be_intentional_contact_or_bbox_false_positive"
+    },
+    {
+      "a": "P0_plant_106",
+      "b": "P0_curtain_689",
+      "max_bbox_overlap_m3": 0.0036255759924151733,
+      "pairs": [
+        {
+          "a": "N0090",
+          "b": "N0295",
+          "bbox_overlap_m3": 0.001819443536771543
+        },
+        {
+          "a": "N0093",
+          "b": "N0295",
+          "bbox_overlap_m3": 0.0036255759924151733
+        },
+        {
+          "a": "N0098",
+          "b": "N0295",
+          "bbox_overlap_m3": 0.001882570494957352
+        },
+        {
+          "a": "N0101",
+          "b": "N0295",
+          "bbox_overlap_m3": 0.0007222591787282669
+        }
+      ],
+      "status": "candidate_only_may_be_intentional_contact_or_bbox_false_positive"
+    },
+    {
+      "a": "P0_stair",
+      "b": "P0_under_stair_storage",
+      "max_bbox_overlap_m3": 0.0025000571663168535,
+      "pairs": [
+        {
+          "a": "N0216",
+          "b": "N0231",
+          "bbox_overlap_m3": 0.0025000571663168535
+        },
+        {
+          "a": "N0216",
+          "b": "N0234",
+          "bbox_overlap_m3": 0.0023133863024252816
+        },
+        {
+          "a": "N0216",
+          "b": "N0237",
+          "bbox_overlap_m3": 0.0019400445746421383
+        },
+        {
+          "a": "N0216",
+          "b": "N0240",
+          "bbox_overlap_m3": 0.0017533732613460931
+        },
+        {
+          "a": "N0216",
+          "b": "N0243",
+          "bbox_overlap_m3": 0.001380031611174927
+        },
+        {
+          "a": "N0216",
+          "b": "N0246",
+          "bbox_overlap_m3": 0.0011933606899125694
+        }
+      ],
+      "status": "candidate_only_may_be_intentional_contact_or_bbox_false_positive"
+    },
+    {
+      "a": "P0_crib",
+      "b": "P0_rug_167",
+      "max_bbox_overlap_m3": 0.0011796512656168806,
+      "pairs": [
+        {
+          "a": "N0158",
+          "b": "N0147",
+          "bbox_overlap_m3": 0.0011796512656168806
+        },
+        {
+          "a": "N0159",
+          "b": "N0147",
+          "bbox_overlap_m3": 0.0005575694936847408
+        }
+      ],
+      "status": "candidate_only_may_be_intentional_contact_or_bbox_false_positive"
+    },
+    {
+      "a": "P1_office",
+      "b": "P1_styling_176",
+      "max_bbox_overlap_m3": 0.001126401354978449,
+      "pairs": [
+        {
+          "a": "N0441",
+          "b": "N0657",
+          "bbox_overlap_m3": 0.001126401354978449
+        },
+        {
+          "a": "N0441",
+          "b": "N0658",
+          "bbox_overlap_m3": 0.001126401354978449
+        },
+        {
+          "a": "N0441",
+          "b": "N0659",
+          "bbox_overlap_m3": 0.001126401354978449
+        }
+      ],
+      "status": "candidate_only_may_be_intentional_contact_or_bbox_false_positive"
+    },
+    {
+      "a": "P1_lounge",
+      "b": "P1_pergola",
+      "max_bbox_overlap_m3": 0.00046440928573347664,
+      "pairs": [
+        {
+          "a": "N0548",
+          "b": "N0572",
+          "bbox_overlap_m3": 0.00030240605850073043
+        },
+        {
+          "a": "N0549",
+          "b": "N0572",
+          "bbox_overlap_m3": 0.0001836036231975082
+        },
+        {
+          "a": "N0550",
+          "b": "N0572",
+          "bbox_overlap_m3": 0.00046440928573347664
+        }
+      ],
+      "status": "candidate_only_may_be_intentional_contact_or_bbox_false_positive"
+    }
+  ],
+  "candidate_count": 9,
+  "preserved_manifest_files": 64,
+  "limitations": [
+    "Bounding boxes are conservative: contact, containment and table/chair combinations can be intentional.",
+    "Not a solid intersection or clearance certification.",
+    "Review CAD openings/door swings, stair landing, roof closure, terrace guard, vertical levels and child bedroom clearances before design validation."
+  ]
+}

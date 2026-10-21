@@ -1,0 +1,106 @@
+{
+  "date": "2026-10-21",
+  "status": "provisional_hybrid_and_Cycles_pilot",
+  "files": [
+    {
+      "path": "model/blender/Casa_Palma_Master_v03.blend",
+      "bytes": 2093630,
+      "sha256": "b195eaeeba3c077488b5af7b1abed71ac489b74489409bf3c4912ded0f8445f6"
+    },
+    {
+      "path": "model/hybrid-v03/blender-verification.json",
+      "bytes": 306264,
+      "sha256": "fa558d8326aeae6086b684292f247ee07becbcce039516abea40635829de1d7f"
+    },
+    {
+      "path": "model/hybrid-v03/bounds.json",
+      "bytes": 171477,
+      "sha256": "1f459f24512fb047f10a7d14dc8623cd1151837d4dec08323ff73b3b8e4802ec"
+    },
+    {
+      "path": "model/hybrid-v03/CAD-overlay-P0.png",
+      "bytes": 58614,
+      "sha256": "f2998a6a33edd303d13636df5011eb2cccacca16bc90f1fcedafe605fe27c36f"
+    },
+    {
+      "path": "model/hybrid-v03/CAD-overlay-P1.png",
+      "bytes": 49616,
+      "sha256": "0d20875fb16aa16fa8e6fb752ecf213353dd3c604b0e79000ebcb296bdedad0d"
+    },
+    {
+      "path": "model/hybrid-v03/CAD-v02-P1.png",
+      "bytes": 1307274,
+      "sha256": "a556be43a6da2c81e381a35a284e6a6c39004cbb5e2494052a36f62c25cb495a"
+    },
+    {
+      "path": "model/hybrid-v03/cycles-kitchen-pilot.png",
+      "bytes": 1346696,
+      "sha256": "07da37e53da76e6bf5eee52d2dbe2894df1c8143beaa7cb2df5d5d0f9b90bc9e"
+    },
+    {
+      "path": "model/hybrid-v03/cycles-living-pilot.png",
+      "bytes": 1421323,
+      "sha256": "aa408c2ae3ae2f5a6f3c407b0d2d2ddcbb4f6fac6d21609c5dcd4d6f18463556"
+    },
+    {
+      "path": "model/hybrid-v03/hybrid-duplex.png",
+      "bytes": 1511835,
+      "sha256": "3232f8e0568931ff44d91839525c55d87e3240b2e3be697875f69707e651f42e"
+    },
+    {
+      "path": "model/hybrid-v03/hybrid-P0.png",
+      "bytes": 1451716,
+      "sha256": "7265aad98b8e87353a1488b72efc7180ad0cd94902b8899eec717bb582b90f68"
+    },
+    {
+      "path": "model/hybrid-v03/hybrid-P1.png",
+      "bytes": 1552449,
+      "sha256": "744f9406abbc9c16edba2943313e7d1c8cf3734d2e87c9eed9903f6d9a479164"
+    },
+    {
+      "path": "model/hybrid-v03/hybrid-review.png",
+      "bytes": 1511964,
+      "sha256": "de2d8351cd6944b569be0bd096283a187a043a03a5f2dcff8723c4ad692eca17"
+    },
+    {
+      "path": "model/hybrid-v03/hybrid-roof.png",
+      "bytes": 1444396,
+      "sha256": "e80553ddd431faf53ac13918836ec9f736499bf7a5e8c330fef66917b9da631a"
+    },
+    {
+      "path": "model/hybrid-v03/hybrid-top-P0.png",
+      "bytes": 1466007,
+      "sha256": "242d7f9c87bb3edccdd71cd2facf46aa02a979bf66bd0fd03562e90e4d6b1830"
+    },
+    {
+      "path": "model/hybrid-v03/hybrid-top-P1.png",
+      "bytes": 1482360,
+      "sha256": "e862c00d95e84388b5695c57ab52cb3b6c4311b158315d368ade70c625e261a3"
+    },
+    {
+      "path": "model/hybrid-v03/independent-verification.json",
+      "bytes": 51361,
+      "sha256": "599e8c888bce10a2b6decb119429de108450152bd609aadced15b976942e8271"
+    },
+    {
+      "path": "model/hybrid-v03/index.html",
+      "bytes": 2942,
+      "sha256": "af70b37d4cc525ccdeb9a8ea987180e319068c7f60807b5fc754fce21bd74141"
+    },
+    {
+      "path": "model/hybrid-v03/pilot-verification.json",
+      "bytes": 1785,
+      "sha256": "b5cebb2f1cdab5b3f75433b6cdddc00c80d5d4b0392a7bb7576d176a3e2ee671"
+    },
+    {
+      "path": "model/hybrid-v03/placement.json",
+      "bytes": 71684,
+      "sha256": "2b0bc6ec9b0690ef28a61077b85f8b215bb77e89c5571119ade2b86863928189"
+    },
+    {
+      "path": "model/hybrid-v03/review-report.json",
+      "bytes": 7546,
+      "sha256": "3814c5e16a7f8c9d8e778cc14ea7bdd88fa1de840b484a98676edac8aa688dfc"
+    }
+  ]
+}

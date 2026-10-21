@@ -1,0 +1,57 @@
+{
+  "engine": "CYCLES",
+  "device": "GPU",
+  "samples": 48,
+  "resolution": [
+    1280,
+    900
+  ],
+  "copied_meshes": 306,
+  "refined_meshes": [
+    "PILOT_V03_N0367_P1_sofa",
+    "PILOT_V03_N0368_P1_sofa",
+    "PILOT_V03_N0369_P1_sofa",
+    "PILOT_V03_N0370_P1_sofa",
+    "PILOT_V03_N0371_P1_sofa",
+    "PILOT_V03_N0372_P1_sofa",
+    "PILOT_V03_N0373_P1_sofa",
+    "PILOT_V03_N0374_P1_sofa",
+    "PILOT_V03_N0375_P1_sofa",
+    "PILOT_V03_N0376_P1_sofa",
+    "PILOT_V03_N0377_P1_coffee_table",
+    "PILOT_V03_N0382_P1_dining_table",
+    "PILOT_V03_N0383_P1_dining_table",
+    "PILOT_V03_N0384_P1_dining_table",
+    "PILOT_V03_N0385_P1_dining_table",
+    "PILOT_V03_N0386_P1_dining_table",
+    "PILOT_V03_N0464_P1_kitchen_base",
+    "PILOT_V03_N0465_P1_kitchen_base",
+    "PILOT_V03_N0466_P1_kitchen_base",
+    "PILOT_V03_N0467_P1_kitchen_base",
+    "PILOT_V03_N0468_P1_kitchen_base",
+    "PILOT_V03_N0469_P1_kitchen_base",
+    "PILOT_V03_N0470_P1_kitchen_base",
+    "PILOT_V03_N0471_P1_kitchen_base",
+    "PILOT_V03_N0472_P1_kitchen_base",
+    "PILOT_V03_N0473_P1_kitchen_tall",
+    "PILOT_V03_N0474_P1_kitchen_tall",
+    "PILOT_V03_N0475_P1_kitchen_tall",
+    "PILOT_V03_N0476_P1_kitchen_tall",
+    "PILOT_V03_N0480_P1_island",
+    "PILOT_V03_N0481_P1_island",
+    "PILOT_V03_N0482_P1_island",
+    "PILOT_V03_N0483_P1_island"
+  ],
+  "procedural_materials": [
+    "PILOT_oak",
+    "PILOT_linen",
+    "PILOT_limestone",
+    "PILOT_warm_lacquer",
+    "PILOT_sage_linen"
+  ],
+  "limitations": [
+    "Initial procedural material and edge-detail study, not final manufacturer furniture.",
+    "Roof, glazing heights and floor alignment remain hypotheses.",
+    "Natural-light study is not a daylight compliance calculation."
+  ]
+}

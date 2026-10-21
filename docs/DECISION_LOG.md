@@ -1,5 +1,19 @@
 # Decision Log
 
+## 21-10-2026 — integração v03 efetivamente executada
+
+| Tema | Ação / fundamento | Estado |
+|---|---|---|
+| Arquitetura | Copiar 32 componentes CAD sem alterar vértices/modificadores; recuperar 446 malhas web em conjuntos rastreáveis | Verificado por script independente |
+| Implantação | Rotação/translação por piso e por conjunto; sem escala global | Provisória; não valida circulação |
+| Roupeiro suíte / banco L | Ajustes dimensionais individuais registados; roupeiro para pegada CAD e banco com profundidade −8% | Estudos reversíveis, não aprovação de fabrico |
+| Quarto infantil | Reposicionar cama que saía do envelope web; conservar roupeiro conflitante só na revisão | Compatibilização cama/berço/roupeiro pendente |
+| Vãos / terraço | Perfis nos 13 símbolos CAD, altura hipotética 2m; terraço +0,36m do estudo web | Alturas, soleiras e guarda por confirmar |
+| Escada / cobertura | Preservar escada reta web e hipótese de cobertura CAD em cenas separadas | Patamares, vazio da laje e fechos superiores não resolvidos |
+| Piloto | Cena independente, cinco materiais procedurais, 33 malhas refinadas, dois renders Cycles 1280×900 | Executado; não representa visualização premium final |
+| Interferências | Nove pares candidatos por caixas envolventes, incluindo contactos possivelmente intencionais | Triagem; não certificação de colisões sólidas |
+
+
 ## 21-10-2026 — mudança de estratégia solicitada
 
 | Tema | Decisão | Estado |

@@ -2,6 +2,8 @@
 
 **Arquivo de arquitetura, interiores e base de desenvolvimento 3D do DUPLEX.**
 
+> **Atualização — 21-10-2026:** [Master v03 e relatório](docs/HYBRID_V03.md) integram o CAD com os interiores recuperados da v1.6. [Galeria comparativa e pilotos Cycles](model/hybrid-v03/index.html). Ficheiro: `model/blender/Casa_Palma_Master_v03.blend`. Geometria vertical e compatibilização continuam provisórias; não é projeto de execução nem apresentação final 4K.
+
 > **Estado — 20-10-2026:** código original da visita até v1.6 recuperado em `apps/legacy-site/`, com histórico Git em `history/source/`. DXF e master Blender preservados; referência CAD 2D preparada. Modelo arquitetónico validado e chat literal continuam pendentes. Ver `docs/AUDIT_2026-10-20.md` e `docs/BLENDER_QUICKSTART.md`.
 
 Site anteriormente publicado: https://casa-palma.diogocpalma.chatgpt.site (referência externa, versão mencionada v1.5; disponibilidade não verificada nesta migração).

@@ -184,5 +184,42 @@
     "height_status": "working_assumption_F05_F06",
     "vertical_floor_registration": "pending_validation",
     "report": "docs/PRODUCTION_2026-10-20.md"
+  },
+  "web_migration_v16": {
+    "status": "imported_and_verified_source_study",
+    "blender": "model/blender/Casa_Palma_Web_v16_Imported.blend",
+    "glb": "model/web-v16/Casa_Palma_Web_v16.glb",
+    "meshes": 647,
+    "materials": 47,
+    "textures": 5
+  },
+  "hybrid_v03": {
+    "status": "working_assumption_pending_validation",
+    "production_file": "model/blender/Casa_Palma_Master_v03.blend",
+    "report": "docs/HYBRID_V03.md",
+    "gallery": "model/hybrid-v03/index.html",
+    "copied_web_meshes": 446,
+    "review_only_meshes": 13,
+    "cad_components": 32,
+    "opening_symbols": 13,
+    "pilot": {
+      "engine": "CYCLES",
+      "device": "GPU",
+      "resolution": [
+        1280,
+        900
+      ],
+      "samples": 48,
+      "status": "initial_material_detail_study_not_final"
+    },
+    "unresolved": [
+      "stair_and_landings",
+      "vertical_levels",
+      "roof_closure",
+      "opening_heights_and_types",
+      "terrace_guard_and_thresholds",
+      "child_bedroom_clearances",
+      "interior_assembly_fit"
+    ]
   }
 }

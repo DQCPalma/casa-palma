@@ -1,0 +1,2366 @@
+{
+  "mesh_checks": [
+    {
+      "id": "N0056",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0057",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0058",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0059",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0060",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0061",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0062",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0067",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0256",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0258",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0260",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0262",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0264",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0266",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0268",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0063",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0064",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0065",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0068",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0069",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0070",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0072",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0073",
+      "matrix_error": 1.0596518151828604e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0074",
+      "matrix_error": 1.0596518151828604e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0075",
+      "matrix_error": 1.0596518151828604e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0076",
+      "matrix_error": 1.0596518151828604e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0077",
+      "matrix_error": 1.0596518151828604e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0078",
+      "matrix_error": 1.0596518151828604e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0079",
+      "matrix_error": 1.0596518151828604e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0080",
+      "matrix_error": 1.0596518151828604e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0081",
+      "matrix_error": 1.0596518151828604e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0082",
+      "matrix_error": 1.0596518151828604e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0083",
+      "matrix_error": 1.0596518151828604e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0085",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0086",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0087",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0088",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0089",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0090",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0091",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0092",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0093",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0094",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0095",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0096",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0097",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0098",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0099",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0100",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0101",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0102",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0103",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0104",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0105",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0106",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0108",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0109",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0110",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0111",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0112",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0113",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0114",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0115",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0116",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0117",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0118",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0119",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0120",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0121",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0122",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0123",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0124",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0125",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0126",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0127",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0128",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0129",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0130",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0131",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0132",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0133",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0134",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0135",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0136",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0137",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0138",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0139",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0140",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0141",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0142",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0143",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0144",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0145",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0146",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0158",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0159",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0147",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0148",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0149",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0150",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0151",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0152",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0153",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0154",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0156",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0157",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0161",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0162",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0163",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0164",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0165",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0166",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0167",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0169",
+      "matrix_error": 0.0,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0170",
+      "matrix_error": 0.0,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0171",
+      "matrix_error": 5.024295781800919e-15,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0172",
+      "matrix_error": 0.0,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0173",
+      "matrix_error": 0.0,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0174",
+      "matrix_error": 0.0,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0176",
+      "matrix_error": 5.024295781800919e-15,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0177",
+      "matrix_error": 5.024295781800919e-15,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0178",
+      "matrix_error": 0.0,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0180",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0181",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0182",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0183",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0184",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0185",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0186",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0188",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0189",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0190",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0191",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0192",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0193",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0195",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0196",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0197",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0198",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0199",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0200",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0201",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0202",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0203",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0204",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0205",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0206",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0207",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0208",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0209",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0210",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0211",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0212",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0213",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0214",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0215",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0216",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0217",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0218",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0219",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0220",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0221",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0222",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0223",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0224",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0225",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0226",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0227",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0228",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0229",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0230",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0231",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0232",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0233",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0234",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0235",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0236",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0237",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0238",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0239",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0240",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0241",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0242",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0243",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0244",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0245",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0246",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0247",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0248",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0249",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0250",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0251",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0252",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0253",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0254",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0293",
+      "matrix_error": 0.0,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0294",
+      "matrix_error": 0.0,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0295",
+      "matrix_error": 0.0,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0296",
+      "matrix_error": 0.0,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0366",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0367",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0368",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0369",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0370",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0371",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0372",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0373",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0374",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0375",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0376",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0377",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0378",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0379",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0380",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0381",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0382",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0383",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0384",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0385",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0386",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0388",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0389",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0390",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0391",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0392",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0393",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0395",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0396",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0397",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0398",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0399",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0400",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0402",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0403",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0404",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0405",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0406",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0407",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0409",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0410",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0411",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0412",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0413",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0414",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0416",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0417",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0418",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0419",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0420",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0421",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0423",
+      "matrix_error": 5.024295781800919e-15,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0424",
+      "matrix_error": 5.024295781800919e-15,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0425",
+      "matrix_error": 0.0,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0426",
+      "matrix_error": 0.0,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0427",
+      "matrix_error": 0.0,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0428",
+      "matrix_error": 0.0,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0429",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0430",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0431",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0432",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0433",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0441",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0442",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0443",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0435",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0436",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0437",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0438",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0439",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0440",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0444",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0445",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0446",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0447",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0448",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0449",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0450",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0451",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0452",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0453",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0454",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0455",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0456",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0457",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0458",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0459",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0460",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0461",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0462",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0463",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0464",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0465",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0466",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0467",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0468",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0469",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0470",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0471",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0472",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0473",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0474",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0475",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0476",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0477",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0478",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0479",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0480",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0481",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0482",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0483",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0485",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0486",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0487",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0488",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0489",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0490",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0491",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0493",
+      "matrix_error": 5.024295781800919e-15,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0494",
+      "matrix_error": 5.024295781800919e-15,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0495",
+      "matrix_error": 0.0,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0497",
+      "matrix_error": 0.0,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0498",
+      "matrix_error": 0.0,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0499",
+      "matrix_error": 5.024295781800919e-15,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0500",
+      "matrix_error": 0.0,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0501",
+      "matrix_error": 0.0,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0502",
+      "matrix_error": 0.0,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0503",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0504",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0505",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0506",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0507",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0508",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0509",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0510",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0511",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0512",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0513",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0514",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0515",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0516",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0517",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0518",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0519",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0520",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0523",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0524",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0525",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0536",
+      "matrix_error": 1.1571237834573367e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0537",
+      "matrix_error": 1.1571237834573367e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0538",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0539",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0540",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0541",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0542",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0543",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0544",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0545",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0546",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0547",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0548",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0549",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0550",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0551",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0552",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0553",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0556",
+      "matrix_error": 5.024295781800919e-15,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0557",
+      "matrix_error": 5.024295781800919e-15,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0558",
+      "matrix_error": 0.0,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0559",
+      "matrix_error": 0.0,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0560",
+      "matrix_error": 0.0,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0561",
+      "matrix_error": 0.0,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0564",
+      "matrix_error": 5.024295781800919e-15,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0565",
+      "matrix_error": 5.024295781800919e-15,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0566",
+      "matrix_error": 0.0,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0567",
+      "matrix_error": 0.0,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0568",
+      "matrix_error": 0.0,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0569",
+      "matrix_error": 0.0,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0570",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0571",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0572",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0573",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0574",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0575",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0576",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0577",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0578",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0579",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0580",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0581",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0582",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0583",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0584",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0585",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0586",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0587",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0588",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0589",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0590",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0591",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0592",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0593",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0594",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0595",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0596",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0597",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0598",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0599",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0600",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0601",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0602",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0603",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0604",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0605",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0606",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0607",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0608",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0609",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0610",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0611",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0612",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0613",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0614",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0615",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0616",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0617",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0618",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0619",
+      "matrix_error": 1.1920929132713809e-08,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0620",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0622",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0624",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0626",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0628",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0630",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0649",
+      "matrix_error": 0.0,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0650",
+      "matrix_error": 0.0,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0651",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0652",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0653",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0654",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0655",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0656",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0657",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0658",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0659",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0660",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    },
+    {
+      "id": "N0661",
+      "matrix_error": 1.1920928955078125e-07,
+      "vertex_error": 0.0
+    }
+  ],
+  "cad_checks": [
+    {
+      "id": "DOOR_LEAF_8CD5CB",
+      "vertex_error": 0.0
+    },
+    {
+      "id": "DOOR_LEAF_9FA184C2",
+      "vertex_error": 0.0
+    },
+    {
+      "id": "DOOR_LEAF_9FA184D6",
+      "vertex_error": 0.0
+    },
+    {
+      "id": "DOOR_LEAF_9FA184D9",
+      "vertex_error": 0.0
+    },
+    {
+      "id": "DOOR_LEAF_9FA184E2",
+      "vertex_error": 0.0
+    },
+    {
+      "id": "DOOR_LEAF_9FB356BB",
+      "vertex_error": 0.0
+    },
+    {
+      "id": "P0_SLAB",
+      "vertex_error": 0.0
+    },
+    {
+      "id": "P0_W01",
+      "vertex_error": 0.0
+    },
+    {
+      "id": "P0_W02",
+      "vertex_error": 0.0
+    },
+    {
+      "id": "P0_W03",
+      "vertex_error": 0.0
+    },
+    {
+      "id": "P0_W04",
+      "vertex_error": 0.0
+    },
+    {
+      "id": "P0_W05",
+      "vertex_error": 0.0
+    },
+    {
+      "id": "P0_W06",
+      "vertex_error": 0.0
+    },
+    {
+      "id": "P0_W07",
+      "vertex_error": 0.0
+    },
+    {
+      "id": "P0_W08",
+      "vertex_error": 0.0
+    },
+    {
+      "id": "P0_W09",
+      "vertex_error": 0.0
+    },
+    {
+      "id": "P1_FACADE_POST_9FB35684",
+      "vertex_error": 0.0
+    },
+    {
+      "id": "P1_FACADE_POST_9FB3568A",
+      "vertex_error": 0.0
+    },
+    {
+      "id": "P1_FACADE_POST_9FB3568C",
+      "vertex_error": 0.0
+    },
+    {
+      "id": "P1_FACADE_POST_9FB356A1",
+      "vertex_error": 0.0
+    },
+    {
+      "id": "P1_FACADE_POST_9FB35964",
+      "vertex_error": 0.0
+    },
+    {
+      "id": "P1_SLAB_WITH_STAIR_VOID",
+      "vertex_error": 0.0
+    },
+    {
+      "id": "P1_TERRACE_ENVELOPE",
+      "vertex_error": 0.0
+    },
+    {
+      "id": "P1_W01",
+      "vertex_error": 0.0
+    },
+    {
+      "id": "P1_W02",
+      "vertex_error": 0.0
+    },
+    {
+      "id": "P1_W03",
+      "vertex_error": 0.0
+    },
+    {
+      "id": "P1_W04",
+      "vertex_error": 0.0
+    },
+    {
+      "id": "P1_W05",
+      "vertex_error": 0.0
+    },
+    {
+      "id": "P1_W06",
+      "vertex_error": 0.0
+    },
+    {
+      "id": "P1_W07",
+      "vertex_error": 0.0
+    },
+    {
+      "id": "P1_W08",
+      "vertex_error": 0.0
+    },
+    {
+      "id": "P1_W09",
+      "vertex_error": 0.0
+    }
+  ],
+  "passed": true,
+  "note": "Verifies migration/transforms/material preservation, not architectural feasibility."
+}
