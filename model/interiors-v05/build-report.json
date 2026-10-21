@@ -1,0 +1,76 @@
+{
+  "status": "first_production_iteration_not_final",
+  "finish_changes": [
+    "V05_CAD_P0_W01",
+    "V05_CAD_P0_W02",
+    "V05_CAD_P0_W03",
+    "V05_CAD_P0_W04",
+    "V05_CAD_P0_W05",
+    "V05_CAD_P0_W06",
+    "V05_CAD_P0_W07",
+    "V05_CAD_P0_W08",
+    "V05_CAD_P0_W09",
+    "V05_CAD_P0_SLAB",
+    "V05_CAD_P1_W01",
+    "V05_CAD_P1_W02",
+    "V05_CAD_P1_W03",
+    "V05_CAD_P1_W04",
+    "V05_CAD_P1_W05",
+    "V05_CAD_P1_W06",
+    "V05_CAD_P1_W07",
+    "V05_CAD_P1_W08",
+    "V05_CAD_P1_W09",
+    "V05_CAD_P1_FACADE_POST_9FB35684",
+    "V05_CAD_P1_FACADE_POST_9FB3568A",
+    "V05_CAD_P1_FACADE_POST_9FB3568C",
+    "V05_CAD_P1_FACADE_POST_9FB356A1",
+    "V05_CAD_P1_FACADE_POST_9FB35964",
+    "V05_CAD_P1_SLAB_WITH_STAIR_VOID",
+    "V05_CAD_P1_TERRACE_ENVELOPE",
+    "V05_ROOF_SLOPE_0",
+    "V05_ROOF_SLOPE_1",
+    "V05_TECHNICAL_BAND"
+  ],
+  "glazing": {
+    "cad_local_y": -2.7285368927277225,
+    "v04_local_y": -3.583542653124123,
+    "shift_m": 0.8550057603964003,
+    "world_y": -1.4833499207277225,
+    "width": 3.7799999999656366,
+    "nominal_clear_height_m": 1.91,
+    "roof_height_at_glass": 2.2389890676008726,
+    "minimum_roof_clearance_over_upper_step_m": 1.64,
+    "access_validated": false
+  },
+  "pool": {
+    "outer_bounds": [
+      1.95,
+      -7.78,
+      5.15,
+      -5.58
+    ],
+    "inner_size": [
+      3,
+      2
+    ],
+    "water_depth_m": 0.72,
+    "base_z": 3.16,
+    "shell_objects": [
+      "V05_POOL_base",
+      "V05_POOL_back",
+      "V05_POOL_front",
+      "V05_POOL_left",
+      "V05_POOL_right"
+    ],
+    "structural_validation": false
+  },
+  "pending": [
+    "WC exact floor and fixture CAD compatibility",
+    "kitchen floor material allocation",
+    "premium furniture replacement",
+    "blinds and mosquito systems detail",
+    "stairs and roof headroom",
+    "pool structural design",
+    "all exterior assembly fit"
+  ]
+}

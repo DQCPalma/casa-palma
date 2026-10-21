@@ -246,5 +246,21 @@
     },
     "footprints_preserved": 32,
     "premium_next": "Await level/landing compatibility; then replace source furnishings while retaining traceability"
+  },
+  "interiors_v05": {
+    "file": "model/blender/Casa_Palma_Master_v05.blend",
+    "status": "production_iteration_architectural_and_photorealistic_completion_pending",
+    "gallery": "model/interiors-v05/index.html",
+    "finish_matrix": "model/interiors-v05/finish-matrix.json",
+    "glazing_local_y": -2.7285368927277225,
+    "exterior_alignment_v04_revoked": true,
+    "terrace_access_validated": false,
+    "pool_water_depth_target_m": 0.72,
+    "pool_status": "working_assumption_technical_approval_pending",
+    "cad_terrace_envelope_m2": 27.412315,
+    "pilot_resolution": [
+      1600,
+      900
+    ]
   }
 }

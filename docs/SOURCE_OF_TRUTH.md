@@ -1,3 +1,13 @@
+# Hierarquia vigente — Master v05
+
+Pedido do cliente de 21 outubro 2026: (1) plantas finais e alterações específicas formalmente aprovadas pelo construtor; (2) mapa de acabamentos aplicável à fração; (3) projeto/referência específica da piscina Casa Palma; (4) decisões de layout aprovadas 1.1–1.6 e posteriores; (5) moodboard; (6) propostas criativas ainda não definidas.
+
+O PDF geral não confirma automaticamente modelos exatos, fotografias ilustrativas ou aplicabilidade de todos os itens. A imagem de piscina aprova direção visual, não dimensionamento estrutural. Instruções do cliente que não tenham aprovação formal não devem ser promovidas a projeto de execução. Medidas geométricas derivadas e hipóteses permanecem distinguidas.
+
+A regra v04 de levar P1_V08 à linha exterior foi revogada: usar o símbolo CAD recuado. Ver `INTERIORS_V05.md` e matriz por divisão.
+
+## Hierarquia histórica anterior, conservada para rastreabilidade
+
 # Hierarquia de fontes
 
 1. **Projeto de arquitetura aprovado, cotado e compatibilizado / levantamentos técnicos**: fonte principal para medidas, portas, paredes, escadas, WCs, coberturas e implantação da piscina.

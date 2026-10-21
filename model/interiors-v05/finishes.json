@@ -1,0 +1,200 @@
+[
+  {
+    "shader": "V05_A_Riga_estratificada",
+    "category": "A",
+    "material": "Riga_estratificada",
+    "application": "Sala; quartos; hall. Cozinha: distribuicao Riga/Neolith pendente",
+    "source": "assets/design/developer-specs/MOOD BOARD_Pharma Village_JLL.pdf",
+    "pdf_page": 2,
+    "status": "tipo_indicativo_cor_modelo_por_confirmar",
+    "color_linear": [
+      0.47,
+      0.26,
+      0.105
+    ],
+    "roughness": 0.4,
+    "metallic": 0,
+    "textures": "authored procedural; no external licensed image",
+    "exact_brand_model": null
+  },
+  {
+    "shader": "V05_A_Riga_deck",
+    "category": "A",
+    "material": "Riga_deck",
+    "application": "Terraco acessivel; reguas e sentido de estudo",
+    "source": "assets/design/developer-specs/MOOD BOARD_Pharma Village_JLL.pdf",
+    "pdf_page": 2,
+    "status": "tipo_indicativo_cor_modelo_por_confirmar",
+    "color_linear": [
+      0.32,
+      0.18,
+      0.085
+    ],
+    "roughness": 0.56,
+    "metallic": 0,
+    "textures": "authored procedural; no external licensed image",
+    "exact_brand_model": null
+  },
+  {
+    "shader": "V05_A_Estuque_pintado",
+    "category": "A",
+    "material": "Estuque_pintado",
+    "application": "Paredes interiores; cor exata pendente",
+    "source": "assets/design/developer-specs/MOOD BOARD_Pharma Village_JLL.pdf",
+    "pdf_page": 2,
+    "status": "tipo_indicativo_cor_modelo_por_confirmar",
+    "color_linear": [
+      0.79,
+      0.77,
+      0.71
+    ],
+    "roughness": 0.8,
+    "metallic": 0,
+    "textures": "authored procedural; no external licensed image",
+    "exact_brand_model": null
+  },
+  {
+    "shader": "V05_A_Gesso_cartonado",
+    "category": "A",
+    "material": "Gesso_cartonado",
+    "application": "Tetos; hidrofugo em zonas humidas",
+    "source": "assets/design/developer-specs/MOOD BOARD_Pharma Village_JLL.pdf",
+    "pdf_page": 2,
+    "status": "tipo_indicativo_cor_modelo_por_confirmar",
+    "color_linear": [
+      0.83,
+      0.81,
+      0.76
+    ],
+    "roughness": 0.85,
+    "metallic": 0,
+    "textures": "authored procedural; no external licensed image",
+    "exact_brand_model": null
+  },
+  {
+    "shader": "V05_A_MDF_hidrofugo_lacado",
+    "category": "A",
+    "material": "MDF_hidrofugo_lacado",
+    "application": "Frentes cozinha; armarios; rodapes",
+    "source": "assets/design/developer-specs/MOOD BOARD_Pharma Village_JLL.pdf",
+    "pdf_page": 3,
+    "status": "tipo_indicativo_cor_modelo_por_confirmar",
+    "color_linear": [
+      0.72,
+      0.69,
+      0.61
+    ],
+    "roughness": 0.27,
+    "metallic": 0,
+    "textures": "authored procedural; no external licensed image",
+    "exact_brand_model": null
+  },
+  {
+    "shader": "V05_A_Pedra_sinterizada_tipo_Neolith",
+    "category": "A",
+    "material": "Pedra_sinterizada_tipo_Neolith",
+    "application": "Bancadas e backsplash cozinha; WCs conforme aplicabilidade",
+    "source": "assets/design/developer-specs/MOOD BOARD_Pharma Village_JLL.pdf",
+    "pdf_page": 3,
+    "status": "tipo_indicativo_cor_modelo_por_confirmar",
+    "color_linear": [
+      0.7,
+      0.68,
+      0.61
+    ],
+    "roughness": 0.3,
+    "metallic": 0,
+    "textures": "authored procedural; no external licensed image",
+    "exact_brand_model": null
+  },
+  {
+    "shader": "V05_B_Porcelanico_limestone_areia",
+    "category": "B",
+    "material": "Porcelanico_limestone_areia",
+    "application": "Piscina e bancos construidos; nao todo o terraco",
+    "source": "assets/pool/reference/projecto piscina.png",
+    "pdf_page": 0,
+    "status": "direcao_visual_aprovada_produto_por_confirmar",
+    "color_linear": [
+      0.68,
+      0.55,
+      0.38
+    ],
+    "roughness": 0.48,
+    "metallic": 0,
+    "textures": "authored procedural; no external licensed image",
+    "exact_brand_model": null
+  },
+  {
+    "shader": "V05_A_Aluminio_antracite",
+    "category": "A",
+    "material": "Aluminio_antracite",
+    "application": "Caixilharias e estores",
+    "source": "assets/design/developer-specs/MOOD BOARD_Pharma Village_JLL.pdf",
+    "pdf_page": 1,
+    "status": "tipo_indicativo_cor_modelo_por_confirmar",
+    "color_linear": [
+      0.025,
+      0.03,
+      0.035
+    ],
+    "roughness": 0.3,
+    "metallic": 0.75,
+    "textures": "authored procedural; no external licensed image",
+    "exact_brand_model": null
+  },
+  {
+    "shader": "V05_A_Vidro_duplo",
+    "category": "A",
+    "material": "Vidro_duplo",
+    "application": "Baixa emissividade/argon: especificacao; coating e ferragens ainda nao simulados",
+    "source": "assets/design/developer-specs/MOOD BOARD_Pharma Village_JLL.pdf",
+    "pdf_page": 1,
+    "status": "tipo_indicativo_cor_modelo_por_confirmar",
+    "color_linear": [
+      0.98,
+      0.99,
+      1
+    ],
+    "roughness": 0.025,
+    "metallic": 0,
+    "textures": "authored procedural; no external licensed image",
+    "exact_brand_model": null
+  },
+  {
+    "shader": "V05_B_Agua",
+    "category": "B",
+    "material": "Agua",
+    "application": "Volume de agua 0.72m",
+    "source": "Projeto piscina Casa Palma",
+    "pdf_page": 0,
+    "status": "visualizacao_parametrica_nao_validacao_hidraulica",
+    "color_linear": [
+      0.91,
+      0.98,
+      0.98
+    ],
+    "roughness": 0.035,
+    "metallic": 0,
+    "textures": "authored procedural; no external licensed image",
+    "exact_brand_model": null
+  },
+  {
+    "shader": "V05_C_Linho_areia",
+    "category": "C",
+    "material": "Linho_areia",
+    "application": "Estofos decorativos",
+    "source": "Proposta Casa Palma v05",
+    "pdf_page": 0,
+    "status": "proposta_decorativa",
+    "color_linear": [
+      0.64,
+      0.59,
+      0.48
+    ],
+    "roughness": 0.88,
+    "metallic": 0,
+    "textures": "authored procedural; no external licensed image",
+    "exact_brand_model": null
+  }
+]

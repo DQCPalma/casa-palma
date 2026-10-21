@@ -1,0 +1,428 @@
+[
+  {
+    "name": "V05_A_Aluminio_antracite",
+    "metadata": {
+      "shader": "V05_A_Aluminio_antracite",
+      "category": "A",
+      "material": "Aluminio_antracite",
+      "application": "Caixilharias e estores",
+      "source": "assets/design/developer-specs/MOOD BOARD_Pharma Village_JLL.pdf",
+      "pdf_page": 1,
+      "status": "tipo_indicativo_cor_modelo_por_confirmar",
+      "color_linear": "[0.025, 0.03, 0.035]",
+      "roughness": 0.3,
+      "metallic": 0.75,
+      "textures": "authored procedural; no external licensed image",
+      "exact_brand_model": "null",
+      "pbr_parameters": "{\"Base Color\": [0.02500000037252903, 0.029999999329447746, 0.03500000014901161, 1.0], \"Roughness\": 0.30000001192092896, \"Metallic\": 0.75, \"IOR\": 1.5, \"Transmission Weight\": 0.0}"
+    },
+    "pbr": {
+      "Base Color": [
+        0.02500000037252903,
+        0.029999999329447746,
+        0.03500000014901161,
+        1.0
+      ],
+      "Roughness": 0.30000001192092896,
+      "Metallic": 0.75,
+      "IOR": 1.5,
+      "Transmission Weight": 0.0
+    }
+  },
+  {
+    "name": "V05_A_Estuque_pintado",
+    "metadata": {
+      "shader": "V05_A_Estuque_pintado",
+      "category": "A",
+      "material": "Estuque_pintado",
+      "application": "Paredes interiores; cor exata pendente",
+      "source": "assets/design/developer-specs/MOOD BOARD_Pharma Village_JLL.pdf",
+      "pdf_page": 2,
+      "status": "tipo_indicativo_cor_modelo_por_confirmar",
+      "color_linear": "[0.79, 0.77, 0.71]",
+      "roughness": 0.8,
+      "metallic": 0,
+      "textures": "authored procedural; no external licensed image",
+      "exact_brand_model": "null",
+      "pbr_parameters": "{\"Base Color\": [0.7900000214576721, 0.7699999809265137, 0.7099999785423279, 1.0], \"Roughness\": 0.800000011920929, \"Metallic\": 0.0, \"IOR\": 1.5, \"Transmission Weight\": 0.0}"
+    },
+    "pbr": {
+      "Base Color": [
+        0.7900000214576721,
+        0.7699999809265137,
+        0.7099999785423279,
+        1.0
+      ],
+      "Roughness": 0.800000011920929,
+      "Metallic": 0.0,
+      "IOR": 1.5,
+      "Transmission Weight": 0.0
+    }
+  },
+  {
+    "name": "V05_A_Gesso_cartonado",
+    "metadata": {
+      "shader": "V05_A_Gesso_cartonado",
+      "category": "A",
+      "material": "Gesso_cartonado",
+      "application": "Tetos; hidrofugo em zonas humidas",
+      "source": "assets/design/developer-specs/MOOD BOARD_Pharma Village_JLL.pdf",
+      "pdf_page": 2,
+      "status": "tipo_indicativo_cor_modelo_por_confirmar",
+      "color_linear": "[0.83, 0.81, 0.76]",
+      "roughness": 0.85,
+      "metallic": 0,
+      "textures": "authored procedural; no external licensed image",
+      "exact_brand_model": "null",
+      "pbr_parameters": "{\"Base Color\": [0.8299999833106995, 0.8100000023841858, 0.7599999904632568, 1.0], \"Roughness\": 0.8500000238418579, \"Metallic\": 0.0, \"IOR\": 1.5, \"Transmission Weight\": 0.0}"
+    },
+    "pbr": {
+      "Base Color": [
+        0.8299999833106995,
+        0.8100000023841858,
+        0.7599999904632568,
+        1.0
+      ],
+      "Roughness": 0.8500000238418579,
+      "Metallic": 0.0,
+      "IOR": 1.5,
+      "Transmission Weight": 0.0
+    }
+  },
+  {
+    "name": "V05_A_MDF_hidrofugo_lacado",
+    "metadata": {
+      "shader": "V05_A_MDF_hidrofugo_lacado",
+      "category": "A",
+      "material": "MDF_hidrofugo_lacado",
+      "application": "Frentes cozinha; armarios; rodapes",
+      "source": "assets/design/developer-specs/MOOD BOARD_Pharma Village_JLL.pdf",
+      "pdf_page": 3,
+      "status": "tipo_indicativo_cor_modelo_por_confirmar",
+      "color_linear": "[0.72, 0.69, 0.61]",
+      "roughness": 0.27,
+      "metallic": 0,
+      "textures": "authored procedural; no external licensed image",
+      "exact_brand_model": "null",
+      "pbr_parameters": "{\"Base Color\": [0.7200000286102295, 0.6899999976158142, 0.6100000143051147, 1.0], \"Roughness\": 0.27000001072883606, \"Metallic\": 0.0, \"IOR\": 1.5, \"Transmission Weight\": 0.0}"
+    },
+    "pbr": {
+      "Base Color": [
+        0.7200000286102295,
+        0.6899999976158142,
+        0.6100000143051147,
+        1.0
+      ],
+      "Roughness": 0.27000001072883606,
+      "Metallic": 0.0,
+      "IOR": 1.5,
+      "Transmission Weight": 0.0
+    }
+  },
+  {
+    "name": "V05_A_Pedra_sinterizada_tipo_Neolith",
+    "metadata": {
+      "shader": "V05_A_Pedra_sinterizada_tipo_Neolith",
+      "category": "A",
+      "material": "Pedra_sinterizada_tipo_Neolith",
+      "application": "Bancadas e backsplash cozinha; WCs conforme aplicabilidade",
+      "source": "assets/design/developer-specs/MOOD BOARD_Pharma Village_JLL.pdf",
+      "pdf_page": 3,
+      "status": "tipo_indicativo_cor_modelo_por_confirmar",
+      "color_linear": "[0.7, 0.68, 0.61]",
+      "roughness": 0.3,
+      "metallic": 0,
+      "textures": "authored procedural; no external licensed image",
+      "exact_brand_model": "null",
+      "pbr_parameters": "{\"Base Color\": [0.699999988079071, 0.6800000071525574, 0.6100000143051147, 1.0], \"Roughness\": 0.30000001192092896, \"Metallic\": 0.0, \"IOR\": 1.5, \"Transmission Weight\": 0.0}"
+    },
+    "pbr": {
+      "Base Color": [
+        0.699999988079071,
+        0.6800000071525574,
+        0.6100000143051147,
+        1.0
+      ],
+      "Roughness": 0.30000001192092896,
+      "Metallic": 0.0,
+      "IOR": 1.5,
+      "Transmission Weight": 0.0
+    }
+  },
+  {
+    "name": "V05_A_Riga_deck",
+    "metadata": {
+      "shader": "V05_A_Riga_deck",
+      "category": "A",
+      "material": "Riga_deck",
+      "application": "Terraco acessivel; reguas e sentido de estudo",
+      "source": "assets/design/developer-specs/MOOD BOARD_Pharma Village_JLL.pdf",
+      "pdf_page": 2,
+      "status": "tipo_indicativo_cor_modelo_por_confirmar",
+      "color_linear": "[0.32, 0.18, 0.085]",
+      "roughness": 0.56,
+      "metallic": 0,
+      "textures": "authored procedural; no external licensed image",
+      "exact_brand_model": "null",
+      "pbr_parameters": "{\"Base Color\": [0.3199999928474426, 0.18000000715255737, 0.08500000089406967, 1.0], \"Roughness\": 0.5600000023841858, \"Metallic\": 0.0, \"IOR\": 1.5, \"Transmission Weight\": 0.0}"
+    },
+    "pbr": {
+      "Base Color": [
+        0.3199999928474426,
+        0.18000000715255737,
+        0.08500000089406967,
+        1.0
+      ],
+      "Roughness": 0.5600000023841858,
+      "Metallic": 0.0,
+      "IOR": 1.5,
+      "Transmission Weight": 0.0
+    }
+  },
+  {
+    "name": "V05_A_Riga_estratificada",
+    "metadata": {
+      "shader": "V05_A_Riga_estratificada",
+      "category": "A",
+      "material": "Riga_estratificada",
+      "application": "Sala; quartos; hall. Cozinha: distribuicao Riga/Neolith pendente",
+      "source": "assets/design/developer-specs/MOOD BOARD_Pharma Village_JLL.pdf",
+      "pdf_page": 2,
+      "status": "tipo_indicativo_cor_modelo_por_confirmar",
+      "color_linear": "[0.47, 0.26, 0.105]",
+      "roughness": 0.4,
+      "metallic": 0,
+      "textures": "authored procedural; no external licensed image",
+      "exact_brand_model": "null",
+      "pbr_parameters": "{\"Base Color\": [0.4699999988079071, 0.25999999046325684, 0.10499999672174454, 1.0], \"Roughness\": 0.4000000059604645, \"Metallic\": 0.0, \"IOR\": 1.5, \"Transmission Weight\": 0.0}"
+    },
+    "pbr": {
+      "Base Color": [
+        0.4699999988079071,
+        0.25999999046325684,
+        0.10499999672174454,
+        1.0
+      ],
+      "Roughness": 0.4000000059604645,
+      "Metallic": 0.0,
+      "IOR": 1.5,
+      "Transmission Weight": 0.0
+    }
+  },
+  {
+    "name": "V05_A_Vidro_duplo",
+    "metadata": {
+      "shader": "V05_A_Vidro_duplo",
+      "category": "A",
+      "material": "Vidro_duplo",
+      "application": "Baixa emissividade/argon: especificacao; coating e ferragens ainda nao simulados",
+      "source": "assets/design/developer-specs/MOOD BOARD_Pharma Village_JLL.pdf",
+      "pdf_page": 1,
+      "status": "tipo_indicativo_cor_modelo_por_confirmar",
+      "color_linear": "[0.98, 0.99, 1]",
+      "roughness": 0.025,
+      "metallic": 0,
+      "textures": "authored procedural; no external licensed image",
+      "exact_brand_model": "null",
+      "pbr_parameters": "{\"Base Color\": [0.9800000190734863, 0.9900000095367432, 1.0, 1.0], \"Roughness\": 0.02500000037252903, \"Metallic\": 0.0, \"IOR\": 1.5, \"Transmission Weight\": 1.0}"
+    },
+    "pbr": {
+      "Base Color": [
+        0.9800000190734863,
+        0.9900000095367432,
+        1.0,
+        1.0
+      ],
+      "Roughness": 0.02500000037252903,
+      "Metallic": 0.0,
+      "IOR": 1.5,
+      "Transmission Weight": 1.0
+    }
+  },
+  {
+    "name": "V05_B_Agua",
+    "metadata": {
+      "shader": "V05_B_Agua",
+      "category": "B",
+      "material": "Agua",
+      "application": "Volume de agua 0.72m",
+      "source": "Projeto piscina Casa Palma",
+      "pdf_page": 0,
+      "status": "visualizacao_parametrica_nao_validacao_hidraulica",
+      "color_linear": "[0.91, 0.98, 0.98]",
+      "roughness": 0.035,
+      "metallic": 0,
+      "textures": "authored procedural; no external licensed image",
+      "exact_brand_model": "null",
+      "pbr_parameters": "{\"Base Color\": [0.9100000262260437, 0.9800000190734863, 0.9800000190734863, 1.0], \"Roughness\": 0.03500000014901161, \"Metallic\": 0.0, \"IOR\": 1.3329999446868896, \"Transmission Weight\": 1.0}"
+    },
+    "pbr": {
+      "Base Color": [
+        0.9100000262260437,
+        0.9800000190734863,
+        0.9800000190734863,
+        1.0
+      ],
+      "Roughness": 0.03500000014901161,
+      "Metallic": 0.0,
+      "IOR": 1.3329999446868896,
+      "Transmission Weight": 1.0
+    }
+  },
+  {
+    "name": "V05_B_Guarda_vidro_estudo",
+    "metadata": {
+      "shader": "V05_A_Vidro_duplo",
+      "category": "B",
+      "material": "Vidro_duplo",
+      "application": "Guarda exterior; espessura .012m provisoria",
+      "source": "Estudo guarda terraco CAD; nao pormenor estrutural",
+      "pdf_page": 1,
+      "status": "pending_validation_laminated_safety_glass_thickness_and_fixings",
+      "color_linear": "[0.98, 0.99, 1]",
+      "roughness": 0.025,
+      "metallic": 0,
+      "textures": "authored procedural; no external licensed image",
+      "exact_brand_model": "null",
+      "pbr_parameters": "{\"Base Color\": [0.9800000190734863, 0.9900000095367432, 1.0, 1.0], \"Roughness\": 0.02500000037252903, \"Metallic\": 0.0, \"IOR\": 1.5, \"Transmission Weight\": 1.0}"
+    },
+    "pbr": {
+      "Base Color": [
+        0.9800000190734863,
+        0.9900000095367432,
+        1.0,
+        1.0
+      ],
+      "Roughness": 0.02500000037252903,
+      "Metallic": 0.0,
+      "IOR": 1.5,
+      "Transmission Weight": 1.0
+    }
+  },
+  {
+    "name": "V05_B_Porcelanico_limestone_areia",
+    "metadata": {
+      "shader": "V05_B_Porcelanico_limestone_areia",
+      "category": "B",
+      "material": "Porcelanico_limestone_areia",
+      "application": "Piscina e bancos construidos; nao todo o terraco",
+      "source": "assets/pool/reference/projecto piscina.png",
+      "pdf_page": 0,
+      "status": "direcao_visual_aprovada_produto_por_confirmar",
+      "color_linear": "[0.68, 0.55, 0.38]",
+      "roughness": 0.48,
+      "metallic": 0,
+      "textures": "authored procedural; no external licensed image",
+      "exact_brand_model": "null",
+      "pbr_parameters": "{\"Base Color\": [0.6800000071525574, 0.550000011920929, 0.3799999952316284, 1.0], \"Roughness\": 0.47999998927116394, \"Metallic\": 0.0, \"IOR\": 1.5, \"Transmission Weight\": 0.0}"
+    },
+    "pbr": {
+      "Base Color": [
+        0.6800000071525574,
+        0.550000011920929,
+        0.3799999952316284,
+        1.0
+      ],
+      "Roughness": 0.47999998927116394,
+      "Metallic": 0.0,
+      "IOR": 1.5,
+      "Transmission Weight": 0.0
+    }
+  },
+  {
+    "name": "V05_C_Black_equipment",
+    "metadata": {
+      "category": "C",
+      "status": "authored_visual_placeholder",
+      "source": "Casa Palma procedural geometry v05",
+      "textures": "none",
+      "pbr_parameters": "{\"Base Color\": [0.012000000104308128, 0.014999999664723873, 0.017999999225139618, 1.0], \"Roughness\": 0.2800000011920929, \"Metallic\": 0.5, \"IOR\": 1.5, \"Transmission Weight\": 0.0}"
+    },
+    "pbr": {
+      "Base Color": [
+        0.012000000104308128,
+        0.014999999664723873,
+        0.017999999225139618,
+        1.0
+      ],
+      "Roughness": 0.2800000011920929,
+      "Metallic": 0.5,
+      "IOR": 1.5,
+      "Transmission Weight": 0.0
+    }
+  },
+  {
+    "name": "V05_C_Branches",
+    "metadata": {
+      "category": "C",
+      "status": "authored_visual_placeholder",
+      "source": "Casa Palma procedural geometry v05",
+      "textures": "none",
+      "pbr_parameters": "{\"Base Color\": [0.12999999523162842, 0.07500000298023224, 0.02800000086426735, 1.0], \"Roughness\": 0.800000011920929, \"Metallic\": 0.0, \"IOR\": 1.5, \"Transmission Weight\": 0.0}"
+    },
+    "pbr": {
+      "Base Color": [
+        0.12999999523162842,
+        0.07500000298023224,
+        0.02800000086426735,
+        1.0
+      ],
+      "Roughness": 0.800000011920929,
+      "Metallic": 0.0,
+      "IOR": 1.5,
+      "Transmission Weight": 0.0
+    }
+  },
+  {
+    "name": "V05_C_Foliage",
+    "metadata": {
+      "category": "C",
+      "status": "authored_visual_placeholder",
+      "source": "Casa Palma procedural geometry v05",
+      "textures": "none",
+      "pbr_parameters": "{\"Base Color\": [0.0949999988079071, 0.17000000178813934, 0.04699999839067459, 1.0], \"Roughness\": 0.47999998927116394, \"Metallic\": 0.0, \"IOR\": 1.5, \"Transmission Weight\": 0.0}"
+    },
+    "pbr": {
+      "Base Color": [
+        0.0949999988079071,
+        0.17000000178813934,
+        0.04699999839067459,
+        1.0
+      ],
+      "Roughness": 0.47999998927116394,
+      "Metallic": 0.0,
+      "IOR": 1.5,
+      "Transmission Weight": 0.0
+    }
+  },
+  {
+    "name": "V05_C_Linho_areia",
+    "metadata": {
+      "shader": "V05_C_Linho_areia",
+      "category": "C",
+      "material": "Linho_areia",
+      "application": "Estofos decorativos",
+      "source": "Proposta Casa Palma v05",
+      "pdf_page": 0,
+      "status": "proposta_decorativa",
+      "color_linear": "[0.64, 0.59, 0.48]",
+      "roughness": 0.88,
+      "metallic": 0,
+      "textures": "authored procedural; no external licensed image",
+      "exact_brand_model": "null",
+      "pbr_parameters": "{\"Base Color\": [0.6399999856948853, 0.5899999737739563, 0.47999998927116394, 1.0], \"Roughness\": 0.8799999952316284, \"Metallic\": 0.0, \"IOR\": 1.5, \"Transmission Weight\": 0.0}"
+    },
+    "pbr": {
+      "Base Color": [
+        0.6399999856948853,
+        0.5899999737739563,
+        0.47999998927116394,
+        1.0
+      ],
+      "Roughness": 0.8799999952316284,
+      "Metallic": 0.0,
+      "IOR": 1.5,
+      "Transmission Weight": 0.0
+    }
+  }
+]

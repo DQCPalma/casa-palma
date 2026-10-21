@@ -90,3 +90,16 @@
 | Contornos de paredes | Dez contornos fechados de `_PAREDES`; 54 ramos abertos conservados para revisão | Reconstrução parcial, sem fechar lacunas automaticamente |
 | Alturas de estudo | Modificadores reversíveis P0=2.50m e P1=2.00m, provenientes de F05/F06 | Continuam hipóteses; não confirmam cobertura, altura entre pisos ou execução |
 | Originais | Nova produção e cenas adicionais; pontos das 11 curvas originais verificados | Originais preservados; master e referência não sobrescritos |
+
+## 21-10-2026 — Master v05 / retificação e acabamentos
+
+| Tema | Decisão e evidência | Estado |
+|---|---|---|
+| P1_V08 | Pedido v05 revoga alinhamento exterior da v04; repor CAD Y −2.7285368927, largura 3.78 m | Executado; altura nominal 1.91 m; acesso completo não validado |
+| Altura | Manter datum confirmado: 2.00 m acima da sala; não elevar cobertura para esconder conflito | Patamar +0.36 m provisório deixa 1.64 m |
+| Fontes | Arquitetura/alterações formalmente aprovadas → mapa aplicável → piscina específica → layouts → moodboard → propostas | Hierarquia v05; marca tipo não equivale a modelo aprovado |
+| Riga | Interior estratificado e deck exterior conforme mapa p.2 | Aplicado; tom/réguas hipóteses; zonas cozinha/WCs por delimitar |
+| Piscina | Pedido específico 3 × 2 × .70–.75 m e porcelânico limestone prevalece sobre piscina genérica PDF p.7 | Estudo 3 × 2 × ~.72 m; estrutura/impermeabilização pendentes |
+| Banco L | Teste deteta ~15 mm fora do envelope; deslocar provisoriamente X −.02 / Y +.03 m | Cabimento corrigido; circulação por validar |
+| Área | Envelope CAD 27.412315 m² difere da referência 28.73 m² | Registar divergência; não redimensionar terraço |
+| Visualização | Pilotos reais Cycles; luz de estúdio distinta de iluminação instalada | 1600 × 900, sem anúncio de final 4K |

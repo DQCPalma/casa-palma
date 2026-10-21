@@ -1,5 +1,15 @@
 # Estado atual — 21 outubro 2026
 
+## Master v05 — primeira produção e pilotos, validação incompleta
+
+- Novo master v05 guardado via MCP, originais preservados. Matriz com 82 entradas e biblioteca A/B/C.
+- P1_V08 regressa ao plano CAD recuado; largura 3.78 m e abertura útil nominal 1.91 m verificadas. Continua conflito de 1.64 m sobre patamar exterior.
+- Riga interior/deck, Neolith tipo nas bancadas, piscina 3 × 2 × ~0.72 m, detalhes de cozinha, vegetação e estofos.
+- Três pilotos Cycles OptiX 1600 × 900 inspecionados. Não são apresentação premium final.
+- Relatório `INTERIORS_V05.md`, galeria `model/interiors-v05/index.html`. WCs, acabamentos exatos, móveis, equipamentos e compatibilização permanecem pendentes.
+
+# Estado atual — 21 outubro 2026
+
 ## Master v04 — cobertura/vãos corrigidos, conflito vertical pendente
 
 - Novo `Casa_Palma_Master_v04.blend` guardado via Blender MCP; v03 preservada.

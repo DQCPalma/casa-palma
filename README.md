@@ -1,5 +1,8 @@
 # CASA PALMA
 
+> **Master v05:** [relatório](docs/INTERIORS_V05.md) · [galeria local](model/interiors-v05/index.html). Materiais do construtor, vidro recuado e piscina específica; três pilotos Cycles. Produção e validação ainda incompletas.
+
+
 **Arquivo de arquitetura, interiores e base de desenvolvimento 3D do DUPLEX.**
 
 > **Master v04:** [relatório da cobertura e vãos](docs/ARCHITECTURE_V04.md) · [galeria comparativa](model/architecture-v04/index.html). Cobertura orientada corretamente e caixilharias reconstruídas; conflito de altura no acesso ao terraço e compatibilização da escada ainda pendentes. A v04 não é arquitetura final validada.
