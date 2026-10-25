@@ -1,0 +1,29 @@
+{
+  "checks": {
+    "one_step_only": true,
+    "seat_45cm": true,
+    "level_deck": true,
+    "wall_250cm": true,
+    "no_loose_old_cushions": true,
+    "chaise_over_platform": true
+  },
+  "all_passed": true,
+  "foliage_top_z": {
+    "V10_POOL_left_planting_foliage": 4.264564514160156,
+    "V10_POOL_right_planting_foliage": 4.262109756469727,
+    "V10_POOL_rear_planting_foliage": 5.662728786468506
+  },
+  "chair_bounds": [
+    [
+      1.9931896924972534,
+      -7.638810157775879,
+      4.03000020980835
+    ],
+    [
+      2.693189859390259,
+      -5.833809852600098,
+      4.657662868499756
+    ]
+  ],
+  "rear_chaise": "not built; client fit decision pending"
+}

@@ -371,5 +371,21 @@
       "new_objects": 455
     },
     "supersedes": "v08 pool dimensions and opposite-facade window height"
+  },
+  "visual_revision_v10": {
+    "master": "model/blender/Casa_Palma_Master_v10.blend",
+    "status": "rear_chaise_pending_client_fit_decision",
+    "geometry": {
+      "seat_height": 0.45,
+      "seat_depth": 0.45,
+      "level_deck_z": 4.03,
+      "side_plant_top_above_coping": 0.2,
+      "wall_height_above_terrace": 2.5,
+      "rear_chaise": "pending fit decision: 40cm strip cannot support 70cm chaise without change",
+      "pool_dimensions_unchanged": true,
+      "vertical_status": "seat/platform visual proposals; not access compliance validation",
+      "archived": 418,
+      "added": 283
+    }
   }
 }

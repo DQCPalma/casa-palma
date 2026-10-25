@@ -130,3 +130,11 @@
 - Alturas dos bancos, espessuras, vidro, fixações e drenagem são propostas visuais reversíveis, sem dimensionamento estrutural. A faixa posterior de40cm não é uma espreguiçadeira de profundidade integral.
 - Cinco janelas opostas ao terraço: topo1,95m mantido; altura0,60m; peitoril1,35m; largurasCAD mantidas. Substitui a altura1,60m da v08.
 - Masterv08 preservado; novo Masterv09 e cena isolada de revisão. Fotografia real arquivada com SHA256. Previews Cycles efetivamente executadas; não são renders finais aprovados.
+
+## 25-10-2026 — v10: banco único, espreguiçadeira e vegetação
+
+- Cliente pede um só degrau/banco à direita e patamar restante à altura do topo da cuba. Modelado banco a45cm do pavimento, profundidade45cm (hipóteses de ergonomia), patamar contínuo a87cm do pavimento. Sem validação de acesso/segurança.
+- Retiradas almofadas soltas; espreguiçadeira lateral modelada com estrutura, ripas, pernas, articulações e colchão. Modelo autoral, sem assets de terceiros.
+- Vegetação lateral mais densa, alvo20cm acima da cuba. Parede traseira2,50m acima do pavimento do terraço e vegetação alta de ocultação, conforme pedido; espessura da parede, espécies, raízes e rega por validar.
+- Segunda espreguiçadeira pendente: faixa posterior40cm versus largura de mobiliário70cm. Solicitada decisão entre balanço30cm sujeito a engenharia ou aumento da plataforma para70cm com redução da piscina. Não executada sem escolha.
+- Masterv09 preservado. Dimensões nominais/livres da piscina e janelas permanecem como na v09. Previews são estudos, não aprovação final.

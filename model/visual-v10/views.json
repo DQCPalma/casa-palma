@@ -1,0 +1,35 @@
+[
+  {
+    "id": "pool-front",
+    "room": "Piscina e terraco",
+    "floor": "Terrace",
+    "scene": "CP_V10_POOL_REVIEW",
+    "camera": "V09_CAM_pool-front",
+    "status": "preview",
+    "limitations": [
+      "isolated assembly review; neutral ground is not architecture"
+    ]
+  },
+  {
+    "id": "pool-top",
+    "room": "Piscina e terraco",
+    "floor": "Terrace",
+    "scene": "CP_V10_POOL_REVIEW",
+    "camera": "V09_CAM_pool-top",
+    "status": "preview",
+    "limitations": [
+      "isolated assembly review; neutral ground is not architecture"
+    ]
+  },
+  {
+    "id": "pool-detail",
+    "room": "Piscina e terraco",
+    "floor": "Terrace",
+    "scene": "CP_V10_POOL_REVIEW",
+    "camera": "V09_CAM_pool-detail",
+    "status": "preview",
+    "limitations": [
+      "isolated assembly review; neutral ground is not architecture"
+    ]
+  }
+]
