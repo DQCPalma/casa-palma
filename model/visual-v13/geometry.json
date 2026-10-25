@@ -1,0 +1,12 @@
+{
+  "kitchen_opening": "P1_V06",
+  "bar_top_z": 3.870000123977661,
+  "sill_above_floor": 1.0700001239776613,
+  "window_height": 0.8799998760223389,
+  "head_above_floor": 1.9500000000000002,
+  "other_windows_unchanged": true,
+  "pool_objects_in_duplex": 338,
+  "pool_integrated": true,
+  "master_scene": "CP_MASTER_V13_DUPLEX",
+  "status": "model alignment verified; not surveyed construction datum"
+}

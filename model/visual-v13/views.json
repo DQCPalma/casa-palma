@@ -1,0 +1,40 @@
+[
+  {
+    "id": "terrace-integrated",
+    "room": "Duplex integrado",
+    "floor": "Piso1",
+    "scene": "CP_V08_TERRACE_DUSK",
+    "camera": "V13_CAM_terrace-integrated",
+    "status": "preview"
+  },
+  {
+    "id": "duplex-overview",
+    "room": "Duplex integrado",
+    "floor": "Piso1",
+    "scene": "CP_MASTER_V13_DUPLEX",
+    "camera": "V13_CAM_duplex-overview",
+    "status": "preview"
+  },
+  {
+    "id": "kitchen-a",
+    "room": "Cozinha",
+    "floor": "P1",
+    "scene": "CP_V08_P1",
+    "camera": "V08_CAM_kitchen-a",
+    "position": [
+      5.5,
+      -0.8,
+      4.35
+    ],
+    "target": [
+      2.5,
+      1.8,
+      3.65
+    ],
+    "lens": 26,
+    "status": "preview_pending_review",
+    "limitations": [
+      "Vertical levels and selected fixture details remain provisional"
+    ]
+  }
+]

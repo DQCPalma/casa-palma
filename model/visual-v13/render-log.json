@@ -1,0 +1,56 @@
+[
+  {
+    "id": "terrace-integrated",
+    "room": "Duplex integrado",
+    "scene": "CP_V08_TERRACE_DUSK",
+    "camera": "V13_CAM_terrace-integrated",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 6.47,
+    "file": "model/visual-v13/previews/terrace-integrated.jpg",
+    "sha256": "d73cb4e51cc19f04b4dfb132c2b7fcf816c0f8dc2093a173058f2fc8da17a310",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "duplex-overview",
+    "room": "Duplex integrado",
+    "scene": "CP_MASTER_V13_DUPLEX",
+    "camera": "V13_CAM_duplex-overview",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 5.5,
+    "file": "model/visual-v13/previews/duplex-overview.jpg",
+    "sha256": "3d05446e08648890a28b79765a223361023d03523777ce884baeec75448a8dbc",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "kitchen-a",
+    "room": "Cozinha",
+    "scene": "CP_V08_P1",
+    "camera": "V08_CAM_kitchen-a",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 9.05,
+    "file": "model/visual-v13/previews/kitchen-a.jpg",
+    "sha256": "e08482d012cdd560f6a3a51da4e333a69bc312b57612c1679033b8b0d23fc283",
+    "status": "preview",
+    "original_png": null
+  }
+]
