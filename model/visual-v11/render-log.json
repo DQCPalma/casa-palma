@@ -1,0 +1,56 @@
+[
+  {
+    "id": "pool-front",
+    "room": "Piscina e terraco",
+    "scene": "CP_V11_POOL_REVIEW",
+    "camera": "V09_CAM_pool-front",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 5.42,
+    "file": "model/visual-v11/previews/pool-front.jpg",
+    "sha256": "febe5f2c699b8d66c32aacfbe8f4ee83cee53ec3242b84cdfd8324ebb4c6979a",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "pool-top",
+    "room": "Piscina e terraco",
+    "scene": "CP_V11_POOL_REVIEW",
+    "camera": "V09_CAM_pool-top",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 5.11,
+    "file": "model/visual-v11/previews/pool-top.jpg",
+    "sha256": "461e3aeac8280b2d9508b211c6dd5a9c7ad218521c12da25ed2b0e31093bd50b",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "pool-detail",
+    "room": "Piscina e terraco",
+    "scene": "CP_V11_POOL_REVIEW",
+    "camera": "V09_CAM_pool-detail",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 6.62,
+    "file": "model/visual-v11/previews/pool-detail.jpg",
+    "sha256": "e665ebf5c5d85500b3e8666c52cb3a306c2a38c64feffff7581bb23780207cd5",
+    "status": "preview",
+    "original_png": null
+  }
+]

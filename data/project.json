@@ -387,5 +387,79 @@
       "archived": 418,
       "added": 283
     }
+  },
+  "visual_revision_v11": {
+    "master": "model/blender/Casa_Palma_Master_v11.blend",
+    "rear_seating_decision": "confirmed_client_fitted_cushions_keep_40cm",
+    "geometry": {
+      "rear_platform_depth": 0.4,
+      "rear_chaise_cancelled": true,
+      "right_chaise_retained": true,
+      "pool_geometry_unchanged": true,
+      "seat_pads": [
+        {
+          "object": "V11_POOL_rear_seat_1",
+          "bounds": [
+            [
+              2.8931899070739746,
+              -7.713809967041016,
+              4.0329999923706055
+            ],
+            [
+              3.613189935684204,
+              -7.353809833526611,
+              4.14300012588501
+            ]
+          ],
+          "nominal_size": [
+            0.72,
+            0.36,
+            0.11
+          ]
+        },
+        {
+          "object": "V11_POOL_rear_seat_2",
+          "bounds": [
+            [
+              3.6531898975372314,
+              -7.713809967041016,
+              4.0329999923706055
+            ],
+            [
+              4.373189926147461,
+              -7.353809833526611,
+              4.14300012588501
+            ]
+          ],
+          "nominal_size": [
+            0.72,
+            0.36,
+            0.11
+          ]
+        },
+        {
+          "object": "V11_POOL_rear_seat_3",
+          "bounds": [
+            [
+              4.413189888000488,
+              -7.713809967041016,
+              4.0329999923706055
+            ],
+            [
+              5.133190155029297,
+              -7.353809833526611,
+              4.14300012588501
+            ]
+          ],
+          "nominal_size": [
+            0.72,
+            0.36,
+            0.11
+          ]
+        }
+      ],
+      "fit_verified": true
+    },
+    "overall_status": "pending_construction_validation"
   }
 }
