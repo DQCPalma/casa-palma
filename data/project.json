@@ -292,5 +292,84 @@
     "pool_translation_y_m": 0.7,
     "pool_placement_status": "working_assumption",
     "overall_status": "pending_validation"
+  },
+  "visual_revision_v09": {
+    "master": "model/blender/Casa_Palma_Master_v09.blend",
+    "gallery": "model/visual-v09/index.html",
+    "status": "pending_validation",
+    "client_layout": {
+      "terrace": [
+        3.88,
+        2.6
+      ],
+      "cross_bands": [
+        0.24,
+        2.4,
+        1,
+        0.24
+      ],
+      "depth_bands": [
+        0.2,
+        0.4,
+        2
+      ],
+      "original_pool_nominal": [
+        3,
+        2
+      ],
+      "original_right_strip": 0.6,
+      "added_right_strip": 0.4,
+      "water_zone_nominal": [
+        2.4,
+        2
+      ],
+      "shell_thickness_hypothesis": 0.08,
+      "clear_water_model": [
+        2.2399999999999998,
+        1.84
+      ],
+      "dimension_conflict": "Exact external 3x2 and clear water2.4x2 plus60cm strip cannot include nonzero shell. Exact zones retained; shell reduces clear water. Needs fabrication drawing.",
+      "vertical_status": "retained provisional levels, step heights visual proposal",
+      "windows": [
+        {
+          "id": "P1_V06",
+          "width": 2.166000008583069,
+          "sill": 1.35,
+          "head": 1.95,
+          "height": 0.6
+        },
+        {
+          "id": "P1_V12",
+          "width": 1.7699999809265137,
+          "sill": 1.35,
+          "head": 1.95,
+          "height": 0.6
+        },
+        {
+          "id": "P1_V13",
+          "width": 1.7699999809265137,
+          "sill": 1.35,
+          "head": 1.95,
+          "height": 0.6
+        },
+        {
+          "id": "P1_V07",
+          "width": 1.5650005340576172,
+          "sill": 1.35,
+          "head": 1.95,
+          "height": 0.6
+        },
+        {
+          "id": "P1_V10",
+          "width": 1.0,
+          "sill": 1.35,
+          "head": 1.95,
+          "height": 0.6
+        }
+      ],
+      "archived_count": 728,
+      "new_objects": 455
+    },
+    "supersedes": "v08 pool dimensions and opposite-facade window height"
   }
 }

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "kitchen-a",
+    "room": "Cozinha",
+    "scene": "CP_V08_P1",
+    "camera": "V08_CAM_kitchen-a",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 16.83,
+    "file": "model/visual-v09/previews/kitchen-a.jpg",
+    "sha256": "1b1e3e88c9a96fae28ad61812f20f013cd322ca3260ac6e8c51bb30e5218789e",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "pool-front",
+    "room": "Piscina e terraco",
+    "scene": "CP_V09_POOL_REVIEW",
+    "camera": "V09_CAM_pool-front",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 13.1,
+    "file": "model/visual-v09/previews/pool-front.jpg",
+    "sha256": "55bb24a1c65a4b421b87e907c7028b82b2729685e8d194984c55080178c91fc8",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "pool-top",
+    "room": "Piscina e terraco",
+    "scene": "CP_V09_POOL_REVIEW",
+    "camera": "V09_CAM_pool-top",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 13.73,
+    "file": "model/visual-v09/previews/pool-top.jpg",
+    "sha256": "7f68cde0f35f67baec98318456bf945610796e98f551356a7fa05e368ac8cf3a",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "pool-detail",
+    "room": "Piscina e terraco",
+    "scene": "CP_V09_POOL_REVIEW",
+    "camera": "V09_CAM_pool-detail",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 23.25,
+    "file": "model/visual-v09/previews/pool-detail.jpg",
+    "sha256": "4af63ecf3f5fc3604b6df6e37ac01bddfe70f8fe82dabcc4adda1a30f4891853",
+    "status": "preview",
+    "original_png": null
+  }
+]

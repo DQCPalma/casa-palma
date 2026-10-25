@@ -1,0 +1,53 @@
+{
+  "checks": {
+    "clear_water_matches_disclosed_shell": true,
+    "P1_V06": true,
+    "P1_V12": true,
+    "P1_V13": true,
+    "P1_V07": true,
+    "P1_V10": true,
+    "solid_assembly_within_client_rectangle": true,
+    "v08_pool_removed_from_production": true
+  },
+  "measurements": {
+    "clear_water": [
+      2.239999771118164,
+      1.8400001525878906,
+      0.7190003395080566
+    ],
+    "P1_V06": {
+      "height": 0.5999999046325684,
+      "head": 1.9500000000000002,
+      "sill": 1.3500000953674318,
+      "width": 2.166000008583069
+    },
+    "P1_V12": {
+      "height": 0.5999999046325684,
+      "head": 1.9500000000000002,
+      "sill": 1.3500000953674318,
+      "width": 1.7699999809265137
+    },
+    "P1_V13": {
+      "height": 0.5999999046325684,
+      "head": 1.9500000000000002,
+      "sill": 1.3500000953674318,
+      "width": 1.7699999809265137
+    },
+    "P1_V07": {
+      "height": 0.5999999046325684,
+      "head": 1.9500000000000002,
+      "sill": 1.3500000953674318,
+      "width": 1.5650005340576172
+    },
+    "P1_V10": {
+      "height": 0.5999999046325684,
+      "head": 1.9500000000000002,
+      "sill": 1.3500000953674318,
+      "width": 1.0
+    }
+  },
+  "all_passed": true,
+  "limitations": [
+    "Does not validate structure, circulation, watertightness or architectural completeness"
+  ]
+}

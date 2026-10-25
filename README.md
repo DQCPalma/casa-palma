@@ -1,5 +1,7 @@
 # CASA PALMA
 
+> **Revisão v09:** [piscina e janelas corrigidas](model/visual-v09/index.html) · [relatório dimensional](docs/POOL_V09.md). Quatro previews Cycles; banco lateral de 1 m; janelas de 60 cm. Água nominal e água livre diferenciadas; validação construtiva pendente.
+
 > **Visita visual v06:** [galeria de todos os espaços](model/visual-v06/index.html) · [relatório](docs/VISUAL_V06.md). 24 previews e seis estudos 4K nativos; validação arquitetónica e aprovação final pendentes.
 
 > **Master v05:** [relatório](docs/INTERIORS_V05.md) · [galeria local](model/interiors-v05/index.html). Materiais do construtor, vidro recuado e piscina específica; três pilotos Cycles. Produção e validação ainda incompletas.

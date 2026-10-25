@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-10-20",
-  "total_files": 72,
-  "total_bytes": 140643106,
+  "generated_at": "2026-10-25",
+  "total_files": 73,
+  "total_bytes": 140924322,
   "files": [
     {
       "path": "assets/architecture/cad/2026.10.15 - RCC - Medidas Duplex Alterado.dwg",
@@ -578,6 +578,14 @@
       "sha256": "b1e266b94d32449d9bfb6253309d5351d7a9501d11ce30b68b3027acc936007c",
       "origin": "Local Casa Alvalade/Plantas; copied unchanged 2026-10-20",
       "classification": "assets/architecture/cad"
+    },
+    {
+      "path": "assets/pool/reference/piscina_existente_20260925.jpeg",
+      "source_filename": "WhatsApp Image 2026-09-25 at 17.15.26.jpeg",
+      "bytes": 281216,
+      "sha256": "d3e82569012e52f0412476bc49b71b708937d80938116a98d5cbf0ac78311207",
+      "origin": "Client attachment 2026-10-25; actual existing pool",
+      "classification": "assets/pool/reference"
     }
   ]
 }
