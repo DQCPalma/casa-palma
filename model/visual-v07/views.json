@@ -529,14 +529,14 @@
   },
   {
     "id": "living-detail",
-    "room": "Sala — pormenor",
+    "room": "Sala",
     "floor": "P1",
     "camera": "V07_CAM_living-detail",
     "scene": "CP_V07_P1"
   },
   {
     "id": "suite-detail",
-    "room": "Suite — pormenor",
+    "room": "Suite principal",
     "floor": "P0",
     "camera": "V07_CAM_suite-detail",
     "scene": "CP_V07_P0"

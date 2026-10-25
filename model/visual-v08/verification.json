@@ -1,0 +1,119 @@
+{
+  "checks": [
+    {
+      "name": "roof interior eaves 0",
+      "passed": true,
+      "measured": 2.0000000113059757
+    },
+    {
+      "name": "roof interior eaves 1",
+      "passed": true,
+      "measured": 2.0000000676380107
+    },
+    {
+      "name": "P1_V06 height/sill",
+      "passed": true,
+      "measured": {
+        "height": 1.5999999046325684,
+        "sill": 0.3500000953674318
+      }
+    },
+    {
+      "name": "P1_V06 alignment",
+      "passed": true,
+      "measured": [
+        3.890643000602722,
+        3.890643000602722
+      ]
+    },
+    {
+      "name": "P1_V12 height/sill",
+      "passed": true,
+      "measured": {
+        "height": 1.5999999046325684,
+        "sill": 0.3500000953674318
+      }
+    },
+    {
+      "name": "P1_V12 alignment",
+      "passed": true,
+      "measured": [
+        3.890643000602722,
+        3.890643000602722
+      ]
+    },
+    {
+      "name": "P1_V13 height/sill",
+      "passed": true,
+      "measured": {
+        "height": 1.5999999046325684,
+        "sill": 0.3500000953674318
+      }
+    },
+    {
+      "name": "P1_V13 alignment",
+      "passed": true,
+      "measured": [
+        3.890643000602722,
+        3.890643000602722
+      ]
+    },
+    {
+      "name": "P1_V07 height/sill",
+      "passed": true,
+      "measured": {
+        "height": 1.5999999046325684,
+        "sill": 0.3500000953674318
+      }
+    },
+    {
+      "name": "P1_V07 alignment",
+      "passed": true,
+      "measured": [
+        3.890643000602722,
+        3.890643000602722
+      ]
+    },
+    {
+      "name": "P1_V10 height/sill",
+      "passed": true,
+      "measured": {
+        "height": 1.5999999046325684,
+        "sill": 0.3500000953674318
+      }
+    },
+    {
+      "name": "P1_V10 alignment",
+      "passed": true,
+      "measured": [
+        3.890643000602722,
+        3.890643000602722
+      ]
+    },
+    {
+      "name": "water nominal within 2mm inset",
+      "passed": true,
+      "measured": [
+        2.997999668121338,
+        1.998000144958496,
+        0.7190001010894775
+      ]
+    },
+    {
+      "name": "pool solid envelopes inside provisional terrace L",
+      "passed": true,
+      "measured": []
+    },
+    {
+      "name": "superseded pool excluded from production scenes",
+      "passed": true,
+      "measured": 22
+    }
+  ],
+  "all_passed": true,
+  "limitations": [
+    "Does not certify structural design, clearances, CAD interpretation or visual photographic quality",
+    "Window widths retained from CAD, height and sill matched to kitchen by client confirmation 2026-10-25",
+    "Ridge3m and floor levels remain working assumptions"
+  ]
+}

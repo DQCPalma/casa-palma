@@ -114,3 +114,15 @@
 | WCs | Bacias sobre referências CAD; pedra sinterizada/cromados/lacado | Produtos e extensão dos acabamentos por validar |
 | Piscina | Manter 3 × 2 × ~.72m; aproximar linguagem da referência sem ampliar terraço | Comparação explícita; plataforma/vegetação não copiadas integralmente |
 | Arquivo | JPGs 4K e fontes no Git; PNGs sem perda locais com hashes | Evitar duplicação pesada no histórico; reprodução por script |
+
+## 24–25-10-2026 — correções v08 e confirmação de janelas
+
+| Tema | Decisão / execução | Estado |
+|---|---|---|
+| Cobertura | Cliente exige 2m acima da sala nas duas laterais; corrigido referencial para faces interiores | Medido no modelo; cumeeira 3m permanece hipótese |
+| Fachada | Alinhar caixilharias, pilares e fechos num plano contínuo | Correção solicitada, originais preservados |
+| Janelas | Cliente confirmou: igualar altura/peitoril, manter larguras CAD | Aplicado: altura1,60m, peitoril0,35m, topo1,95m |
+| Piscina | Nova frente transparente, banco submerso e lounge adaptado à referência; água3×2×~0,72m | Proposta visual; sem dimensionamento estrutural |
+| Implantação exterior | Deslocamento piscina+0,70m em Y para faixa traseira; banco no retorno do L | Cabimento testado no envelope provisório; circulação e estrutura pendentes |
+| v07 | Preservar master/26previews e completar galeria; melhorias e correções seguem na v08 | Não declarar projeto integral finalizado |
+| Produção | Previews1080p e estudos4K Cycles/OptiX, originaisPNG locais | Zero finais aprovados; qualidade inferior aos benchmarks |

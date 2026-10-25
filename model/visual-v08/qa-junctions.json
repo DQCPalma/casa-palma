@@ -1,0 +1,29 @@
+{
+  "walls_split_at_ridge": [
+    "V08_CAD_P1_W01",
+    "V08_CAD_P1_W02",
+    "V08_CAD_P1_W03",
+    "V08_CAD_P1_W04",
+    "V08_CAD_P1_W05",
+    "V08_CAD_P1_W06",
+    "V08_CAD_P1_W07",
+    "V08_CAD_P1_W08",
+    "V08_CAD_P1_W09",
+    "V08_CAD_P1_FACADE_POST_9FB35684",
+    "V08_CAD_P1_FACADE_POST_9FB3568A",
+    "V08_CAD_P1_FACADE_POST_9FB3568C",
+    "V08_CAD_P1_FACADE_POST_9FB356A1",
+    "V08_CAD_P1_FACADE_POST_9FB35964"
+  ],
+  "eaves_m": [
+    2.0,
+    2.0
+  ],
+  "ridge_m": 3,
+  "roof_ridge_status": "working_assumption",
+  "pool_nominal_dimensions": [
+    3,
+    2,
+    0.72
+  ]
+}

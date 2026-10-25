@@ -1,3 +1,12 @@
+# Revisão v08 — 25 outubro 2026
+
+- v07 preservada como estudo; a entrega integral ainda não estava concluída. Galerias v07/v08 produzidas nesta sessão.
+- v08 corrige cobertura a 2m nas duas fachadas, alinha a fachada oposta e iguala altura/peitoril das cinco janelas, mantendo larguras CAD conforme confirmação do cliente.
+- Piscina substituída por conjunto com frente transparente, banco submerso, estofos e lounge adaptado ao L; implantação deslocada +0,70m em Y como proposta reversível.
+- 28 previews e seis estudos 4K nativos produzidos na v08; asset Blender independente da piscina.
+- Medições reais em `model/visual-v08/verification.json`; renders e hashes em `render-log.json`. Estudos 4K não são aprovação final.
+- Galeria: `model/visual-v08/index.html`. Relatório e limitações: `VISUAL_V07_V08.md`. Escada, circulação, estrutura, alturas de obra e qualidade fotográfica global continuam pendentes.
+
 # Edição visual v06 — 21 outubro 2026
 
 - Master v06 independente, 24 enquadramentos cobrindo todos os espaços; seis estudos 4K nativos Cycles/OptiX.
