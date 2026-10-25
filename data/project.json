@@ -504,5 +504,50 @@
       "status": "model alignment verified; not surveyed construction datum"
     },
     "status": "integrated_visual_model_pending_validation"
+  },
+  "visual_revision_v14": {
+    "master": "model/blender/Casa_Palma_Master_v14.blend",
+    "geometry": {
+      "windows": [
+        {
+          "id": "P1_V06",
+          "sill": 1.0700003623962404,
+          "head": 1.9500000000000002,
+          "height": 0.8799996376037598,
+          "width": 2.166000008583069
+        },
+        {
+          "id": "P1_V12",
+          "sill": 1.0700003623962404,
+          "head": 1.9500000000000002,
+          "height": 0.8799996376037598,
+          "width": 1.7699999809265137
+        },
+        {
+          "id": "P1_V13",
+          "sill": 1.0700003623962404,
+          "head": 1.9500000000000002,
+          "height": 0.8799996376037598,
+          "width": 1.7699999809265137
+        },
+        {
+          "id": "P1_V07",
+          "sill": 1.0700003623962404,
+          "head": 1.9500000000000002,
+          "height": 0.8799996376037598,
+          "width": 1.5650005340576172
+        },
+        {
+          "id": "P1_V10",
+          "sill": 1.0700003623962404,
+          "head": 1.9500000000000002,
+          "height": 0.8799996376037598,
+          "width": 1.0
+        }
+      ],
+      "all_passed": true,
+      "widths_retained": true
+    },
+    "status": "client_vertical_alignment_verified_in_model"
   }
 }

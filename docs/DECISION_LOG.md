@@ -155,3 +155,7 @@ Cliente pede bloco contínuo encostado aos três limites, com canteiros laterais
 ## 25-10-2026 — v13: duplex integrado e janela da cozinha alinhada ao balcão
 
 Confirmada presença dos338objetos da piscina v12 na cena principal CP_MASTER_V13_DUPLEX, através da coleção partilhada do Piso1. Produzidas vistas Cycles do terraço integrado, duplex global e cozinha. Não se trata apenas da cena isolada de inspeção. Janela P1_V06 junto ao balcão de madeira: base ajustada ao tampo existente, z3,87m/1,07m acima do piso; topo mantido1,95m; altura resultante0,88m. LarguraCAD mantida. Restantes janelas mantêm60cm: não foram abrangidas por este alinhamento específico à cozinha. Altura do balcão medida no modelo, não validada por levantamento. Masterv12 preservado; novo Masterv13. Integração visual confirmada, sem declarar validação estrutural ou arquitetónica final.
+
+## 25-10-2026 — v14: cinco janelas com altura e peitoril da cozinha
+
+Pedido aplicado à fachada oposta ao terraço: P1_V06/V12/V13/V07/V10 com altura0,88m, peitoril1,07m e topo1,95m sobre o piso. LargurasCAD preservadas conforme decisão anterior expressa. Verificados os vértices das cinco caixilharias, não apenas parâmetros. Piscina e restantes elementos do duplex mantidos. Masterv13 preservado, novo Masterv14; previews Cycles de fachada e cozinha executados. Cotas relativas ao modelo, sem validação de obra.

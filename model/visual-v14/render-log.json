@@ -1,0 +1,38 @@
+[
+  {
+    "id": "facade-windows",
+    "room": "Fachada oposta ao terraco",
+    "scene": "CP_V08_P1",
+    "camera": "V14_CAM_facade",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 4.89,
+    "file": "model/visual-v14/previews/facade-windows.jpg",
+    "sha256": "585cfce5a580997ae2d71810ec4f5c750dccb0ad8a83dfb922251dbd1da40cb2",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "kitchen-a",
+    "room": "Cozinha",
+    "scene": "CP_V08_P1",
+    "camera": "V08_CAM_kitchen-a",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 5.83,
+    "file": "model/visual-v14/previews/kitchen-a.jpg",
+    "sha256": "e99c9763613aba78bea24e60c3b6c67fbd31ec70859f5ea7280947bf9a33cf75",
+    "status": "preview",
+    "original_png": null
+  }
+]
