@@ -1,0 +1,53 @@
+{
+  "added": [
+    "V07_seat_boxing",
+    "V07_seat_boxing.001",
+    "V07_seat_boxing.002",
+    "V07_seat_boxing.003",
+    "V07_bedside_ceramic_base",
+    "V07_lamp_neck",
+    "V07_pleated_shade",
+    "V07_shade_binding",
+    "V07_shade_binding.001",
+    "V07_bedside_ceramic_base.001",
+    "V07_lamp_neck.001",
+    "V07_pleated_shade.001",
+    "V07_shade_binding.002",
+    "V07_shade_binding.003",
+    "V07_headboard_seam",
+    "V07_headboard_seam.001",
+    "V07_headboard_seam.002",
+    "V07_headboard_seam.003",
+    "V07_headboard_seam.004",
+    "V07_master_sheer",
+    "V07_child_sheer",
+    "V07_outdoor_sham",
+    "V07_outdoor_sham_welt",
+    "V07_outdoor_sham.001",
+    "V07_outdoor_sham_welt.001",
+    "V07_terrace_tray",
+    "V07_terrace_candle",
+    "V07_rolled_pool_towel",
+    "V07_rolled_pool_towel.001"
+  ],
+  "removed": [
+    "V07_N0654_P1_styling_176",
+    "V07_N0655_P1_styling_176",
+    "V07_N0656_P1_styling_176",
+    "V07_N0661_P1_styling_177",
+    "V07_N0063_P0_lamp_80",
+    "V07_N0064_P0_lamp_80",
+    "V07_N0065_P0_lamp_80",
+    "V07_N0068_P0_lamp_85",
+    "V07_N0069_P0_lamp_85",
+    "V07_N0070_P0_lamp_85"
+  ],
+  "previews_triggered_corrections": [
+    "seat boxing",
+    "bedside book contact",
+    "lamps",
+    "curtains",
+    "blanket periodicity"
+  ],
+  "final_approved": false
+}

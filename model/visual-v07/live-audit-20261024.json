@@ -1,0 +1,3754 @@
+[
+  {
+    "name": "V07_P1_V08_lintel_inset",
+    "bb": [
+      [
+        4.15019,
+        -1.55835,
+        4.8
+      ],
+      [
+        7.93019,
+        -1.40835,
+        5.03899
+      ]
+    ],
+    "props": {
+      "status": "working_assumption_detail",
+      "v05_source": "V05_P1_V08_lintel_inset"
+    }
+  },
+  {
+    "name": "V07_POOL_base",
+    "bb": [
+      [
+        1.95,
+        -7.78,
+        3.16
+      ],
+      [
+        5.15,
+        -5.58,
+        3.26
+      ]
+    ],
+    "props": {
+      "status": "working_assumption_detail",
+      "assembly": "P1_pool_v05",
+      "v05_source": "V05_POOL_base"
+    }
+  },
+  {
+    "name": "V07_POOL_back",
+    "bb": [
+      [
+        1.95,
+        -7.78,
+        3.26
+      ],
+      [
+        5.15,
+        -7.68,
+        4.03
+      ]
+    ],
+    "props": {
+      "status": "working_assumption_detail",
+      "assembly": "P1_pool_v05",
+      "v05_source": "V05_POOL_back"
+    }
+  },
+  {
+    "name": "V07_POOL_front",
+    "bb": [
+      [
+        1.95,
+        -5.68,
+        3.26
+      ],
+      [
+        5.15,
+        -5.58,
+        4.03
+      ]
+    ],
+    "props": {
+      "status": "working_assumption_detail",
+      "assembly": "P1_pool_v05",
+      "v05_source": "V05_POOL_front"
+    }
+  },
+  {
+    "name": "V07_POOL_left",
+    "bb": [
+      [
+        1.95,
+        -7.68,
+        3.26
+      ],
+      [
+        2.05,
+        -5.68,
+        4.03
+      ]
+    ],
+    "props": {
+      "status": "working_assumption_detail",
+      "assembly": "P1_pool_v05",
+      "v05_source": "V05_POOL_left"
+    }
+  },
+  {
+    "name": "V07_POOL_right",
+    "bb": [
+      [
+        5.05,
+        -7.68,
+        3.26
+      ],
+      [
+        5.15,
+        -5.68,
+        4.03
+      ]
+    ],
+    "props": {
+      "status": "working_assumption_detail",
+      "assembly": "P1_pool_v05",
+      "v05_source": "V05_POOL_right"
+    }
+  },
+  {
+    "name": "V07_POOL_water",
+    "bb": [
+      [
+        2.051,
+        -7.679,
+        3.261
+      ],
+      [
+        5.049,
+        -5.681,
+        3.98
+      ]
+    ],
+    "props": {
+      "status": "working_assumption_detail",
+      "v05_source": "V05_POOL_water"
+    }
+  },
+  {
+    "name": "V07_POOL_protective_panel",
+    "bb": [
+      [
+        2.05,
+        -5.63,
+        4.04
+      ],
+      [
+        5.05,
+        -5.615,
+        4.32
+      ]
+    ],
+    "props": {
+      "status": "working_assumption_detail",
+      "v05_source": "V05_POOL_protective_panel"
+    }
+  },
+  {
+    "name": "V07_POOL_bench_underwater",
+    "bb": [
+      [
+        2.05,
+        -7.68,
+        3.26
+      ],
+      [
+        5.05,
+        -7.32,
+        3.53
+      ]
+    ],
+    "props": {
+      "status": "working_assumption_detail",
+      "v05_source": "V05_POOL_bench_underwater"
+    }
+  },
+  {
+    "name": "V07_POOL_entry_0",
+    "bb": [
+      [
+        4.5,
+        -6.03,
+        3.26
+      ],
+      [
+        5.05,
+        -5.78,
+        3.8
+      ]
+    ],
+    "props": {
+      "status": "working_assumption_detail",
+      "v05_source": "V05_POOL_entry_0"
+    }
+  },
+  {
+    "name": "V07_POOL_entry_1",
+    "bb": [
+      [
+        4.5,
+        -6.28,
+        3.26
+      ],
+      [
+        5.05,
+        -6.03,
+        3.62
+      ]
+    ],
+    "props": {
+      "status": "working_assumption_detail",
+      "v05_source": "V05_POOL_entry_1"
+    }
+  },
+  {
+    "name": "V07_POOL_entry_2",
+    "bb": [
+      [
+        4.5,
+        -6.53,
+        3.26
+      ],
+      [
+        5.05,
+        -6.28,
+        3.44
+      ]
+    ],
+    "props": {
+      "status": "working_assumption_detail",
+      "v05_source": "V05_POOL_entry_2"
+    }
+  },
+  {
+    "name": "V07_CAD_P1_W01",
+    "bb": [
+      [
+        1.70919,
+        -2.33835,
+        2.8
+      ],
+      [
+        4.15019,
+        -1.39945,
+        5.06244
+      ]
+    ],
+    "props": {
+      "source_handles": "9FB355C8,9FB355CA,9FB355CB,9FB35674",
+      "floor": "P1",
+      "kind": "wall",
+      "status": "CAD_plan_vertical_working_assumption",
+      "NOT_EXECUTION_APPROVED": "True",
+      "cad_component_id": "P1_W01",
+      "v03_source": "V03_CAD_P1_W01",
+      "height_status": "variable_to_corrected_roof_hypothesis",
+      "footprint_status": "CAD_XY_retained",
+      "v04_source": "V04_CAD_P1_W01",
+      "v05_source": "V05_CAD_P1_W01"
+    }
+  },
+  {
+    "name": "V07_CAD_P1_W02",
+    "bb": [
+      [
+        1.40919,
+        -2.33835,
+        2.8
+      ],
+      [
+        1.70919,
+        -2.03835,
+        4.88386
+      ]
+    ],
+    "props": {
+      "source_handles": "9FB3552C,9FB3552D,9FB355C8,9FB35674",
+      "floor": "P1",
+      "kind": "wall",
+      "status": "CAD_plan_vertical_working_assumption",
+      "NOT_EXECUTION_APPROVED": "True",
+      "cad_component_id": "P1_W02",
+      "v03_source": "V03_CAD_P1_W02",
+      "height_status": "variable_to_corrected_roof_hypothesis",
+      "footprint_status": "CAD_XY_retained",
+      "v04_source": "V04_CAD_P1_W02",
+      "v05_source": "V05_CAD_P1_W02"
+    }
+  },
+  {
+    "name": "V07_CAD_P1_W03",
+    "bb": [
+      [
+        7.93019,
+        -2.33835,
+        2.8
+      ],
+      [
+        8.20019,
+        -1.39835,
+        5.06275
+      ]
+    ],
+    "props": {
+      "source_handles": "9FB355CD,9FB355E7,9FB35886,9FB35B36,9FB35B37,9FB35B38",
+      "floor": "P1",
+      "kind": "wall",
+      "status": "CAD_plan_vertical_working_assumption",
+      "NOT_EXECUTION_APPROVED": "True",
+      "cad_component_id": "P1_W03",
+      "v03_source": "V03_CAD_P1_W03",
+      "height_status": "variable_to_corrected_roof_hypothesis",
+      "footprint_status": "CAD_XY_retained",
+      "v04_source": "V04_CAD_P1_W03",
+      "v05_source": "V05_CAD_P1_W03"
+    }
+  },
+  {
+    "name": "V07_CAD_P1_W04",
+    "bb": [
+      [
+        1.40918,
+        -2.03835,
+        2.8
+      ],
+      [
+        1.70919,
+        -0.64835,
+        5.27239
+      ]
+    ],
+    "props": {
+      "source_handles": "9FB3552C,9FB3552D",
+      "floor": "P1",
+      "kind": "wall",
+      "status": "CAD_plan_vertical_working_assumption",
+      "NOT_EXECUTION_APPROVED": "True",
+      "cad_component_id": "P1_W04",
+      "v03_source": "V03_CAD_P1_W04",
+      "height_status": "variable_to_corrected_roof_hypothesis",
+      "footprint_status": "CAD_XY_retained",
+      "v04_source": "V04_CAD_P1_W04",
+      "v05_source": "V05_CAD_P1_W04"
+    }
+  },
+  {
+    "name": "V07_CAD_P1_W05",
+    "bb": [
+      [
+        1.70919,
+        -0.64835,
+        2.8
+      ],
+      [
+        4.15919,
+        -0.49835,
+        5.31431
+      ]
+    ],
+    "props": {
+      "source_handles": "9FB355C9,9FB355D8",
+      "floor": "P1",
+      "kind": "wall",
+      "status": "CAD_plan_vertical_working_assumption",
+      "NOT_EXECUTION_APPROVED": "True",
+      "cad_component_id": "P1_W05",
+      "v03_source": "V03_CAD_P1_W05",
+      "height_status": "variable_to_corrected_roof_hypothesis",
+      "footprint_status": "CAD_XY_retained",
+      "v04_source": "V04_CAD_P1_W05",
+      "v05_source": "V05_CAD_P1_W05"
+    }
+  },
+  {
+    "name": "V07_CAD_P1_W06",
+    "bb": [
+      [
+        1.40918,
+        -0.64835,
+        2.8
+      ],
+      [
+        1.70919,
+        4.81683,
+        5.8
+      ]
+    ],
+    "props": {
+      "source_handles": "9FB3552C,9FB355C9,9FB355D8",
+      "floor": "P1",
+      "kind": "wall",
+      "status": "CAD_plan_vertical_working_assumption",
+      "NOT_EXECUTION_APPROVED": "True",
+      "cad_component_id": "P1_W06",
+      "v03_source": "V03_CAD_P1_W06",
+      "height_status": "variable_to_corrected_roof_hypothesis",
+      "footprint_status": "CAD_XY_retained",
+      "v04_source": "V04_CAD_P1_W06",
+      "v05_source": "V05_CAD_P1_W06"
+    }
+  },
+  {
+    "name": "V07_CAD_P1_W07",
+    "bb": [
+      [
+        9.72019,
+        -0.29835,
+        2.8
+      ],
+      [
+        9.97019,
+        -0.04835,
+        5.4401
+      ]
+    ],
+    "props": {
+      "source_handles": "9FB355D2,9FB3587B",
+      "floor": "P1",
+      "kind": "wall",
+      "status": "CAD_plan_vertical_working_assumption",
+      "NOT_EXECUTION_APPROVED": "True",
+      "cad_component_id": "P1_W07",
+      "v03_source": "V03_CAD_P1_W07",
+      "height_status": "variable_to_corrected_roof_hypothesis",
+      "footprint_status": "CAD_XY_retained",
+      "v04_source": "V04_CAD_P1_W07",
+      "v05_source": "V05_CAD_P1_W07"
+    }
+  },
+  {
+    "name": "V07_CAD_P1_W08",
+    "bb": [
+      [
+        10.97019,
+        -2.15835,
+        2.8
+      ],
+      [
+        11.12019,
+        4.44565,
+        5.8
+      ]
+    ],
+    "props": {
+      "source_handles": "9FB35540,9FB35541,9FB35542,9FB356B8,9FB356BE,9FB356BF,9FB356C0",
+      "floor": "P1",
+      "kind": "wall",
+      "status": "CAD_plan_vertical_working_assumption",
+      "NOT_EXECUTION_APPROVED": "True",
+      "cad_component_id": "P1_W08",
+      "v03_source": "V03_CAD_P1_W08",
+      "height_status": "variable_to_corrected_roof_hypothesis",
+      "footprint_status": "CAD_XY_retained",
+      "v04_source": "V04_CAD_P1_W08",
+      "v05_source": "V05_CAD_P1_W08"
+    }
+  },
+  {
+    "name": "V07_CAD_P1_W09",
+    "bb": [
+      [
+        9.72019,
+        2.64065,
+        2.8
+      ],
+      [
+        9.97019,
+        2.89065,
+        5.40828
+      ]
+    ],
+    "props": {
+      "source_handles": "9FB3587A",
+      "floor": "P1",
+      "kind": "wall",
+      "status": "CAD_plan_vertical_working_assumption",
+      "NOT_EXECUTION_APPROVED": "True",
+      "cad_component_id": "P1_W09",
+      "v03_source": "V03_CAD_P1_W09",
+      "height_status": "variable_to_corrected_roof_hypothesis",
+      "footprint_status": "CAD_XY_retained",
+      "v04_source": "V04_CAD_P1_W09",
+      "v05_source": "V05_CAD_P1_W09"
+    }
+  },
+  {
+    "name": "V07_CAD_P1_FACADE_POST_9FB35684",
+    "bb": [
+      [
+        3.87519,
+        3.74565,
+        2.8
+      ],
+      [
+        4.13019,
+        4.04565,
+        5.09941
+      ]
+    ],
+    "props": {
+      "source_handles": "9FB35684",
+      "floor": "P1",
+      "kind": "facade_post",
+      "status": "CAD_plan_vertical_working_assumption",
+      "NOT_EXECUTION_APPROVED": "True",
+      "cad_component_id": "P1_FACADE_POST_9FB35684",
+      "v03_source": "V03_CAD_P1_FACADE_POST_9FB35684",
+      "height_status": "variable_to_corrected_roof_hypothesis",
+      "footprint_status": "CAD_XY_retained",
+      "v04_source": "V04_CAD_P1_FACADE_POST_9FB35684",
+      "v05_source": "V05_CAD_P1_FACADE_POST_9FB35684"
+    }
+  },
+  {
+    "name": "V07_CAD_P1_FACADE_POST_9FB3568A",
+    "bb": [
+      [
+        5.90019,
+        3.74565,
+        2.8
+      ],
+      [
+        6.13019,
+        4.04565,
+        5.09941
+      ]
+    ],
+    "props": {
+      "source_handles": "9FB3568A",
+      "floor": "P1",
+      "kind": "facade_post",
+      "status": "CAD_plan_vertical_working_assumption",
+      "NOT_EXECUTION_APPROVED": "True",
+      "cad_component_id": "P1_FACADE_POST_9FB3568A",
+      "v03_source": "V03_CAD_P1_FACADE_POST_9FB3568A",
+      "height_status": "variable_to_corrected_roof_hypothesis",
+      "footprint_status": "CAD_XY_retained",
+      "v04_source": "V04_CAD_P1_FACADE_POST_9FB3568A",
+      "v05_source": "V05_CAD_P1_FACADE_POST_9FB3568A"
+    }
+  },
+  {
+    "name": "V07_CAD_P1_FACADE_POST_9FB3568C",
+    "bb": [
+      [
+        7.90019,
+        3.74565,
+        2.8
+      ],
+      [
+        8.16019,
+        4.04565,
+        5.09941
+      ]
+    ],
+    "props": {
+      "source_handles": "9FB3568C",
+      "floor": "P1",
+      "kind": "facade_post",
+      "status": "CAD_plan_vertical_working_assumption",
+      "NOT_EXECUTION_APPROVED": "True",
+      "cad_component_id": "P1_FACADE_POST_9FB3568C",
+      "v03_source": "V03_CAD_P1_FACADE_POST_9FB3568C",
+      "height_status": "variable_to_corrected_roof_hypothesis",
+      "footprint_status": "CAD_XY_retained",
+      "v04_source": "V04_CAD_P1_FACADE_POST_9FB3568C",
+      "v05_source": "V05_CAD_P1_FACADE_POST_9FB3568C"
+    }
+  },
+  {
+    "name": "V07_CAD_P1_FACADE_POST_9FB356A1",
+    "bb": [
+      [
+        9.72519,
+        3.74565,
+        2.8
+      ],
+      [
+        9.97019,
+        4.04565,
+        5.09941
+      ]
+    ],
+    "props": {
+      "source_handles": "9FB356A1",
+      "floor": "P1",
+      "kind": "facade_post",
+      "status": "CAD_plan_vertical_working_assumption",
+      "NOT_EXECUTION_APPROVED": "True",
+      "cad_component_id": "P1_FACADE_POST_9FB356A1",
+      "v03_source": "V03_CAD_P1_FACADE_POST_9FB356A1",
+      "height_status": "variable_to_corrected_roof_hypothesis",
+      "footprint_status": "CAD_XY_retained",
+      "v04_source": "V04_CAD_P1_FACADE_POST_9FB356A1",
+      "v05_source": "V05_CAD_P1_FACADE_POST_9FB356A1"
+    }
+  },
+  {
+    "name": "V07_CAD_P1_FACADE_POST_9FB35964",
+    "bb": [
+      [
+        9.76519,
+        -2.33835,
+        2.8
+      ],
+      [
+        10.00519,
+        -2.03835,
+        4.88386
+      ]
+    ],
+    "props": {
+      "source_handles": "9FB35964",
+      "floor": "P1",
+      "kind": "facade_post",
+      "status": "CAD_plan_vertical_working_assumption",
+      "NOT_EXECUTION_APPROVED": "True",
+      "cad_component_id": "P1_FACADE_POST_9FB35964",
+      "v03_source": "V03_CAD_P1_FACADE_POST_9FB35964",
+      "height_status": "variable_to_corrected_roof_hypothesis",
+      "footprint_status": "CAD_XY_retained",
+      "v04_source": "V04_CAD_P1_FACADE_POST_9FB35964",
+      "v05_source": "V05_CAD_P1_FACADE_POST_9FB35964"
+    }
+  },
+  {
+    "name": "V07_CAD_DOOR_LEAF_9FB356BB",
+    "bb": [
+      [
+        3.20019,
+        -0.78835,
+        2.8
+      ],
+      [
+        4.00019,
+        -0.74835,
+        4.8
+      ]
+    ],
+    "props": {
+      "source_handles": "9FB356BB",
+      "floor": "P1",
+      "kind": "door_leaf",
+      "status": "CAD_plan_vertical_working_assumption",
+      "NOT_EXECUTION_APPROVED": "True",
+      "cad_component_id": "DOOR_LEAF_9FB356BB",
+      "v03_source": "V03_CAD_DOOR_LEAF_9FB356BB",
+      "v04_source": "V04_CAD_DOOR_LEAF_9FB356BB",
+      "v05_source": "V05_CAD_DOOR_LEAF_9FB356BB"
+    }
+  },
+  {
+    "name": "V07_CAD_P1_SLAB_WITH_STAIR_VOID",
+    "bb": [
+      [
+        1.40919,
+        -2.33835,
+        2.5
+      ],
+      [
+        11.12019,
+        4.81683,
+        2.8
+      ]
+    ],
+    "props": {
+      "source_handles": "9FB3552C,9FB35674,9FB35542,9FB35E2C,9FB35E66",
+      "floor": "P1",
+      "kind": "slab",
+      "status": "working_assumption_slab_envelope_void_and_thickness",
+      "NOT_EXECUTION_APPROVED": "True",
+      "cad_component_id": "P1_SLAB_WITH_STAIR_VOID",
+      "v03_source": "V03_CAD_P1_SLAB_WITH_STAIR_VOID",
+      "v04_source": "V04_CAD_P1_SLAB_WITH_STAIR_VOID",
+      "v05_source": "V05_CAD_P1_SLAB_WITH_STAIR_VOID"
+    }
+  },
+  {
+    "name": "V07_CAD_P1_TERRACE_ENVELOPE",
+    "bb": [
+      [
+        1.60319,
+        -7.93381,
+        3.01
+      ],
+      [
+        7.98019,
+        -2.53881,
+        3.16
+      ]
+    ],
+    "props": {
+      "source_handles": "9FB365F2,9FB36579,9FB3657A,9FB36616",
+      "floor": "P1",
+      "kind": "terrace",
+      "status": "working_assumption_open_CAD_contour_not_validated_area",
+      "NOT_EXECUTION_APPROVED": "True",
+      "cad_component_id": "P1_TERRACE_ENVELOPE",
+      "elevation_status": "web terrace elevation +0.36m, provisional",
+      "v03_source": "V03_CAD_P1_TERRACE_ENVELOPE",
+      "v04_source": "V04_CAD_P1_TERRACE_ENVELOPE",
+      "v05_source": "V05_CAD_P1_TERRACE_ENVELOPE"
+    }
+  },
+  {
+    "name": "V07_P1_V07_spandrel",
+    "bb": [
+      [
+        1.70919,
+        3.81564,
+        2.8
+      ],
+      [
+        3.87519,
+        3.96564,
+        3.125
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V06",
+      "source_handles": "9FB35530,9FB35538",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "3.890643018823533",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V06_spandrel",
+      "v05_source": "V05_P1_V06_spandrel"
+    }
+  },
+  {
+    "name": "V07_P1_V07_lintel",
+    "bb": [
+      [
+        1.70919,
+        3.81564,
+        4.75
+      ],
+      [
+        3.87519,
+        3.96564,
+        5.05889
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V06",
+      "source_handles": "9FB35530,9FB35538",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "3.890643018823533",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V06_lintel",
+      "v05_source": "V05_P1_V06_lintel"
+    }
+  },
+  {
+    "name": "V07_P1_V07_jamb_0",
+    "bb": [
+      [
+        1.70919,
+        3.85064,
+        3.15
+      ],
+      [
+        1.75419,
+        3.93064,
+        4.75
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V06",
+      "source_handles": "9FB35530,9FB35538",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "3.890643018823533",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V06_jamb_0",
+      "v05_source": "V05_P1_V06_jamb_0"
+    }
+  },
+  {
+    "name": "V07_P1_V07_jamb_1",
+    "bb": [
+      [
+        3.83019,
+        3.85064,
+        3.15
+      ],
+      [
+        3.87519,
+        3.93064,
+        4.75
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V06",
+      "source_handles": "9FB35530,9FB35538",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "3.890643018823533",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V06_jamb_1",
+      "v05_source": "V05_P1_V06_jamb_1"
+    }
+  },
+  {
+    "name": "V07_P1_V07_rail_0",
+    "bb": [
+      [
+        1.70919,
+        3.85064,
+        3.15
+      ],
+      [
+        3.87519,
+        3.93064,
+        3.195
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V06",
+      "source_handles": "9FB35530,9FB35538",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "3.890643018823533",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V06_rail_0",
+      "v05_source": "V05_P1_V06_rail_0"
+    }
+  },
+  {
+    "name": "V07_P1_V07_rail_1",
+    "bb": [
+      [
+        1.70919,
+        3.85064,
+        4.705
+      ],
+      [
+        3.87519,
+        3.93064,
+        4.75
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V06",
+      "source_handles": "9FB35530,9FB35538",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "3.890643018823533",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V06_rail_1",
+      "v05_source": "V05_P1_V06_rail_1"
+    }
+  },
+  {
+    "name": "V07_P1_V07_glass_0_0",
+    "bb": [
+      [
+        1.75419,
+        3.87864,
+        3.195
+      ],
+      [
+        2.77419,
+        3.88464,
+        4.705
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V06",
+      "source_handles": "9FB35530,9FB35538",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "3.890643018823533",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V06_glass_0_0",
+      "v05_source": "V05_P1_V06_glass_0_0"
+    }
+  },
+  {
+    "name": "V07_P1_V07_glass_0_1",
+    "bb": [
+      [
+        1.75419,
+        3.89664,
+        3.195
+      ],
+      [
+        2.77419,
+        3.90264,
+        4.705
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V06",
+      "source_handles": "9FB35530,9FB35538",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "3.890643018823533",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V06_glass_0_1",
+      "v05_source": "V05_P1_V06_glass_0_1"
+    }
+  },
+  {
+    "name": "V07_P1_V07_sash_0_0",
+    "bb": [
+      [
+        1.75419,
+        3.85564,
+        3.195
+      ],
+      [
+        1.78919,
+        3.92564,
+        4.705
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V06",
+      "source_handles": "9FB35530,9FB35538",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "3.890643018823533",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V06_sash_0_0",
+      "v05_source": "V05_P1_V06_sash_0_0"
+    }
+  },
+  {
+    "name": "V07_P1_V07_sash_0_1",
+    "bb": [
+      [
+        2.73919,
+        3.85564,
+        3.195
+      ],
+      [
+        2.77419,
+        3.92564,
+        4.705
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V06",
+      "source_handles": "9FB35530,9FB35538",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "3.890643018823533",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V06_sash_0_1",
+      "v05_source": "V05_P1_V06_sash_0_1"
+    }
+  },
+  {
+    "name": "V07_P1_V07_glass_1_0",
+    "bb": [
+      [
+        2.81019,
+        3.87864,
+        3.195
+      ],
+      [
+        3.83019,
+        3.88464,
+        4.705
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V06",
+      "source_handles": "9FB35530,9FB35538",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "3.890643018823533",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V06_glass_1_0",
+      "v05_source": "V05_P1_V06_glass_1_0"
+    }
+  },
+  {
+    "name": "V07_P1_V07_glass_1_1",
+    "bb": [
+      [
+        2.81019,
+        3.89664,
+        3.195
+      ],
+      [
+        3.83019,
+        3.90264,
+        4.705
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V06",
+      "source_handles": "9FB35530,9FB35538",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "3.890643018823533",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V06_glass_1_1",
+      "v05_source": "V05_P1_V06_glass_1_1"
+    }
+  },
+  {
+    "name": "V07_P1_V07_sash_1_0",
+    "bb": [
+      [
+        2.81019,
+        3.85564,
+        3.195
+      ],
+      [
+        2.84519,
+        3.92564,
+        4.705
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V06",
+      "source_handles": "9FB35530,9FB35538",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "3.890643018823533",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V06_sash_1_0",
+      "v05_source": "V05_P1_V06_sash_1_0"
+    }
+  },
+  {
+    "name": "V07_P1_V07_sash_1_1",
+    "bb": [
+      [
+        3.79519,
+        3.85564,
+        3.195
+      ],
+      [
+        3.83019,
+        3.92564,
+        4.705
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V06",
+      "source_handles": "9FB35530,9FB35538",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "3.890643018823533",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V06_sash_1_1",
+      "v05_source": "V05_P1_V06_sash_1_1"
+    }
+  },
+  {
+    "name": "V07_P1_V07_sill",
+    "bb": [
+      [
+        1.69419,
+        3.77064,
+        3.125
+      ],
+      [
+        3.89019,
+        4.01064,
+        3.15
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V06",
+      "source_handles": "9FB35530,9FB35538",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "3.890643018823533",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V06_sill",
+      "v05_source": "V05_P1_V06_sill"
+    }
+  },
+  {
+    "name": "V07_P1_V07_blackout_cassette",
+    "bb": [
+      [
+        1.73919,
+        3.79064,
+        4.65
+      ],
+      [
+        3.84519,
+        3.85064,
+        4.705
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V06",
+      "source_handles": "9FB35530,9FB35538",
+      "status": "retracted_blind_placeholder_dimensions_provisional",
+      "facade_plane_y": "3.890643018823533",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V06_blackout_cassette",
+      "v05_source": "V05_P1_V06_blackout_cassette"
+    }
+  },
+  {
+    "name": "V07_P1_V07_spandrel.001",
+    "bb": [
+      [
+        8.16019,
+        3.81564,
+        2.8
+      ],
+      [
+        9.72519,
+        3.96564,
+        3.125
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V07",
+      "source_handles": "9FB35533,9FB3553B",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "3.890643018821658",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V07_spandrel",
+      "v05_source": "V05_P1_V07_spandrel"
+    }
+  },
+  {
+    "name": "V07_P1_V07_lintel.001",
+    "bb": [
+      [
+        8.16019,
+        3.81564,
+        4.75
+      ],
+      [
+        9.72519,
+        3.96564,
+        5.05889
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V07",
+      "source_handles": "9FB35533,9FB3553B",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "3.890643018821658",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V07_lintel",
+      "v05_source": "V05_P1_V07_lintel"
+    }
+  },
+  {
+    "name": "V07_P1_V07_jamb_0.001",
+    "bb": [
+      [
+        8.16019,
+        3.85064,
+        3.15
+      ],
+      [
+        8.20519,
+        3.93064,
+        4.75
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V07",
+      "source_handles": "9FB35533,9FB3553B",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "3.890643018821658",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V07_jamb_0",
+      "v05_source": "V05_P1_V07_jamb_0"
+    }
+  },
+  {
+    "name": "V07_P1_V07_jamb_1.001",
+    "bb": [
+      [
+        9.68019,
+        3.85064,
+        3.15
+      ],
+      [
+        9.72519,
+        3.93064,
+        4.75
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V07",
+      "source_handles": "9FB35533,9FB3553B",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "3.890643018821658",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V07_jamb_1",
+      "v05_source": "V05_P1_V07_jamb_1"
+    }
+  },
+  {
+    "name": "V07_P1_V07_rail_0.001",
+    "bb": [
+      [
+        8.16019,
+        3.85064,
+        3.15
+      ],
+      [
+        9.72519,
+        3.93064,
+        3.195
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V07",
+      "source_handles": "9FB35533,9FB3553B",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "3.890643018821658",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V07_rail_0",
+      "v05_source": "V05_P1_V07_rail_0"
+    }
+  },
+  {
+    "name": "V07_P1_V07_rail_1.001",
+    "bb": [
+      [
+        8.16019,
+        3.85064,
+        4.705
+      ],
+      [
+        9.72519,
+        3.93064,
+        4.75
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V07",
+      "source_handles": "9FB35533,9FB3553B",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "3.890643018821658",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V07_rail_1",
+      "v05_source": "V05_P1_V07_rail_1"
+    }
+  },
+  {
+    "name": "V07_P1_V07_glass_0_0.001",
+    "bb": [
+      [
+        8.20519,
+        3.87864,
+        3.195
+      ],
+      [
+        8.92469,
+        3.88464,
+        4.705
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V07",
+      "source_handles": "9FB35533,9FB3553B",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "3.890643018821658",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V07_glass_0_0",
+      "v05_source": "V05_P1_V07_glass_0_0"
+    }
+  },
+  {
+    "name": "V07_P1_V07_glass_0_1.001",
+    "bb": [
+      [
+        8.20519,
+        3.89664,
+        3.195
+      ],
+      [
+        8.92469,
+        3.90264,
+        4.705
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V07",
+      "source_handles": "9FB35533,9FB3553B",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "3.890643018821658",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V07_glass_0_1",
+      "v05_source": "V05_P1_V07_glass_0_1"
+    }
+  },
+  {
+    "name": "V07_P1_V07_sash_0_0.001",
+    "bb": [
+      [
+        8.20519,
+        3.85564,
+        3.195
+      ],
+      [
+        8.24019,
+        3.92564,
+        4.705
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V07",
+      "source_handles": "9FB35533,9FB3553B",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "3.890643018821658",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V07_sash_0_0",
+      "v05_source": "V05_P1_V07_sash_0_0"
+    }
+  },
+  {
+    "name": "V07_P1_V07_sash_0_1.001",
+    "bb": [
+      [
+        8.88969,
+        3.85564,
+        3.195
+      ],
+      [
+        8.92469,
+        3.92564,
+        4.705
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V07",
+      "source_handles": "9FB35533,9FB3553B",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "3.890643018821658",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V07_sash_0_1",
+      "v05_source": "V05_P1_V07_sash_0_1"
+    }
+  },
+  {
+    "name": "V07_P1_V07_glass_1_0.001",
+    "bb": [
+      [
+        8.96069,
+        3.87864,
+        3.195
+      ],
+      [
+        9.68019,
+        3.88464,
+        4.705
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V07",
+      "source_handles": "9FB35533,9FB3553B",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "3.890643018821658",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V07_glass_1_0",
+      "v05_source": "V05_P1_V07_glass_1_0"
+    }
+  },
+  {
+    "name": "V07_P1_V07_glass_1_1.001",
+    "bb": [
+      [
+        8.96069,
+        3.89664,
+        3.195
+      ],
+      [
+        9.68019,
+        3.90264,
+        4.705
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V07",
+      "source_handles": "9FB35533,9FB3553B",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "3.890643018821658",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V07_glass_1_1",
+      "v05_source": "V05_P1_V07_glass_1_1"
+    }
+  },
+  {
+    "name": "V07_P1_V07_sash_1_0.001",
+    "bb": [
+      [
+        8.96069,
+        3.85564,
+        3.195
+      ],
+      [
+        8.99569,
+        3.92564,
+        4.705
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V07",
+      "source_handles": "9FB35533,9FB3553B",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "3.890643018821658",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V07_sash_1_0",
+      "v05_source": "V05_P1_V07_sash_1_0"
+    }
+  },
+  {
+    "name": "V07_P1_V07_sash_1_1.001",
+    "bb": [
+      [
+        9.64519,
+        3.85564,
+        3.195
+      ],
+      [
+        9.68019,
+        3.92564,
+        4.705
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V07",
+      "source_handles": "9FB35533,9FB3553B",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "3.890643018821658",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V07_sash_1_1",
+      "v05_source": "V05_P1_V07_sash_1_1"
+    }
+  },
+  {
+    "name": "V07_P1_V07_sill.001",
+    "bb": [
+      [
+        8.14519,
+        3.77064,
+        3.125
+      ],
+      [
+        9.74019,
+        4.01064,
+        3.15
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V07",
+      "source_handles": "9FB35533,9FB3553B",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "3.890643018821658",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V07_sill",
+      "v05_source": "V05_P1_V07_sill"
+    }
+  },
+  {
+    "name": "V07_P1_V07_blackout_cassette.001",
+    "bb": [
+      [
+        8.19019,
+        3.79064,
+        4.65
+      ],
+      [
+        9.69519,
+        3.85064,
+        4.705
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V07",
+      "source_handles": "9FB35533,9FB3553B",
+      "status": "retracted_blind_placeholder_dimensions_provisional",
+      "facade_plane_y": "3.890643018821658",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V07_blackout_cassette",
+      "v05_source": "V05_P1_V07_blackout_cassette"
+    }
+  },
+  {
+    "name": "V07_P1_V08_jamb_0",
+    "bb": [
+      [
+        4.15019,
+        -1.52335,
+        2.8
+      ],
+      [
+        4.19519,
+        -1.44335,
+        4.8
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V08",
+      "source_handles": "9FB355D5,9FB355D6,9FB35C1E,9FB35674,9FB355CD,9FB355EB,9FB355EC,9FB355ED",
+      "status": "CAD_plane_restored_vertical_detail_pending",
+      "facade_plane_y": "-1.4833499207277225",
+      "kind": "sliding_terrace_door",
+      "v04_source": "V04_P1_V08_jamb_0",
+      "v05_source": "V05_P1_V08_jamb_0"
+    }
+  },
+  {
+    "name": "V07_P1_V08_jamb_1",
+    "bb": [
+      [
+        7.88519,
+        -1.52335,
+        2.8
+      ],
+      [
+        7.93019,
+        -1.44335,
+        4.8
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V08",
+      "source_handles": "9FB355D5,9FB355D6,9FB35C1E,9FB35674,9FB355CD,9FB355EB,9FB355EC,9FB355ED",
+      "status": "CAD_plane_restored_vertical_detail_pending",
+      "facade_plane_y": "-1.4833499207277225",
+      "kind": "sliding_terrace_door",
+      "v04_source": "V04_P1_V08_jamb_1",
+      "v05_source": "V05_P1_V08_jamb_1"
+    }
+  },
+  {
+    "name": "V07_P1_V08_rail_0",
+    "bb": [
+      [
+        4.15019,
+        -1.52335,
+        2.8
+      ],
+      [
+        7.93019,
+        -1.44335,
+        2.845
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V08",
+      "source_handles": "9FB355D5,9FB355D6,9FB35C1E,9FB35674,9FB355CD,9FB355EB,9FB355EC,9FB355ED",
+      "status": "CAD_plane_restored_vertical_detail_pending",
+      "facade_plane_y": "-1.4833499207277225",
+      "kind": "sliding_terrace_door",
+      "v04_source": "V04_P1_V08_rail_0",
+      "v05_source": "V05_P1_V08_rail_0"
+    }
+  },
+  {
+    "name": "V07_P1_V08_rail_1",
+    "bb": [
+      [
+        4.15019,
+        -1.52335,
+        4.755
+      ],
+      [
+        7.93019,
+        -1.44335,
+        4.8
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V08",
+      "source_handles": "9FB355D5,9FB355D6,9FB35C1E,9FB35674,9FB355CD,9FB355EB,9FB355EC,9FB355ED",
+      "status": "CAD_plane_restored_vertical_detail_pending",
+      "facade_plane_y": "-1.4833499207277225",
+      "kind": "sliding_terrace_door",
+      "v04_source": "V04_P1_V08_rail_1",
+      "v05_source": "V05_P1_V08_rail_1"
+    }
+  },
+  {
+    "name": "V07_P1_V08_glass_0_0",
+    "bb": [
+      [
+        4.19519,
+        -1.49535,
+        2.845
+      ],
+      [
+        5.09519,
+        -1.48935,
+        4.755
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V08",
+      "source_handles": "9FB355D5,9FB355D6,9FB35C1E,9FB35674,9FB355CD,9FB355EB,9FB355EC,9FB355ED",
+      "status": "CAD_plane_restored_vertical_detail_pending",
+      "facade_plane_y": "-1.4833499207277225",
+      "kind": "sliding_terrace_door",
+      "v04_source": "V04_P1_V08_glass_0_0",
+      "v05_source": "V05_P1_V08_glass_0_0"
+    }
+  },
+  {
+    "name": "V07_P1_V08_glass_0_1",
+    "bb": [
+      [
+        4.19519,
+        -1.47735,
+        2.845
+      ],
+      [
+        5.09519,
+        -1.47135,
+        4.755
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V08",
+      "source_handles": "9FB355D5,9FB355D6,9FB35C1E,9FB35674,9FB355CD,9FB355EB,9FB355EC,9FB355ED",
+      "status": "CAD_plane_restored_vertical_detail_pending",
+      "facade_plane_y": "-1.4833499207277225",
+      "kind": "sliding_terrace_door",
+      "v04_source": "V04_P1_V08_glass_0_1",
+      "v05_source": "V05_P1_V08_glass_0_1"
+    }
+  },
+  {
+    "name": "V07_P1_V08_sash_0_0",
+    "bb": [
+      [
+        4.19519,
+        -1.51835,
+        2.845
+      ],
+      [
+        4.23019,
+        -1.44835,
+        4.755
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V08",
+      "source_handles": "9FB355D5,9FB355D6,9FB35C1E,9FB35674,9FB355CD,9FB355EB,9FB355EC,9FB355ED",
+      "status": "CAD_plane_restored_vertical_detail_pending",
+      "facade_plane_y": "-1.4833499207277225",
+      "kind": "sliding_terrace_door",
+      "v04_source": "V04_P1_V08_sash_0_0",
+      "v05_source": "V05_P1_V08_sash_0_0"
+    }
+  },
+  {
+    "name": "V07_P1_V08_sash_0_1",
+    "bb": [
+      [
+        5.06019,
+        -1.51835,
+        2.845
+      ],
+      [
+        5.09519,
+        -1.44835,
+        4.755
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V08",
+      "source_handles": "9FB355D5,9FB355D6,9FB35C1E,9FB35674,9FB355CD,9FB355EB,9FB355EC,9FB355ED",
+      "status": "CAD_plane_restored_vertical_detail_pending",
+      "facade_plane_y": "-1.4833499207277225",
+      "kind": "sliding_terrace_door",
+      "v04_source": "V04_P1_V08_sash_0_1",
+      "v05_source": "V05_P1_V08_sash_0_1"
+    }
+  },
+  {
+    "name": "V07_P1_V08_glass_1_0",
+    "bb": [
+      [
+        6.98519,
+        -1.49535,
+        2.845
+      ],
+      [
+        7.88519,
+        -1.48935,
+        4.755
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V08",
+      "source_handles": "9FB355D5,9FB355D6,9FB35C1E,9FB35674,9FB355CD,9FB355EB,9FB355EC,9FB355ED",
+      "status": "CAD_plane_restored_vertical_detail_pending",
+      "facade_plane_y": "-1.4833499207277225",
+      "kind": "sliding_terrace_door",
+      "v04_source": "V04_P1_V08_glass_1_0",
+      "v05_source": "V05_P1_V08_glass_1_0"
+    }
+  },
+  {
+    "name": "V07_P1_V08_glass_1_1",
+    "bb": [
+      [
+        6.98519,
+        -1.47735,
+        2.845
+      ],
+      [
+        7.88519,
+        -1.47135,
+        4.755
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V08",
+      "source_handles": "9FB355D5,9FB355D6,9FB35C1E,9FB35674,9FB355CD,9FB355EB,9FB355EC,9FB355ED",
+      "status": "CAD_plane_restored_vertical_detail_pending",
+      "facade_plane_y": "-1.4833499207277225",
+      "kind": "sliding_terrace_door",
+      "v04_source": "V04_P1_V08_glass_1_1",
+      "v05_source": "V05_P1_V08_glass_1_1"
+    }
+  },
+  {
+    "name": "V07_P1_V08_sash_1_0",
+    "bb": [
+      [
+        6.98519,
+        -1.51835,
+        2.845
+      ],
+      [
+        7.02019,
+        -1.44835,
+        4.755
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V08",
+      "source_handles": "9FB355D5,9FB355D6,9FB35C1E,9FB35674,9FB355CD,9FB355EB,9FB355EC,9FB355ED",
+      "status": "CAD_plane_restored_vertical_detail_pending",
+      "facade_plane_y": "-1.4833499207277225",
+      "kind": "sliding_terrace_door",
+      "v04_source": "V04_P1_V08_sash_1_0",
+      "v05_source": "V05_P1_V08_sash_1_0"
+    }
+  },
+  {
+    "name": "V07_P1_V08_sash_1_1",
+    "bb": [
+      [
+        7.85019,
+        -1.51835,
+        2.845
+      ],
+      [
+        7.88519,
+        -1.44835,
+        4.755
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V08",
+      "source_handles": "9FB355D5,9FB355D6,9FB35C1E,9FB35674,9FB355CD,9FB355EB,9FB355EC,9FB355ED",
+      "status": "CAD_plane_restored_vertical_detail_pending",
+      "facade_plane_y": "-1.4833499207277225",
+      "kind": "sliding_terrace_door",
+      "v04_source": "V04_P1_V08_sash_1_1",
+      "v05_source": "V05_P1_V08_sash_1_1"
+    }
+  },
+  {
+    "name": "V07_P1_V08_parked_leaf_0",
+    "bb": [
+      [
+        4.19519,
+        -1.43835,
+        2.845
+      ],
+      [
+        5.09519,
+        -1.43235,
+        4.755
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V08",
+      "source_handles": "9FB355D5,9FB355D6,9FB35C1E,9FB35674,9FB355CD,9FB355EB,9FB355EC,9FB355ED",
+      "status": "CAD_plane_restored_vertical_detail_pending",
+      "facade_plane_y": "-1.4833499207277225",
+      "kind": "sliding_terrace_door",
+      "v04_source": "V04_P1_V08_parked_leaf_0",
+      "v05_source": "V05_P1_V08_parked_leaf_0"
+    }
+  },
+  {
+    "name": "V07_P1_V08_parked_leaf_1",
+    "bb": [
+      [
+        6.98519,
+        -1.43835,
+        2.845
+      ],
+      [
+        7.88519,
+        -1.43235,
+        4.755
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V08",
+      "source_handles": "9FB355D5,9FB355D6,9FB35C1E,9FB35674,9FB355CD,9FB355EB,9FB355EC,9FB355ED",
+      "status": "CAD_plane_restored_vertical_detail_pending",
+      "facade_plane_y": "-1.4833499207277225",
+      "kind": "sliding_terrace_door",
+      "v04_source": "V04_P1_V08_parked_leaf_1",
+      "v05_source": "V05_P1_V08_parked_leaf_1"
+    }
+  },
+  {
+    "name": "V07_P1_V08_sill",
+    "bb": [
+      [
+        4.13519,
+        -1.60335,
+        2.775
+      ],
+      [
+        7.94519,
+        -1.36335,
+        2.8
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V08",
+      "source_handles": "9FB355D5,9FB355D6,9FB35C1E,9FB35674,9FB355CD,9FB355EB,9FB355EC,9FB355ED",
+      "status": "CAD_plane_restored_vertical_detail_pending",
+      "facade_plane_y": "-1.4833499207277225",
+      "kind": "sliding_terrace_door",
+      "v04_source": "V04_P1_V08_sill",
+      "v05_source": "V05_P1_V08_sill"
+    }
+  },
+  {
+    "name": "V07_P1_V09_spandrel",
+    "bb": [
+      [
+        10.00519,
+        -2.25836,
+        2.8
+      ],
+      [
+        11.12019,
+        -2.10836,
+        3.125
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V09",
+      "source_handles": "9FB35676,9FB3567B",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "-2.18335569384279",
+      "kind": "fixed_glazing_provisional",
+      "v04_source": "V04_P1_V09_spandrel",
+      "v05_source": "V05_P1_V09_spandrel"
+    }
+  },
+  {
+    "name": "V07_P1_V09_lintel",
+    "bb": [
+      [
+        10.00519,
+        -2.25836,
+        4.75
+      ],
+      [
+        11.12019,
+        -2.10836,
+        4.84333
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V09",
+      "source_handles": "9FB35676,9FB3567B",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "-2.18335569384279",
+      "kind": "fixed_glazing_provisional",
+      "v04_source": "V04_P1_V09_lintel",
+      "v05_source": "V05_P1_V09_lintel"
+    }
+  },
+  {
+    "name": "V07_P1_V09_jamb_0",
+    "bb": [
+      [
+        10.00519,
+        -2.22336,
+        3.15
+      ],
+      [
+        10.05019,
+        -2.14336,
+        4.75
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V09",
+      "source_handles": "9FB35676,9FB3567B",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "-2.18335569384279",
+      "kind": "fixed_glazing_provisional",
+      "v04_source": "V04_P1_V09_jamb_0",
+      "v05_source": "V05_P1_V09_jamb_0"
+    }
+  },
+  {
+    "name": "V07_P1_V09_jamb_1",
+    "bb": [
+      [
+        11.07519,
+        -2.22336,
+        3.15
+      ],
+      [
+        11.12019,
+        -2.14336,
+        4.75
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V09",
+      "source_handles": "9FB35676,9FB3567B",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "-2.18335569384279",
+      "kind": "fixed_glazing_provisional",
+      "v04_source": "V04_P1_V09_jamb_1",
+      "v05_source": "V05_P1_V09_jamb_1"
+    }
+  },
+  {
+    "name": "V07_P1_V09_rail_0",
+    "bb": [
+      [
+        10.00519,
+        -2.22336,
+        3.15
+      ],
+      [
+        11.12019,
+        -2.14336,
+        3.195
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V09",
+      "source_handles": "9FB35676,9FB3567B",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "-2.18335569384279",
+      "kind": "fixed_glazing_provisional",
+      "v04_source": "V04_P1_V09_rail_0",
+      "v05_source": "V05_P1_V09_rail_0"
+    }
+  },
+  {
+    "name": "V07_P1_V09_rail_1",
+    "bb": [
+      [
+        10.00519,
+        -2.22336,
+        4.705
+      ],
+      [
+        11.12019,
+        -2.14336,
+        4.75
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V09",
+      "source_handles": "9FB35676,9FB3567B",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "-2.18335569384279",
+      "kind": "fixed_glazing_provisional",
+      "v04_source": "V04_P1_V09_rail_1",
+      "v05_source": "V05_P1_V09_rail_1"
+    }
+  },
+  {
+    "name": "V07_P1_V09_glass_0_0",
+    "bb": [
+      [
+        10.05019,
+        -2.19536,
+        3.195
+      ],
+      [
+        10.54469,
+        -2.18936,
+        4.705
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V09",
+      "source_handles": "9FB35676,9FB3567B",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "-2.18335569384279",
+      "kind": "fixed_glazing_provisional",
+      "v04_source": "V04_P1_V09_glass_0_0",
+      "v05_source": "V05_P1_V09_glass_0_0"
+    }
+  },
+  {
+    "name": "V07_P1_V09_glass_0_1",
+    "bb": [
+      [
+        10.05019,
+        -2.17736,
+        3.195
+      ],
+      [
+        10.54469,
+        -2.17136,
+        4.705
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V09",
+      "source_handles": "9FB35676,9FB3567B",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "-2.18335569384279",
+      "kind": "fixed_glazing_provisional",
+      "v04_source": "V04_P1_V09_glass_0_1",
+      "v05_source": "V05_P1_V09_glass_0_1"
+    }
+  },
+  {
+    "name": "V07_P1_V09_sash_0_0",
+    "bb": [
+      [
+        10.05019,
+        -2.21836,
+        3.195
+      ],
+      [
+        10.08519,
+        -2.14836,
+        4.705
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V09",
+      "source_handles": "9FB35676,9FB3567B",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "-2.18335569384279",
+      "kind": "fixed_glazing_provisional",
+      "v04_source": "V04_P1_V09_sash_0_0",
+      "v05_source": "V05_P1_V09_sash_0_0"
+    }
+  },
+  {
+    "name": "V07_P1_V09_sash_0_1",
+    "bb": [
+      [
+        10.50969,
+        -2.21836,
+        3.195
+      ],
+      [
+        10.54469,
+        -2.14836,
+        4.705
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V09",
+      "source_handles": "9FB35676,9FB3567B",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "-2.18335569384279",
+      "kind": "fixed_glazing_provisional",
+      "v04_source": "V04_P1_V09_sash_0_1",
+      "v05_source": "V05_P1_V09_sash_0_1"
+    }
+  },
+  {
+    "name": "V07_P1_V09_glass_1_0",
+    "bb": [
+      [
+        10.58069,
+        -2.19536,
+        3.195
+      ],
+      [
+        11.07519,
+        -2.18936,
+        4.705
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V09",
+      "source_handles": "9FB35676,9FB3567B",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "-2.18335569384279",
+      "kind": "fixed_glazing_provisional",
+      "v04_source": "V04_P1_V09_glass_1_0",
+      "v05_source": "V05_P1_V09_glass_1_0"
+    }
+  },
+  {
+    "name": "V07_P1_V09_glass_1_1",
+    "bb": [
+      [
+        10.58069,
+        -2.17736,
+        3.195
+      ],
+      [
+        11.07519,
+        -2.17136,
+        4.705
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V09",
+      "source_handles": "9FB35676,9FB3567B",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "-2.18335569384279",
+      "kind": "fixed_glazing_provisional",
+      "v04_source": "V04_P1_V09_glass_1_1",
+      "v05_source": "V05_P1_V09_glass_1_1"
+    }
+  },
+  {
+    "name": "V07_P1_V09_sash_1_0",
+    "bb": [
+      [
+        10.58069,
+        -2.21836,
+        3.195
+      ],
+      [
+        10.61569,
+        -2.14836,
+        4.705
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V09",
+      "source_handles": "9FB35676,9FB3567B",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "-2.18335569384279",
+      "kind": "fixed_glazing_provisional",
+      "v04_source": "V04_P1_V09_sash_1_0",
+      "v05_source": "V05_P1_V09_sash_1_0"
+    }
+  },
+  {
+    "name": "V07_P1_V09_sash_1_1",
+    "bb": [
+      [
+        11.04019,
+        -2.21836,
+        3.195
+      ],
+      [
+        11.07519,
+        -2.14836,
+        4.705
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V09",
+      "source_handles": "9FB35676,9FB3567B",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "-2.18335569384279",
+      "kind": "fixed_glazing_provisional",
+      "v04_source": "V04_P1_V09_sash_1_1",
+      "v05_source": "V05_P1_V09_sash_1_1"
+    }
+  },
+  {
+    "name": "V07_P1_V09_sill",
+    "bb": [
+      [
+        9.99019,
+        -2.30336,
+        3.125
+      ],
+      [
+        11.13519,
+        -2.06336,
+        3.15
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V09",
+      "source_handles": "9FB35676,9FB3567B",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "-2.18335569384279",
+      "kind": "fixed_glazing_provisional",
+      "v04_source": "V04_P1_V09_sill",
+      "v05_source": "V05_P1_V09_sill"
+    }
+  },
+  {
+    "name": "V07_P1_V09_blackout_cassette",
+    "bb": [
+      [
+        10.03519,
+        -2.28336,
+        4.65
+      ],
+      [
+        11.09019,
+        -2.22336,
+        4.705
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V09",
+      "source_handles": "9FB35676,9FB3567B",
+      "status": "retracted_blind_placeholder_dimensions_provisional",
+      "facade_plane_y": "-2.18335569384279",
+      "kind": "fixed_glazing_provisional",
+      "v04_source": "V04_P1_V09_blackout_cassette",
+      "v05_source": "V05_P1_V09_blackout_cassette"
+    }
+  },
+  {
+    "name": "V07_P1_V10_spandrel",
+    "bb": [
+      [
+        9.97019,
+        4.21565,
+        2.8
+      ],
+      [
+        10.97019,
+        4.36565,
+        3.125
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V10",
+      "source_handles": "9FB3569F,9FB356A0",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "4.2906519479001695",
+      "kind": "fixed_glazing_provisional",
+      "v04_source": "V04_P1_V10_spandrel",
+      "v05_source": "V05_P1_V10_spandrel"
+    }
+  },
+  {
+    "name": "V07_P1_V10_lintel",
+    "bb": [
+      [
+        9.97019,
+        4.21565,
+        4.75
+      ],
+      [
+        10.97019,
+        4.36565,
+        4.94708
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V10",
+      "source_handles": "9FB3569F,9FB356A0",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "4.2906519479001695",
+      "kind": "fixed_glazing_provisional",
+      "v04_source": "V04_P1_V10_lintel",
+      "v05_source": "V05_P1_V10_lintel"
+    }
+  },
+  {
+    "name": "V07_P1_V10_jamb_0",
+    "bb": [
+      [
+        9.97019,
+        4.25065,
+        3.15
+      ],
+      [
+        10.01519,
+        4.33065,
+        4.75
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V10",
+      "source_handles": "9FB3569F,9FB356A0",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "4.2906519479001695",
+      "kind": "fixed_glazing_provisional",
+      "v04_source": "V04_P1_V10_jamb_0",
+      "v05_source": "V05_P1_V10_jamb_0"
+    }
+  },
+  {
+    "name": "V07_P1_V10_jamb_1",
+    "bb": [
+      [
+        10.92519,
+        4.25065,
+        3.15
+      ],
+      [
+        10.97019,
+        4.33065,
+        4.75
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V10",
+      "source_handles": "9FB3569F,9FB356A0",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "4.2906519479001695",
+      "kind": "fixed_glazing_provisional",
+      "v04_source": "V04_P1_V10_jamb_1",
+      "v05_source": "V05_P1_V10_jamb_1"
+    }
+  },
+  {
+    "name": "V07_P1_V10_rail_0",
+    "bb": [
+      [
+        9.97019,
+        4.25065,
+        3.15
+      ],
+      [
+        10.97019,
+        4.33065,
+        3.195
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V10",
+      "source_handles": "9FB3569F,9FB356A0",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "4.2906519479001695",
+      "kind": "fixed_glazing_provisional",
+      "v04_source": "V04_P1_V10_rail_0",
+      "v05_source": "V05_P1_V10_rail_0"
+    }
+  },
+  {
+    "name": "V07_P1_V10_rail_1",
+    "bb": [
+      [
+        9.97019,
+        4.25065,
+        4.705
+      ],
+      [
+        10.97019,
+        4.33065,
+        4.75
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V10",
+      "source_handles": "9FB3569F,9FB356A0",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "4.2906519479001695",
+      "kind": "fixed_glazing_provisional",
+      "v04_source": "V04_P1_V10_rail_1",
+      "v05_source": "V05_P1_V10_rail_1"
+    }
+  },
+  {
+    "name": "V07_P1_V10_glass_0_0",
+    "bb": [
+      [
+        10.01519,
+        4.27865,
+        3.195
+      ],
+      [
+        10.45219,
+        4.28465,
+        4.705
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V10",
+      "source_handles": "9FB3569F,9FB356A0",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "4.2906519479001695",
+      "kind": "fixed_glazing_provisional",
+      "v04_source": "V04_P1_V10_glass_0_0",
+      "v05_source": "V05_P1_V10_glass_0_0"
+    }
+  },
+  {
+    "name": "V07_P1_V10_glass_0_1",
+    "bb": [
+      [
+        10.01519,
+        4.29665,
+        3.195
+      ],
+      [
+        10.45219,
+        4.30265,
+        4.705
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V10",
+      "source_handles": "9FB3569F,9FB356A0",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "4.2906519479001695",
+      "kind": "fixed_glazing_provisional",
+      "v04_source": "V04_P1_V10_glass_0_1",
+      "v05_source": "V05_P1_V10_glass_0_1"
+    }
+  },
+  {
+    "name": "V07_P1_V10_sash_0_0",
+    "bb": [
+      [
+        10.01519,
+        4.25565,
+        3.195
+      ],
+      [
+        10.05019,
+        4.32565,
+        4.705
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V10",
+      "source_handles": "9FB3569F,9FB356A0",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "4.2906519479001695",
+      "kind": "fixed_glazing_provisional",
+      "v04_source": "V04_P1_V10_sash_0_0",
+      "v05_source": "V05_P1_V10_sash_0_0"
+    }
+  },
+  {
+    "name": "V07_P1_V10_sash_0_1",
+    "bb": [
+      [
+        10.41719,
+        4.25565,
+        3.195
+      ],
+      [
+        10.45219,
+        4.32565,
+        4.705
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V10",
+      "source_handles": "9FB3569F,9FB356A0",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "4.2906519479001695",
+      "kind": "fixed_glazing_provisional",
+      "v04_source": "V04_P1_V10_sash_0_1",
+      "v05_source": "V05_P1_V10_sash_0_1"
+    }
+  },
+  {
+    "name": "V07_P1_V10_glass_1_0",
+    "bb": [
+      [
+        10.48819,
+        4.27865,
+        3.195
+      ],
+      [
+        10.92519,
+        4.28465,
+        4.705
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V10",
+      "source_handles": "9FB3569F,9FB356A0",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "4.2906519479001695",
+      "kind": "fixed_glazing_provisional",
+      "v04_source": "V04_P1_V10_glass_1_0",
+      "v05_source": "V05_P1_V10_glass_1_0"
+    }
+  },
+  {
+    "name": "V07_P1_V10_glass_1_1",
+    "bb": [
+      [
+        10.48819,
+        4.29665,
+        3.195
+      ],
+      [
+        10.92519,
+        4.30265,
+        4.705
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V10",
+      "source_handles": "9FB3569F,9FB356A0",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "4.2906519479001695",
+      "kind": "fixed_glazing_provisional",
+      "v04_source": "V04_P1_V10_glass_1_1",
+      "v05_source": "V05_P1_V10_glass_1_1"
+    }
+  },
+  {
+    "name": "V07_P1_V10_sash_1_0",
+    "bb": [
+      [
+        10.48819,
+        4.25565,
+        3.195
+      ],
+      [
+        10.52319,
+        4.32565,
+        4.705
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V10",
+      "source_handles": "9FB3569F,9FB356A0",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "4.2906519479001695",
+      "kind": "fixed_glazing_provisional",
+      "v04_source": "V04_P1_V10_sash_1_0",
+      "v05_source": "V05_P1_V10_sash_1_0"
+    }
+  },
+  {
+    "name": "V07_P1_V10_sash_1_1",
+    "bb": [
+      [
+        10.89019,
+        4.25565,
+        3.195
+      ],
+      [
+        10.92519,
+        4.32565,
+        4.705
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V10",
+      "source_handles": "9FB3569F,9FB356A0",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "4.2906519479001695",
+      "kind": "fixed_glazing_provisional",
+      "v04_source": "V04_P1_V10_sash_1_1",
+      "v05_source": "V05_P1_V10_sash_1_1"
+    }
+  },
+  {
+    "name": "V07_P1_V10_sill",
+    "bb": [
+      [
+        9.95519,
+        4.17065,
+        3.125
+      ],
+      [
+        10.98519,
+        4.41065,
+        3.15
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V10",
+      "source_handles": "9FB3569F,9FB356A0",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "4.2906519479001695",
+      "kind": "fixed_glazing_provisional",
+      "v04_source": "V04_P1_V10_sill",
+      "v05_source": "V05_P1_V10_sill"
+    }
+  },
+  {
+    "name": "V07_P1_V10_blackout_cassette",
+    "bb": [
+      [
+        10.00019,
+        4.19065,
+        4.65
+      ],
+      [
+        10.94019,
+        4.25065,
+        4.705
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V10",
+      "source_handles": "9FB3569F,9FB356A0",
+      "status": "retracted_blind_placeholder_dimensions_provisional",
+      "facade_plane_y": "4.2906519479001695",
+      "kind": "fixed_glazing_provisional",
+      "v04_source": "V04_P1_V10_blackout_cassette",
+      "v05_source": "V05_P1_V10_blackout_cassette"
+    }
+  },
+  {
+    "name": "V07_P1_V11_spandrel",
+    "bb": [
+      [
+        8.20019,
+        -2.25836,
+        2.8
+      ],
+      [
+        9.78519,
+        -2.10836,
+        3.125
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V11",
+      "source_handles": "9FB35878,9FB35879",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "-2.183355693860517",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V11_spandrel",
+      "v05_source": "V05_P1_V11_spandrel"
+    }
+  },
+  {
+    "name": "V07_P1_V11_lintel",
+    "bb": [
+      [
+        8.20019,
+        -2.25836,
+        4.75
+      ],
+      [
+        9.78519,
+        -2.10836,
+        4.84333
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V11",
+      "source_handles": "9FB35878,9FB35879",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "-2.183355693860517",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V11_lintel",
+      "v05_source": "V05_P1_V11_lintel"
+    }
+  },
+  {
+    "name": "V07_P1_V11_jamb_0",
+    "bb": [
+      [
+        8.20019,
+        -2.22336,
+        3.15
+      ],
+      [
+        8.24519,
+        -2.14336,
+        4.75
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V11",
+      "source_handles": "9FB35878,9FB35879",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "-2.183355693860517",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V11_jamb_0",
+      "v05_source": "V05_P1_V11_jamb_0"
+    }
+  },
+  {
+    "name": "V07_P1_V11_jamb_1",
+    "bb": [
+      [
+        9.74019,
+        -2.22336,
+        3.15
+      ],
+      [
+        9.78519,
+        -2.14336,
+        4.75
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V11",
+      "source_handles": "9FB35878,9FB35879",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "-2.183355693860517",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V11_jamb_1",
+      "v05_source": "V05_P1_V11_jamb_1"
+    }
+  },
+  {
+    "name": "V07_P1_V11_rail_0",
+    "bb": [
+      [
+        8.20019,
+        -2.22336,
+        3.15
+      ],
+      [
+        9.78519,
+        -2.14336,
+        3.195
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V11",
+      "source_handles": "9FB35878,9FB35879",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "-2.183355693860517",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V11_rail_0",
+      "v05_source": "V05_P1_V11_rail_0"
+    }
+  },
+  {
+    "name": "V07_P1_V11_rail_1",
+    "bb": [
+      [
+        8.20019,
+        -2.22336,
+        4.705
+      ],
+      [
+        9.78519,
+        -2.14336,
+        4.75
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V11",
+      "source_handles": "9FB35878,9FB35879",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "-2.183355693860517",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V11_rail_1",
+      "v05_source": "V05_P1_V11_rail_1"
+    }
+  },
+  {
+    "name": "V07_P1_V11_glass_0_0",
+    "bb": [
+      [
+        8.24519,
+        -2.19536,
+        3.195
+      ],
+      [
+        8.97469,
+        -2.18936,
+        4.705
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V11",
+      "source_handles": "9FB35878,9FB35879",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "-2.183355693860517",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V11_glass_0_0",
+      "v05_source": "V05_P1_V11_glass_0_0"
+    }
+  },
+  {
+    "name": "V07_P1_V11_glass_0_1",
+    "bb": [
+      [
+        8.24519,
+        -2.17736,
+        3.195
+      ],
+      [
+        8.97469,
+        -2.17136,
+        4.705
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V11",
+      "source_handles": "9FB35878,9FB35879",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "-2.183355693860517",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V11_glass_0_1",
+      "v05_source": "V05_P1_V11_glass_0_1"
+    }
+  },
+  {
+    "name": "V07_P1_V11_sash_0_0",
+    "bb": [
+      [
+        8.24519,
+        -2.21836,
+        3.195
+      ],
+      [
+        8.28019,
+        -2.14836,
+        4.705
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V11",
+      "source_handles": "9FB35878,9FB35879",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "-2.183355693860517",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V11_sash_0_0",
+      "v05_source": "V05_P1_V11_sash_0_0"
+    }
+  },
+  {
+    "name": "V07_P1_V11_sash_0_1",
+    "bb": [
+      [
+        8.93969,
+        -2.21836,
+        3.195
+      ],
+      [
+        8.97469,
+        -2.14836,
+        4.705
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V11",
+      "source_handles": "9FB35878,9FB35879",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "-2.183355693860517",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V11_sash_0_1",
+      "v05_source": "V05_P1_V11_sash_0_1"
+    }
+  },
+  {
+    "name": "V07_P1_V11_glass_1_0",
+    "bb": [
+      [
+        9.01069,
+        -2.19536,
+        3.195
+      ],
+      [
+        9.74019,
+        -2.18936,
+        4.705
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V11",
+      "source_handles": "9FB35878,9FB35879",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "-2.183355693860517",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V11_glass_1_0",
+      "v05_source": "V05_P1_V11_glass_1_0"
+    }
+  },
+  {
+    "name": "V07_P1_V11_glass_1_1",
+    "bb": [
+      [
+        9.01069,
+        -2.17736,
+        3.195
+      ],
+      [
+        9.74019,
+        -2.17136,
+        4.705
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V11",
+      "source_handles": "9FB35878,9FB35879",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "-2.183355693860517",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V11_glass_1_1",
+      "v05_source": "V05_P1_V11_glass_1_1"
+    }
+  },
+  {
+    "name": "V07_P1_V11_sash_1_0",
+    "bb": [
+      [
+        9.01069,
+        -2.21836,
+        3.195
+      ],
+      [
+        9.04569,
+        -2.14836,
+        4.705
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V11",
+      "source_handles": "9FB35878,9FB35879",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "-2.183355693860517",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V11_sash_1_0",
+      "v05_source": "V05_P1_V11_sash_1_0"
+    }
+  },
+  {
+    "name": "V07_P1_V11_sash_1_1",
+    "bb": [
+      [
+        9.70519,
+        -2.21836,
+        3.195
+      ],
+      [
+        9.74019,
+        -2.14836,
+        4.705
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V11",
+      "source_handles": "9FB35878,9FB35879",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "-2.183355693860517",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V11_sash_1_1",
+      "v05_source": "V05_P1_V11_sash_1_1"
+    }
+  },
+  {
+    "name": "V07_P1_V11_sill",
+    "bb": [
+      [
+        8.18519,
+        -2.30336,
+        3.125
+      ],
+      [
+        9.80019,
+        -2.06336,
+        3.15
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V11",
+      "source_handles": "9FB35878,9FB35879",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "-2.183355693860517",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V11_sill",
+      "v05_source": "V05_P1_V11_sill"
+    }
+  },
+  {
+    "name": "V07_P1_V11_blackout_cassette",
+    "bb": [
+      [
+        8.23019,
+        -2.28336,
+        4.65
+      ],
+      [
+        9.75519,
+        -2.22336,
+        4.705
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V11",
+      "source_handles": "9FB35878,9FB35879",
+      "status": "retracted_blind_placeholder_dimensions_provisional",
+      "facade_plane_y": "-2.183355693860517",
+      "kind": "low_sill_window",
+      "v04_source": "V04_P1_V11_blackout_cassette",
+      "v05_source": "V05_P1_V11_blackout_cassette"
+    }
+  },
+  {
+    "name": "V07_P1_V12_spandrel",
+    "bb": [
+      [
+        4.13019,
+        4.11564,
+        2.8
+      ],
+      [
+        5.90019,
+        4.26564,
+        3.825
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V12",
+      "source_handles": "9FB35ADE,9FB35ADF",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "4.190643018695965",
+      "kind": "horizontal_window",
+      "v04_source": "V04_P1_V12_spandrel",
+      "v05_source": "V05_P1_V12_spandrel"
+    }
+  },
+  {
+    "name": "V07_P1_V12_lintel",
+    "bb": [
+      [
+        4.13019,
+        4.11564,
+        4.45
+      ],
+      [
+        5.90019,
+        4.26564,
+        4.97503
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V12",
+      "source_handles": "9FB35ADE,9FB35ADF",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "4.190643018695965",
+      "kind": "horizontal_window",
+      "v04_source": "V04_P1_V12_lintel",
+      "v05_source": "V05_P1_V12_lintel"
+    }
+  },
+  {
+    "name": "V07_P1_V12_jamb_0",
+    "bb": [
+      [
+        4.13019,
+        4.15064,
+        3.85
+      ],
+      [
+        4.17519,
+        4.23064,
+        4.45
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V12",
+      "source_handles": "9FB35ADE,9FB35ADF",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "4.190643018695965",
+      "kind": "horizontal_window",
+      "v04_source": "V04_P1_V12_jamb_0",
+      "v05_source": "V05_P1_V12_jamb_0"
+    }
+  },
+  {
+    "name": "V07_P1_V12_jamb_1",
+    "bb": [
+      [
+        5.85519,
+        4.15064,
+        3.85
+      ],
+      [
+        5.90019,
+        4.23064,
+        4.45
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V12",
+      "source_handles": "9FB35ADE,9FB35ADF",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "4.190643018695965",
+      "kind": "horizontal_window",
+      "v04_source": "V04_P1_V12_jamb_1",
+      "v05_source": "V05_P1_V12_jamb_1"
+    }
+  },
+  {
+    "name": "V07_P1_V12_rail_0",
+    "bb": [
+      [
+        4.13019,
+        4.15064,
+        3.85
+      ],
+      [
+        5.90019,
+        4.23064,
+        3.895
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V12",
+      "source_handles": "9FB35ADE,9FB35ADF",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "4.190643018695965",
+      "kind": "horizontal_window",
+      "v04_source": "V04_P1_V12_rail_0",
+      "v05_source": "V05_P1_V12_rail_0"
+    }
+  },
+  {
+    "name": "V07_P1_V12_rail_1",
+    "bb": [
+      [
+        4.13019,
+        4.15064,
+        4.405
+      ],
+      [
+        5.90019,
+        4.23064,
+        4.45
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V12",
+      "source_handles": "9FB35ADE,9FB35ADF",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "4.190643018695965",
+      "kind": "horizontal_window",
+      "v04_source": "V04_P1_V12_rail_1",
+      "v05_source": "V05_P1_V12_rail_1"
+    }
+  },
+  {
+    "name": "V07_P1_V12_glass_0_0",
+    "bb": [
+      [
+        4.17519,
+        4.17864,
+        3.895
+      ],
+      [
+        4.99719,
+        4.18464,
+        4.405
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V12",
+      "source_handles": "9FB35ADE,9FB35ADF",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "4.190643018695965",
+      "kind": "horizontal_window",
+      "v04_source": "V04_P1_V12_glass_0_0",
+      "v05_source": "V05_P1_V12_glass_0_0"
+    }
+  },
+  {
+    "name": "V07_P1_V12_glass_0_1",
+    "bb": [
+      [
+        4.17519,
+        4.19664,
+        3.895
+      ],
+      [
+        4.99719,
+        4.20264,
+        4.405
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V12",
+      "source_handles": "9FB35ADE,9FB35ADF",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "4.190643018695965",
+      "kind": "horizontal_window",
+      "v04_source": "V04_P1_V12_glass_0_1",
+      "v05_source": "V05_P1_V12_glass_0_1"
+    }
+  },
+  {
+    "name": "V07_P1_V12_sash_0_0",
+    "bb": [
+      [
+        4.17519,
+        4.15564,
+        3.895
+      ],
+      [
+        4.21019,
+        4.22564,
+        4.405
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V12",
+      "source_handles": "9FB35ADE,9FB35ADF",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "4.190643018695965",
+      "kind": "horizontal_window",
+      "v04_source": "V04_P1_V12_sash_0_0",
+      "v05_source": "V05_P1_V12_sash_0_0"
+    }
+  },
+  {
+    "name": "V07_P1_V12_sash_0_1",
+    "bb": [
+      [
+        4.96219,
+        4.15564,
+        3.895
+      ],
+      [
+        4.99719,
+        4.22564,
+        4.405
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V12",
+      "source_handles": "9FB35ADE,9FB35ADF",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "4.190643018695965",
+      "kind": "horizontal_window",
+      "v04_source": "V04_P1_V12_sash_0_1",
+      "v05_source": "V05_P1_V12_sash_0_1"
+    }
+  },
+  {
+    "name": "V07_P1_V12_glass_1_0",
+    "bb": [
+      [
+        5.03319,
+        4.17864,
+        3.895
+      ],
+      [
+        5.85519,
+        4.18464,
+        4.405
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V12",
+      "source_handles": "9FB35ADE,9FB35ADF",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "4.190643018695965",
+      "kind": "horizontal_window",
+      "v04_source": "V04_P1_V12_glass_1_0",
+      "v05_source": "V05_P1_V12_glass_1_0"
+    }
+  },
+  {
+    "name": "V07_P1_V12_glass_1_1",
+    "bb": [
+      [
+        5.03319,
+        4.19664,
+        3.895
+      ],
+      [
+        5.85519,
+        4.20264,
+        4.405
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V12",
+      "source_handles": "9FB35ADE,9FB35ADF",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "4.190643018695965",
+      "kind": "horizontal_window",
+      "v04_source": "V04_P1_V12_glass_1_1",
+      "v05_source": "V05_P1_V12_glass_1_1"
+    }
+  },
+  {
+    "name": "V07_P1_V12_sash_1_0",
+    "bb": [
+      [
+        5.03319,
+        4.15564,
+        3.895
+      ],
+      [
+        5.06819,
+        4.22564,
+        4.405
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V12",
+      "source_handles": "9FB35ADE,9FB35ADF",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "4.190643018695965",
+      "kind": "horizontal_window",
+      "v04_source": "V04_P1_V12_sash_1_0",
+      "v05_source": "V05_P1_V12_sash_1_0"
+    }
+  },
+  {
+    "name": "V07_P1_V12_sash_1_1",
+    "bb": [
+      [
+        5.82019,
+        4.15564,
+        3.895
+      ],
+      [
+        5.85519,
+        4.22564,
+        4.405
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V12",
+      "source_handles": "9FB35ADE,9FB35ADF",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "4.190643018695965",
+      "kind": "horizontal_window",
+      "v04_source": "V04_P1_V12_sash_1_1",
+      "v05_source": "V05_P1_V12_sash_1_1"
+    }
+  },
+  {
+    "name": "V07_P1_V12_sill",
+    "bb": [
+      [
+        4.11519,
+        4.07064,
+        3.825
+      ],
+      [
+        5.91519,
+        4.31064,
+        3.85
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V12",
+      "source_handles": "9FB35ADE,9FB35ADF",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "4.190643018695965",
+      "kind": "horizontal_window",
+      "v04_source": "V04_P1_V12_sill",
+      "v05_source": "V05_P1_V12_sill"
+    }
+  },
+  {
+    "name": "V07_P1_V12_blackout_cassette",
+    "bb": [
+      [
+        4.16019,
+        4.09064,
+        4.35
+      ],
+      [
+        5.87019,
+        4.15064,
+        4.405
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V12",
+      "source_handles": "9FB35ADE,9FB35ADF",
+      "status": "retracted_blind_placeholder_dimensions_provisional",
+      "facade_plane_y": "4.190643018695965",
+      "kind": "horizontal_window",
+      "v04_source": "V04_P1_V12_blackout_cassette",
+      "v05_source": "V05_P1_V12_blackout_cassette"
+    }
+  },
+  {
+    "name": "V07_P1_V13_spandrel",
+    "bb": [
+      [
+        6.13019,
+        4.11564,
+        2.8
+      ],
+      [
+        7.90019,
+        4.26564,
+        3.825
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V13",
+      "source_handles": "9FB35AE3,9FB35AE4",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "4.1906430186992365",
+      "kind": "horizontal_window",
+      "v04_source": "V04_P1_V13_spandrel",
+      "v05_source": "V05_P1_V13_spandrel"
+    }
+  },
+  {
+    "name": "V07_P1_V13_lintel",
+    "bb": [
+      [
+        6.13019,
+        4.11564,
+        4.45
+      ],
+      [
+        7.90019,
+        4.26564,
+        4.97503
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V13",
+      "source_handles": "9FB35AE3,9FB35AE4",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "4.1906430186992365",
+      "kind": "horizontal_window",
+      "v04_source": "V04_P1_V13_lintel",
+      "v05_source": "V05_P1_V13_lintel"
+    }
+  },
+  {
+    "name": "V07_P1_V13_jamb_0",
+    "bb": [
+      [
+        6.13019,
+        4.15064,
+        3.85
+      ],
+      [
+        6.17519,
+        4.23064,
+        4.45
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V13",
+      "source_handles": "9FB35AE3,9FB35AE4",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "4.1906430186992365",
+      "kind": "horizontal_window",
+      "v04_source": "V04_P1_V13_jamb_0",
+      "v05_source": "V05_P1_V13_jamb_0"
+    }
+  },
+  {
+    "name": "V07_P1_V13_jamb_1",
+    "bb": [
+      [
+        7.85519,
+        4.15064,
+        3.85
+      ],
+      [
+        7.90019,
+        4.23064,
+        4.45
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V13",
+      "source_handles": "9FB35AE3,9FB35AE4",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "4.1906430186992365",
+      "kind": "horizontal_window",
+      "v04_source": "V04_P1_V13_jamb_1",
+      "v05_source": "V05_P1_V13_jamb_1"
+    }
+  },
+  {
+    "name": "V07_P1_V13_rail_0",
+    "bb": [
+      [
+        6.13019,
+        4.15064,
+        3.85
+      ],
+      [
+        7.90019,
+        4.23064,
+        3.895
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V13",
+      "source_handles": "9FB35AE3,9FB35AE4",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "4.1906430186992365",
+      "kind": "horizontal_window",
+      "v04_source": "V04_P1_V13_rail_0",
+      "v05_source": "V05_P1_V13_rail_0"
+    }
+  },
+  {
+    "name": "V07_P1_V13_rail_1",
+    "bb": [
+      [
+        6.13019,
+        4.15064,
+        4.405
+      ],
+      [
+        7.90019,
+        4.23064,
+        4.45
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V13",
+      "source_handles": "9FB35AE3,9FB35AE4",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "4.1906430186992365",
+      "kind": "horizontal_window",
+      "v04_source": "V04_P1_V13_rail_1",
+      "v05_source": "V05_P1_V13_rail_1"
+    }
+  },
+  {
+    "name": "V07_P1_V13_glass_0_0",
+    "bb": [
+      [
+        6.17519,
+        4.17864,
+        3.895
+      ],
+      [
+        6.99719,
+        4.18464,
+        4.405
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V13",
+      "source_handles": "9FB35AE3,9FB35AE4",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "4.1906430186992365",
+      "kind": "horizontal_window",
+      "v04_source": "V04_P1_V13_glass_0_0",
+      "v05_source": "V05_P1_V13_glass_0_0"
+    }
+  },
+  {
+    "name": "V07_P1_V13_glass_0_1",
+    "bb": [
+      [
+        6.17519,
+        4.19664,
+        3.895
+      ],
+      [
+        6.99719,
+        4.20264,
+        4.405
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V13",
+      "source_handles": "9FB35AE3,9FB35AE4",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "4.1906430186992365",
+      "kind": "horizontal_window",
+      "v04_source": "V04_P1_V13_glass_0_1",
+      "v05_source": "V05_P1_V13_glass_0_1"
+    }
+  },
+  {
+    "name": "V07_P1_V13_sash_0_0",
+    "bb": [
+      [
+        6.17519,
+        4.15564,
+        3.895
+      ],
+      [
+        6.21019,
+        4.22564,
+        4.405
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V13",
+      "source_handles": "9FB35AE3,9FB35AE4",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "4.1906430186992365",
+      "kind": "horizontal_window",
+      "v04_source": "V04_P1_V13_sash_0_0",
+      "v05_source": "V05_P1_V13_sash_0_0"
+    }
+  },
+  {
+    "name": "V07_P1_V13_sash_0_1",
+    "bb": [
+      [
+        6.96219,
+        4.15564,
+        3.895
+      ],
+      [
+        6.99719,
+        4.22564,
+        4.405
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V13",
+      "source_handles": "9FB35AE3,9FB35AE4",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "4.1906430186992365",
+      "kind": "horizontal_window",
+      "v04_source": "V04_P1_V13_sash_0_1",
+      "v05_source": "V05_P1_V13_sash_0_1"
+    }
+  },
+  {
+    "name": "V07_P1_V13_glass_1_0",
+    "bb": [
+      [
+        7.03319,
+        4.17864,
+        3.895
+      ],
+      [
+        7.85519,
+        4.18464,
+        4.405
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V13",
+      "source_handles": "9FB35AE3,9FB35AE4",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "4.1906430186992365",
+      "kind": "horizontal_window",
+      "v04_source": "V04_P1_V13_glass_1_0",
+      "v05_source": "V05_P1_V13_glass_1_0"
+    }
+  },
+  {
+    "name": "V07_P1_V13_glass_1_1",
+    "bb": [
+      [
+        7.03319,
+        4.19664,
+        3.895
+      ],
+      [
+        7.85519,
+        4.20264,
+        4.405
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V13",
+      "source_handles": "9FB35AE3,9FB35AE4",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "4.1906430186992365",
+      "kind": "horizontal_window",
+      "v04_source": "V04_P1_V13_glass_1_1",
+      "v05_source": "V05_P1_V13_glass_1_1"
+    }
+  },
+  {
+    "name": "V07_P1_V13_sash_1_0",
+    "bb": [
+      [
+        7.03319,
+        4.15564,
+        3.895
+      ],
+      [
+        7.06819,
+        4.22564,
+        4.405
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V13",
+      "source_handles": "9FB35AE3,9FB35AE4",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "4.1906430186992365",
+      "kind": "horizontal_window",
+      "v04_source": "V04_P1_V13_sash_1_0",
+      "v05_source": "V05_P1_V13_sash_1_0"
+    }
+  },
+  {
+    "name": "V07_P1_V13_sash_1_1",
+    "bb": [
+      [
+        7.82019,
+        4.15564,
+        3.895
+      ],
+      [
+        7.85519,
+        4.22564,
+        4.405
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V13",
+      "source_handles": "9FB35AE3,9FB35AE4",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "4.1906430186992365",
+      "kind": "horizontal_window",
+      "v04_source": "V04_P1_V13_sash_1_1",
+      "v05_source": "V05_P1_V13_sash_1_1"
+    }
+  },
+  {
+    "name": "V07_P1_V13_sill",
+    "bb": [
+      [
+        6.11519,
+        4.07064,
+        3.825
+      ],
+      [
+        7.91519,
+        4.31064,
+        3.85
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V13",
+      "source_handles": "9FB35AE3,9FB35AE4",
+      "status": "CAD_plan_width_with_provisional_typology_and_heights",
+      "facade_plane_y": "4.1906430186992365",
+      "kind": "horizontal_window",
+      "v04_source": "V04_P1_V13_sill",
+      "v05_source": "V05_P1_V13_sill"
+    }
+  },
+  {
+    "name": "V07_P1_V13_blackout_cassette",
+    "bb": [
+      [
+        6.16019,
+        4.09064,
+        4.35
+      ],
+      [
+        7.87019,
+        4.15064,
+        4.405
+      ]
+    ],
+    "props": {
+      "opening_id": "P1_V13",
+      "source_handles": "9FB35AE3,9FB35AE4",
+      "status": "retracted_blind_placeholder_dimensions_provisional",
+      "facade_plane_y": "4.1906430186992365",
+      "kind": "horizontal_window",
+      "v04_source": "V04_P1_V13_blackout_cassette",
+      "v05_source": "V05_P1_V13_blackout_cassette"
+    }
+  }
+]

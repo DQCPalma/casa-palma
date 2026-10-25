@@ -31,3 +31,10 @@ __pycache__/
 
 # Reproducible lossless 4K masters; gallery JPGs and hashes are versioned.
 model/visual-v06/originals/
+
+# Reproducible v07 lossless renders retained locally
+model/visual-v07/originals/
+
+# Lossless production renders and local recovery snapshot
+model/visual-v08/originals/
+model/blender/*_session_*.blend

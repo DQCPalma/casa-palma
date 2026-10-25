@@ -1,0 +1,544 @@
+[
+  {
+    "id": "hall-a",
+    "room": "Hall e escadas",
+    "floor": "P0",
+    "scene": "CP_V07_P0",
+    "camera": "V07_CAM_hall-a",
+    "position": [
+      8.95,
+      -2.0,
+      1.55
+    ],
+    "target": [
+      10.1,
+      0.9,
+      1.4
+    ],
+    "lens": 19,
+    "status": "preview_pending_review",
+    "limitations": [
+      "Vertical levels and selected fixture details remain provisional"
+    ]
+  },
+  {
+    "id": "hall-b",
+    "room": "Hall e escadas",
+    "floor": "P0",
+    "scene": "CP_V07_P0",
+    "camera": "V07_CAM_hall-b",
+    "position": [
+      4.5,
+      -1.65,
+      1.55
+    ],
+    "target": [
+      8.9,
+      -1.6,
+      1.3
+    ],
+    "lens": 22,
+    "status": "preview_pending_review",
+    "limitations": [
+      "Vertical levels and selected fixture details remain provisional"
+    ]
+  },
+  {
+    "id": "suite-a",
+    "room": "Suite principal",
+    "floor": "P0",
+    "scene": "CP_V07_P0",
+    "camera": "V07_CAM_suite-a",
+    "position": [
+      4.75,
+      2.75,
+      1.5
+    ],
+    "target": [
+      2.45,
+      1.45,
+      0.85
+    ],
+    "lens": 23,
+    "status": "preview_pending_review",
+    "limitations": [
+      "Vertical levels and selected fixture details remain provisional"
+    ]
+  },
+  {
+    "id": "suite-b",
+    "room": "Suite principal",
+    "floor": "P0",
+    "scene": "CP_V07_P0",
+    "camera": "V07_CAM_suite-b",
+    "position": [
+      4.65,
+      0.3,
+      1.55
+    ],
+    "target": [
+      2.4,
+      2,
+      1
+    ],
+    "lens": 22,
+    "status": "preview_pending_review",
+    "limitations": [
+      "Vertical levels and selected fixture details remain provisional"
+    ]
+  },
+  {
+    "id": "children-a",
+    "room": "Quarto das criancas",
+    "floor": "P0",
+    "scene": "CP_V07_P0",
+    "camera": "V07_CAM_children-a",
+    "position": [
+      5.35,
+      0.15,
+      1.45
+    ],
+    "target": [
+      6.85,
+      1.65,
+      0.85
+    ],
+    "lens": 19,
+    "status": "preview_pending_review",
+    "limitations": [
+      "Vertical levels and selected fixture details remain provisional"
+    ]
+  },
+  {
+    "id": "children-b",
+    "room": "Quarto das criancas",
+    "floor": "P0",
+    "scene": "CP_V07_P0",
+    "camera": "V07_CAM_children-b",
+    "position": [
+      7.7,
+      2.95,
+      1.45
+    ],
+    "target": [
+      6.2,
+      0.7,
+      0.8
+    ],
+    "lens": 20,
+    "status": "preview_pending_review",
+    "limitations": [
+      "Vertical levels and selected fixture details remain provisional"
+    ]
+  },
+  {
+    "id": "wc-master-a",
+    "room": "WC principal",
+    "floor": "P0",
+    "scene": "CP_V07_P0",
+    "camera": "V07_CAM_wc-master-a",
+    "position": [
+      3.77,
+      -1.95,
+      1.4
+    ],
+    "target": [
+      2.4,
+      -0.9,
+      1
+    ],
+    "lens": 16,
+    "status": "preview_pending_review",
+    "limitations": [
+      "Vertical levels and selected fixture details remain provisional"
+    ]
+  },
+  {
+    "id": "wc-master-b",
+    "room": "WC principal",
+    "floor": "P0",
+    "scene": "CP_V07_P0",
+    "camera": "V07_CAM_wc-master-b",
+    "position": [
+      2.48,
+      -2.0,
+      1.45
+    ],
+    "target": [
+      3.5,
+      -0.8,
+      1.1
+    ],
+    "lens": 16,
+    "status": "preview_pending_review",
+    "limitations": [
+      "Vertical levels and selected fixture details remain provisional"
+    ]
+  },
+  {
+    "id": "wc-child-a",
+    "room": "WC das criancas",
+    "floor": "P0",
+    "scene": "CP_V07_P0",
+    "camera": "V07_CAM_wc-child-a",
+    "position": [
+      8.4,
+      2.95,
+      1.45
+    ],
+    "target": [
+      9.9,
+      1.7,
+      1
+    ],
+    "lens": 18,
+    "status": "preview_pending_review",
+    "limitations": [
+      "Vertical levels and selected fixture details remain provisional"
+    ]
+  },
+  {
+    "id": "wc-child-b",
+    "room": "WC das criancas",
+    "floor": "P0",
+    "scene": "CP_V07_P0",
+    "camera": "V07_CAM_wc-child-b",
+    "position": [
+      10.8,
+      2.95,
+      1.45
+    ],
+    "target": [
+      8.8,
+      1.65,
+      1
+    ],
+    "lens": 18,
+    "status": "preview_pending_review",
+    "limitations": [
+      "Vertical levels and selected fixture details remain provisional"
+    ]
+  },
+  {
+    "id": "living-a",
+    "room": "Sala",
+    "floor": "P1",
+    "scene": "CP_V07_P1",
+    "camera": "V07_CAM_living-a",
+    "position": [
+      9.45,
+      3.45,
+      4.35
+    ],
+    "target": [
+      7.3,
+      0.3,
+      3.5
+    ],
+    "lens": 25,
+    "status": "preview_pending_review",
+    "limitations": [
+      "Vertical levels and selected fixture details remain provisional"
+    ]
+  },
+  {
+    "id": "living-b",
+    "room": "Sala",
+    "floor": "P1",
+    "scene": "CP_V07_P1",
+    "camera": "V07_CAM_living-b",
+    "position": [
+      5.95,
+      -0.85,
+      4.35
+    ],
+    "target": [
+      8.3,
+      1.5,
+      3.6
+    ],
+    "lens": 24,
+    "status": "preview_pending_review",
+    "limitations": [
+      "Vertical levels and selected fixture details remain provisional"
+    ]
+  },
+  {
+    "id": "wide-a",
+    "room": "Sala e cozinha",
+    "floor": "P1",
+    "scene": "CP_V07_P1",
+    "camera": "V07_CAM_wide-a",
+    "position": [
+      9.5,
+      3.1,
+      4.35
+    ],
+    "target": [
+      5.5,
+      0.9,
+      3.65
+    ],
+    "lens": 24,
+    "status": "preview_pending_review",
+    "limitations": [
+      "Vertical levels and selected fixture details remain provisional"
+    ]
+  },
+  {
+    "id": "wide-b",
+    "room": "Sala e cozinha",
+    "floor": "P1",
+    "scene": "CP_V07_P1",
+    "camera": "V07_CAM_wide-b",
+    "position": [
+      2.9,
+      3.3,
+      4.3
+    ],
+    "target": [
+      7.1,
+      0.1,
+      3.6
+    ],
+    "lens": 23,
+    "status": "preview_pending_review",
+    "limitations": [
+      "Vertical levels and selected fixture details remain provisional"
+    ]
+  },
+  {
+    "id": "kitchen-a",
+    "room": "Cozinha",
+    "floor": "P1",
+    "scene": "CP_V07_P1",
+    "camera": "V07_CAM_kitchen-a",
+    "position": [
+      5.5,
+      -0.8,
+      4.35
+    ],
+    "target": [
+      2.5,
+      1.8,
+      3.65
+    ],
+    "lens": 26,
+    "status": "preview_pending_review",
+    "limitations": [
+      "Vertical levels and selected fixture details remain provisional"
+    ]
+  },
+  {
+    "id": "kitchen-b",
+    "room": "Cozinha",
+    "floor": "P1",
+    "scene": "CP_V07_P1",
+    "camera": "V07_CAM_kitchen-b",
+    "position": [
+      4.3,
+      3.4,
+      4.25
+    ],
+    "target": [
+      2.2,
+      1.4,
+      3.6
+    ],
+    "lens": 24,
+    "status": "preview_pending_review",
+    "limitations": [
+      "Vertical levels and selected fixture details remain provisional"
+    ]
+  },
+  {
+    "id": "dining-a",
+    "room": "Jantar",
+    "floor": "P1",
+    "scene": "CP_V07_P1",
+    "camera": "V07_CAM_dining-a",
+    "position": [
+      6.8,
+      3.4,
+      4.25
+    ],
+    "target": [
+      5.3,
+      1.3,
+      3.5
+    ],
+    "lens": 28,
+    "status": "preview_pending_review",
+    "limitations": [
+      "Vertical levels and selected fixture details remain provisional"
+    ]
+  },
+  {
+    "id": "dining-b",
+    "room": "Jantar",
+    "floor": "P1",
+    "scene": "CP_V07_P1",
+    "camera": "V07_CAM_dining-b",
+    "position": [
+      4.4,
+      -0.65,
+      4.25
+    ],
+    "target": [
+      5.4,
+      1.5,
+      3.5
+    ],
+    "lens": 26,
+    "status": "preview_pending_review",
+    "limitations": [
+      "Vertical levels and selected fixture details remain provisional"
+    ]
+  },
+  {
+    "id": "office-a",
+    "room": "Escritorio",
+    "floor": "P1",
+    "scene": "CP_V07_P1",
+    "camera": "V07_CAM_office-a",
+    "position": [
+      8.45,
+      -0.6,
+      4.3
+    ],
+    "target": [
+      10.35,
+      -1.55,
+      3.55
+    ],
+    "lens": 24,
+    "status": "preview_pending_review",
+    "limitations": [
+      "Vertical levels and selected fixture details remain provisional"
+    ]
+  },
+  {
+    "id": "office-b",
+    "room": "Escritorio",
+    "floor": "P1",
+    "scene": "CP_V07_P1",
+    "camera": "V07_CAM_office-b",
+    "position": [
+      10.8,
+      -0.5,
+      4.25
+    ],
+    "target": [
+      9.5,
+      -1.5,
+      3.5
+    ],
+    "lens": 22,
+    "status": "preview_pending_review",
+    "limitations": [
+      "Vertical levels and selected fixture details remain provisional"
+    ]
+  },
+  {
+    "id": "wc-social-a",
+    "room": "WC social",
+    "floor": "P1",
+    "scene": "CP_V07_P1",
+    "camera": "V07_CAM_wc-social-a",
+    "position": [
+      3.9,
+      -0.8,
+      4.2
+    ],
+    "target": [
+      2.3,
+      -1.65,
+      3.8
+    ],
+    "lens": 18,
+    "status": "preview_pending_review",
+    "limitations": [
+      "Vertical levels and selected fixture details remain provisional"
+    ]
+  },
+  {
+    "id": "wc-social-b",
+    "room": "WC social",
+    "floor": "P1",
+    "scene": "CP_V07_P1",
+    "camera": "V07_CAM_wc-social-b",
+    "position": [
+      2.7,
+      -0.82,
+      4.2
+    ],
+    "target": [
+      3.55,
+      -1.75,
+      3.8
+    ],
+    "lens": 18,
+    "status": "preview_pending_review",
+    "limitations": [
+      "Vertical levels and selected fixture details remain provisional"
+    ]
+  },
+  {
+    "id": "terrace-a",
+    "room": "Terraco e piscina",
+    "floor": "P1",
+    "scene": "CP_V07_TERRACE_DUSK",
+    "camera": "V07_CAM_terrace-a",
+    "position": [
+      7.2,
+      -9.1,
+      5.5
+    ],
+    "target": [
+      3.7,
+      -5.5,
+      3.9
+    ],
+    "lens": 26,
+    "status": "preview_pending_review",
+    "limitations": [
+      "Vertical levels and selected fixture details remain provisional"
+    ]
+  },
+  {
+    "id": "terrace-b",
+    "room": "Terraco e piscina",
+    "floor": "P1",
+    "scene": "CP_V07_TERRACE_DUSK",
+    "camera": "V07_CAM_terrace-b",
+    "position": [
+      6.9,
+      -3.0,
+      4.9
+    ],
+    "target": [
+      3.6,
+      -6.6,
+      3.8
+    ],
+    "lens": 24,
+    "status": "preview_pending_review",
+    "limitations": [
+      "Vertical levels and selected fixture details remain provisional"
+    ]
+  },
+  {
+    "id": "living-detail",
+    "room": "Sala — pormenor",
+    "floor": "P1",
+    "camera": "V07_CAM_living-detail",
+    "scene": "CP_V07_P1"
+  },
+  {
+    "id": "suite-detail",
+    "room": "Suite — pormenor",
+    "floor": "P0",
+    "camera": "V07_CAM_suite-detail",
+    "scene": "CP_V07_P0"
+  }
+]
