@@ -142,3 +142,7 @@
 ## 25-10-2026 — v11: almofadas posteriores, faixa40cm mantida
 
 Cliente cancela a espreguiçadeira posterior e escolhe puffs/almofadas sem aumentar a faixa de40cm. Aplicadas três almofadas de assento autorais72×36×11cm, com costura e enchimento, cabimento verificado nas malhas. Mantidos banco único, espreguiçadeira lateral, piscina, janelas e vegetação. Resolvida a decisão de implantação pendente na v10; validação construtiva geral permanece pendente. Masterv10 preservado; Masterv11 e três previews Cycles1080p executados.
+
+## 25-10-2026 — v12: canteiros integrados no topo do bloco
+
+Cliente pede bloco contínuo encostado aos três limites, com canteiros laterais/traseiro apenas no topo. Executados volumes exteriores nas faixas24cm laterais e20cm traseira, até ao perímetro3,88×2,60m. Superfície da terra a3,98m, bordo a4,03m: desnível visível5cm verificado. Vegetação lateral remapeada para nascer neste nível e subir cerca20cm acima do bordo; vegetação traseira alta mantida junto à parede2,50m. Preservados piscina, almofadas na faixa40cm, banco único, espreguiçadeira lateral e janelas. Não inferidas alturas das paredes laterais: o bloco chega aos planos-limite do terraço. Volumes são envelope visual, não solução maciça estrutural; raiz, substrato, drenagem, impermeabilização e cargas pendentes. Masterv11 preservado; três previews Cycles1080p executados na v12.

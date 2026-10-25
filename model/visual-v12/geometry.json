@@ -1,0 +1,23 @@
+{
+  "coping_z": 4.03,
+  "planting_surface_z": 3.9800000000000004,
+  "visible_recess": 0.05,
+  "side_band": 0.24,
+  "rear_band": 0.2,
+  "rear_seating_band": 0.4,
+  "outer_envelope": [
+    3.88,
+    2.6
+  ],
+  "boundary_planes": {
+    "left": 1.60319,
+    "right": 5.48319,
+    "rear": -7.93381
+  },
+  "pool_and_furniture_unchanged": true,
+  "limitations": [
+    "5cm is visible soil recess, not root depth",
+    "Envelope is visual, not structural specification",
+    "Side wall heights not inferred; block reaches terrace boundary planes"
+  ]
+}
