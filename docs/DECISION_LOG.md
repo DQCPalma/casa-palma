@@ -173,3 +173,11 @@ Pedido aplicado à fachada oposta ao terraço: P1_V06/V12/V13/V07/V10 com altura
 ## 26-10-2026 — v16: janelas do escritório
 
 Corrigidos P1_V09 e P1_V11 para peitoril1,07m, altura88cm e topo1,95m, iguais às janelas sobre os aparadores. LargurasCAD mantidas1,115m e1,585m. Dimensões verificadas nos vértices. Mantida a exceção P1_V10 junto à escada, até ao chão. Piscina e mobiliário v15 preservados; Masterv15 preservado; novo Masterv16 e previews Cycles de escritório/sala.
+
+## 26-10-2026 — Suíte v17 / referência do cliente
+
+Cama com cabeceira bouclé, banco com pés de carvalho, cómoda de seis gavetas, cadeirão curvo, duas mesas de cabeceira, tapete com malha de fibras e quadro em relevo modelados e integrados no Masterv17. Roupa de cama, manta/franjas e candeeiros revistos. Preservados arquitetura, roupeiro, piscina e janelas v16.
+
+Poliigon usado efetivamente: aquisição gratuita e download pelo addon dos assets7827 (bouclé),7760 (carvalho) e7442 (chenille), importados pelo operador `poliigon_material`, resolução4K. Custo0créditos. Biblioteca externa `C:/Users/DIOGO/Poliigon/Library`; texturas não incluídas no Git. Guardar essa biblioteca para reutilizar o projeto. Não foram usados pixels da fotografia como texturas.
+
+As dimensões das peças são propostas de implantação. A referência tem arquitetura diferente; não foram inventados os dois vãos altos da imagem. Folga nominal banco/cómoda56cm: layout compacto ainda não aprovado em circulação. Modelos e renders são interpretações visuais; não declarar equivalência perfeita à fotografia, execução certificada ou renders finais aprovados. Fontes, envelopes e hashes em `model/visual-v17/`.

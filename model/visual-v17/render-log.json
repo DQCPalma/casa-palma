@@ -1,0 +1,74 @@
+[
+  {
+    "id": "suite-a",
+    "room": "Suite principal",
+    "scene": "CP_V08_P0",
+    "camera": "V08_CAM_suite-a",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 30.98,
+    "file": "model/visual-v17/previews/suite-a.jpg",
+    "sha256": "2a70b2bb329d8f898599e6814adb9c3dd5209db057eb89a2a7e81a48da8cfe82",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "suite-furniture",
+    "room": "Suite principal",
+    "scene": "CP_V08_P0",
+    "camera": "V17_CAM_suite-furniture",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 29.52,
+    "file": "model/visual-v17/previews/suite-furniture.jpg",
+    "sha256": "31f1e032ffa4489ce3900a61c33da2fcd78e70cbc95b255ab4eda2fcac22e35a",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "suite-wide",
+    "room": "Suite principal",
+    "scene": "CP_V08_P0",
+    "camera": "V17_CAM_suite-wide",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 30.81,
+    "file": "model/visual-v17/previews/suite-wide.jpg",
+    "sha256": "0633f62deadbd20f0aa405e38df4b12ea8cc56808de31f35d1c47d64c69fcc83",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "suite-detail",
+    "room": "Suite principal",
+    "scene": "CP_V08_P0",
+    "camera": "V17_CAM_suite-detail",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 29.28,
+    "file": "model/visual-v17/previews/suite-detail.jpg",
+    "sha256": "6abcdf4ffcfa5cc4de0fd513ece9b29dcf9d716617d0e4f13b170f5f9ab398b0",
+    "status": "preview",
+    "original_png": null
+  }
+]

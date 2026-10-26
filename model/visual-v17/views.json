@@ -1,0 +1,67 @@
+[
+  {
+    "id": "suite-a",
+    "room": "Suite principal",
+    "floor": "P0",
+    "scene": "CP_V08_P0",
+    "camera": "V08_CAM_suite-a",
+    "position": [
+      4.75,
+      2.75,
+      1.5
+    ],
+    "target": [
+      2.45,
+      1.45,
+      0.85
+    ],
+    "lens": 23,
+    "status": "preview_pending_review",
+    "limitations": [
+      "Vertical levels and selected fixture details remain provisional"
+    ]
+  },
+  {
+    "id": "suite-b",
+    "room": "Suite principal",
+    "floor": "P0",
+    "scene": "CP_V08_P0",
+    "camera": "V08_CAM_suite-b",
+    "position": [
+      4.65,
+      0.3,
+      1.55
+    ],
+    "target": [
+      2.4,
+      2,
+      1
+    ],
+    "lens": 22,
+    "status": "preview_pending_review",
+    "limitations": [
+      "Vertical levels and selected fixture details remain provisional"
+    ]
+  },
+  {
+    "id": "suite-wide",
+    "room": "Suite principal",
+    "scene": "CP_V08_P0",
+    "camera": "V17_CAM_suite-wide",
+    "floor": "P0"
+  },
+  {
+    "id": "suite-furniture",
+    "room": "Suite principal",
+    "scene": "CP_V08_P0",
+    "camera": "V17_CAM_suite-furniture",
+    "floor": "P0"
+  },
+  {
+    "id": "suite-detail",
+    "room": "Suite principal",
+    "scene": "CP_V08_P0",
+    "camera": "V17_CAM_suite-detail",
+    "floor": "P0"
+  }
+]

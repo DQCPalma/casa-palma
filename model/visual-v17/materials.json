@@ -1,0 +1,27 @@
+{
+  "poliiigon_assets": [
+    {
+      "id": 7827,
+      "material": "Poliigon_BoucleFabricBubbly_7827_4K",
+      "resolution": "4K",
+      "cost_credits": 0
+    },
+    {
+      "id": 7760,
+      "material": "Poliigon_WoodVeneerOak_7760_4K",
+      "resolution": "4K",
+      "cost_credits": 0
+    },
+    {
+      "id": 7442,
+      "material": "FabricPlainGreyChenille019_4K",
+      "resolution": "4K",
+      "cost_credits": 0
+    }
+  ],
+  "textures": "External licensed Poliigon Library; not redistributed",
+  "reference": "E:/OneDrive/GD1/Casa Alvalade/Fotos modelo/suite principal.png",
+  "furniture_dimensions": "proposed, not measured from photo",
+  "nominal_bench_dresser_gap_m": 0.56,
+  "reference_sha256": "7e28018e5a00f85df54ebbf6fdbb804d20e8e9c09eb58a16e6ab6189b485fd73"
+}

@@ -577,5 +577,16 @@
       }
     ],
     "status": "model_dimensions_verified"
+  },
+  "visual_revision_v17": {
+    "master": "model/blender/Casa_Palma_Master_v17.blend",
+    "gallery": "model/visual-v17/index.html",
+    "status": "visual_study_pending_validation",
+    "poliiigon_assets": [
+      7827,
+      7760,
+      7442
+    ],
+    "circulation_pinch_m": 0.56
   }
 }
