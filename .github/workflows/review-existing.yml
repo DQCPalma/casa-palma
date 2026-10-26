@@ -1,0 +1,42 @@
+name: Casa Palma — Existing Blender Preview Gallery
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/review-existing.yml
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect genuine Blender previews (no image generation)
+        run: |
+          mkdir -p review-existing
+          cp model/visual-v16/previews/living-a.jpg review-existing/01_living_a_v16.jpg
+          cp model/visual-v15/previews/living-b.jpg review-existing/02_living_b_v15.jpg
+          cp model/visual-v15/previews/kitchen-a.jpg review-existing/03_kitchen_a_v15.jpg
+          cp model/visual-v08/previews/wide-a.jpg review-existing/04_wide_a_v08.jpg
+          cp model/visual-v08/previews/wide-b.jpg review-existing/05_wide_b_v08.jpg
+          cp model/visual-v08/previews/kitchen-b.jpg review-existing/06_kitchen_b_v08.jpg
+          cp model/visual-v08/previews/dining-a.jpg review-existing/07_dining_a_v08.jpg
+          cp model/visual-v08/previews/dining-b.jpg review-existing/08_dining_b_v08.jpg
+          cp model/visual-v08/previews/living-detail.jpg review-existing/09_living_detail_v08.jpg
+          cp model/visual-v15/previews/sideboards.jpg review-existing/10_sideboards_v15.jpg
+          python3 - <<'PY'
+          import json,pathlib,hashlib
+          root=pathlib.Path("review-existing")
+          data=[dict(filename=x.name,original_version=x.stem.rsplit("_",1)[1], sha256=hashlib.sha256(x.read_bytes()).hexdigest()) for x in sorted(root.glob("*.jpg"))]
+          (root/"manifest.json").write_text(json.dumps({"status":"real_blender_archived_previews_mixed_versions_not_uniform_v16","files":data},indent=2)+"\n")
+          PY
+      - name: Upload private actual-preview gallery
+        uses: actions/upload-artifact@v4
+        with:
+          name: casa-palma-real-existing-sala-cozinha
+          path: review-existing/
+          retention-days: 14
+          if-no-files-found: error
