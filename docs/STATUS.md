@@ -164,3 +164,7 @@ Pedido aplicado à fachada oposta ao terraço: P1_V06/V12/V13/V07/V10 com altura
 - Correções deQA: almofada antiga suspensa retirada; cama Montessori com recortes geométricos; espelhos colocados à frente do suporte; monitor antigo que atravessava o pilar retirado; tapete adensado.
 - Masterv14 preservado; Masterv15 e biblioteca de mobiliário em coleções separadas. Catálogo, fontes comSHA256 e previews por divisão. Fotografias não usadas como texturas nem redistribuídas.
 - Limites: dimensões de mobiliário são propostas ajustadas ao modelo, não fichas de fabricante; qualidade visual e circulação completa ainda por validar; geometrias herdadas de arquitetura mantêm pendências anteriores. Sem novos renders4K finais.
+
+## 26-10-2026 — v16: janelas do escritório
+
+Corrigidos P1_V09 e P1_V11 para peitoril1,07m, altura88cm e topo1,95m, iguais às janelas sobre os aparadores. LargurasCAD mantidas1,115m e1,585m. Dimensões verificadas nos vértices. Mantida a exceção P1_V10 junto à escada, até ao chão. Piscina e mobiliário v15 preservados; Masterv15 preservado; novo Masterv16 e previews Cycles de escritório/sala.

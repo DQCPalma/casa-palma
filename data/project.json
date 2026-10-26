@@ -557,5 +557,25 @@
     "stair_window": "P1_V10 sill0 head1.95 CAD width retained",
     "furniture_status": "visual_proposals_not_manufacturer_dimensions",
     "pool": "retained approved visual model"
+  },
+  "visual_revision_v16": {
+    "master": "model/blender/Casa_Palma_Master_v16.blend",
+    "office_windows": [
+      {
+        "id": "P1_V09",
+        "sill": 1.0700001239776613,
+        "height": 0.8799998760223389,
+        "head": 1.9500000000000002,
+        "width": 1.114999771118164
+      },
+      {
+        "id": "P1_V11",
+        "sill": 1.0700001239776613,
+        "height": 0.8799998760223389,
+        "head": 1.9500000000000002,
+        "width": 1.5850000381469727
+      }
+    ],
+    "status": "model_dimensions_verified"
   }
 }

@@ -1,0 +1,46 @@
+[
+  {
+    "id": "living-a",
+    "room": "Sala",
+    "floor": "P1",
+    "scene": "CP_V08_P1",
+    "camera": "V08_CAM_living-a",
+    "position": [
+      9.45,
+      3.45,
+      4.35
+    ],
+    "target": [
+      7.3,
+      0.3,
+      3.5
+    ],
+    "lens": 25,
+    "status": "preview_pending_review",
+    "limitations": [
+      "Vertical levels and selected fixture details remain provisional"
+    ]
+  },
+  {
+    "id": "office-a",
+    "room": "Escritorio",
+    "floor": "P1",
+    "scene": "CP_V08_P1",
+    "camera": "V08_CAM_office-a",
+    "position": [
+      8.45,
+      -0.6,
+      4.3
+    ],
+    "target": [
+      10.35,
+      -1.55,
+      3.55
+    ],
+    "lens": 24,
+    "status": "preview_pending_review",
+    "limitations": [
+      "Vertical levels and selected fixture details remain provisional"
+    ]
+  }
+]

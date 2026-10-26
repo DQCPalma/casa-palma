@@ -1,0 +1,38 @@
+[
+  {
+    "id": "living-a",
+    "room": "Sala",
+    "scene": "CP_V08_P1",
+    "camera": "V08_CAM_living-a",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 21.49,
+    "file": "model/visual-v16/previews/living-a.jpg",
+    "sha256": "6f0eec636d528c7b50f76a1755b057e34e355dc2cff3bd557eabf8688fe05a95",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "office-a",
+    "room": "Escritorio",
+    "scene": "CP_V08_P1",
+    "camera": "V08_CAM_office-a",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 22.92,
+    "file": "model/visual-v16/previews/office-a.jpg",
+    "sha256": "687f8c2a35db5e91e0c934101b640c50a1ea952092e17ce956d48d7989f02353",
+    "status": "preview",
+    "original_png": null
+  }
+]
