@@ -1,5 +1,8 @@
 # CASA PALMA
 
+> **Mobiliário v15:** [galeria](model/visual-v15/index.html) · [Master Duplex](model/blender/Casa_Palma_Master_v15.blend) · [biblioteca Blender](model/blender/Casa_Palma_Furniture_Library_v15.blend). 16 conjuntos interpretados das fotografias; previews e dimensões propostas.
+
+
 > **Revisão v09:** [piscina e janelas corrigidas](model/visual-v09/index.html) · [relatório dimensional](docs/POOL_V09.md). Quatro previews Cycles; banco lateral de 1 m; janelas de 60 cm. Água nominal e água livre diferenciadas; validação construtiva pendente.
 
 > **Visita visual v06:** [galeria de todos os espaços](model/visual-v06/index.html) · [relatório](docs/VISUAL_V06.md). 24 previews e seis estudos 4K nativos; validação arquitetónica e aprovação final pendentes.

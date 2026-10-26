@@ -1,0 +1,236 @@
+[
+  {
+    "id": "suite-a",
+    "room": "Suite principal",
+    "scene": "CP_V08_P0",
+    "camera": "V08_CAM_suite-a",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 20.4,
+    "file": "model/visual-v15/previews/suite-a.jpg",
+    "sha256": "8006fe4ba10c84451dc38b9d7757f600cb733459055484d6c5c72d5e11da4a39",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "suite-b",
+    "room": "Suite principal",
+    "scene": "CP_V08_P0",
+    "camera": "V08_CAM_suite-b",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 26.97,
+    "file": "model/visual-v15/previews/suite-b.jpg",
+    "sha256": "a2be3a0090aa48d50240f2d3d2ff8f483350d5b0fc236883ae25342294bd15da",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "children-a",
+    "room": "Quarto das criancas",
+    "scene": "CP_V08_P0",
+    "camera": "V08_CAM_children-a",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 20.61,
+    "file": "model/visual-v15/previews/children-a.jpg",
+    "sha256": "830b9cc5748cbd3230d5951b5eb035476f312a3c0a157cc6e26fa07c7f9453b8",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "children-b",
+    "room": "Quarto das criancas",
+    "scene": "CP_V08_P0",
+    "camera": "V08_CAM_children-b",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 27.04,
+    "file": "model/visual-v15/previews/children-b.jpg",
+    "sha256": "0162d195ef93e57bcb378e8034fcc0db6170d2359da5416e00ff85723a044f60",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "office-a",
+    "room": "Escritorio",
+    "scene": "CP_V08_P1",
+    "camera": "V08_CAM_office-a",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 27.55,
+    "file": "model/visual-v15/previews/office-a.jpg",
+    "sha256": "60f1a5cccb15dcd078369c13168c1bfe29f553f0ec3b5e3a60b07c749bf5bfc1",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "wc-social-a",
+    "room": "WC social",
+    "scene": "CP_V08_P1",
+    "camera": "V08_CAM_wc-social-a",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 24.34,
+    "file": "model/visual-v15/previews/wc-social-a.jpg",
+    "sha256": "83159a33ecd4414f64af8df394351c90c595160e0098d75b575adc8aa35a32a1",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "wc-master-a",
+    "room": "WC principal",
+    "scene": "CP_V08_P0",
+    "camera": "V08_CAM_wc-master-a",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 24.64,
+    "file": "model/visual-v15/previews/wc-master-a.jpg",
+    "sha256": "7b4741e5daaa99d360fd7ba156873a9bdb8db224d38f38a324e3ecdf29a55427",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "wc-child-a",
+    "room": "WC das criancas",
+    "scene": "CP_V08_P0",
+    "camera": "V08_CAM_wc-child-a",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 24.81,
+    "file": "model/visual-v15/previews/wc-child-a.jpg",
+    "sha256": "1fa89fb11d0ec486cdba1e2cf882bbcfc211467c2b2d71339f2afa5c2119a7aa",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "stair-window",
+    "room": "Janela das escadas",
+    "scene": "CP_V08_P1",
+    "camera": "V14_CAM_facade",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 9.94,
+    "file": "model/visual-v15/previews/stair-window.jpg",
+    "sha256": "38e05f100cd64841640dcee5f63f736735965e6d4f0536b3e46ccf60c6d9db5b",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "living-a",
+    "room": "Sala",
+    "scene": "CP_V08_P1",
+    "camera": "V08_CAM_living-a",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 20.88,
+    "file": "model/visual-v15/previews/living-a.jpg",
+    "sha256": "6775c0d1cb9fb9f7c891c012e938350518fa8ced541c85b0543937986aceb670",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "living-b",
+    "room": "Sala",
+    "scene": "CP_V08_P1",
+    "camera": "V08_CAM_living-b",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 26.54,
+    "file": "model/visual-v15/previews/living-b.jpg",
+    "sha256": "a17b7b59852f3217da29f90f9f4fb56c3ab6e6f594fe180fade4cd75a690bd4a",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "kitchen-a",
+    "room": "Cozinha",
+    "scene": "CP_V08_P1",
+    "camera": "V08_CAM_kitchen-a",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 26.98,
+    "file": "model/visual-v15/previews/kitchen-a.jpg",
+    "sha256": "595eeac387bb12b749395f1318a9798830db8f473d603b29d907f21347398ff0",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "sideboards",
+    "room": "Aparadores iguais",
+    "scene": "CP_V08_P1",
+    "camera": "V15_CAM_sideboards",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 26.33,
+    "file": "model/visual-v15/previews/sideboards.jpg",
+    "sha256": "5059689ecd2e24ae1269c2f765a88eed303e91a93673f9444ce7eef0fa6e56e5",
+    "status": "preview",
+    "original_png": null
+  }
+]

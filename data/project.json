@@ -549,5 +549,13 @@
       "widths_retained": true
     },
     "status": "client_vertical_alignment_verified_in_model"
+  },
+  "visual_revision_v15": {
+    "master": "model/blender/Casa_Palma_Master_v15.blend",
+    "library": "model/blender/Casa_Palma_Furniture_Library_v15.blend",
+    "assets": 16,
+    "stair_window": "P1_V10 sill0 head1.95 CAD width retained",
+    "furniture_status": "visual_proposals_not_manufacturer_dimensions",
+    "pool": "retained approved visual model"
   }
 }
