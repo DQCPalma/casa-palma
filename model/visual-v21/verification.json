@@ -1,0 +1,17 @@
+{
+  "pool_before": "47351442655f634771e71a3870d4aa4db884a177f0af4be79ec4538b1faf02c3",
+  "pool_after": "47351442655f634771e71a3870d4aa4db884a177f0af4be79ec4538b1faf02c3",
+  "pool_objects": 338,
+  "pool_unchanged": true,
+  "counter_m": [
+    2.34,
+    0.64,
+    0.905
+  ],
+  "counter_to_pool_m": 2.15381,
+  "high_table": "omitted; work aisle + table + occupied stools + through passage cannot fit 2.15m",
+  "lounge_side": "left when exiting towards terrace, +X",
+  "status": "visual proposal",
+  "pool_final": "47351442655f634771e71a3870d4aa4db884a177f0af4be79ec4538b1faf02c3",
+  "missing_maps": []
+}

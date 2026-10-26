@@ -625,5 +625,13 @@
       0.55,
       0.76
     ]
+  },
+  "visual_revision_v21": {
+    "master": "model/blender/Casa_Palma_Master_v21.blend",
+    "gallery": "model/visual-v21/index.html",
+    "status": "visual_study_pending_validation",
+    "pool_unchanged": true,
+    "high_table": "omitted; insufficient working and circulation clearance",
+    "counter_to_pool_m": 2.15381
   }
 }

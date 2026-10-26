@@ -1,0 +1,44 @@
+[
+  {
+    "id": "terrace-overview",
+    "room": "terrace-overview",
+    "floor": "Terrace",
+    "scene": "CP_V08_TERRACE_DUSK",
+    "camera": "V21_CAM_terrace-overview"
+  },
+  {
+    "id": "outdoor-kitchen",
+    "room": "outdoor-kitchen",
+    "floor": "Terrace",
+    "scene": "CP_V08_TERRACE_DUSK",
+    "camera": "V21_CAM_outdoor-kitchen"
+  },
+  {
+    "id": "lounge",
+    "room": "lounge",
+    "floor": "Terrace",
+    "scene": "CP_V08_TERRACE_DUSK",
+    "camera": "V21_CAM_lounge"
+  },
+  {
+    "id": "grill-detail",
+    "room": "grill-detail",
+    "floor": "Terrace",
+    "scene": "CP_V08_TERRACE_DUSK",
+    "camera": "V21_CAM_grill-detail"
+  },
+  {
+    "id": "lounge-evening",
+    "room": "lounge",
+    "floor": "Terrace",
+    "scene": "CP_V21_TERRACE_EVENING",
+    "camera": "V21_CAM_lounge"
+  },
+  {
+    "id": "outdoor-kitchen-evening",
+    "room": "outdoor-kitchen",
+    "floor": "Terrace",
+    "scene": "CP_V21_TERRACE_EVENING",
+    "camera": "V21_CAM_outdoor-kitchen"
+  }
+]

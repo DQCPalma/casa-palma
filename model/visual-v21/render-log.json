@@ -1,0 +1,110 @@
+[
+  {
+    "id": "terrace-overview",
+    "room": "terrace-overview",
+    "scene": "CP_V08_TERRACE_DUSK",
+    "camera": "V21_CAM_terrace-overview",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 15.91,
+    "file": "model/visual-v21/previews/terrace-overview.jpg",
+    "sha256": "4768a025250ebe41111bdd7561b7a0dd5ee7b9ca73f0193e202044775f526d52",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "outdoor-kitchen",
+    "room": "outdoor-kitchen",
+    "scene": "CP_V08_TERRACE_DUSK",
+    "camera": "V21_CAM_outdoor-kitchen",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 14.95,
+    "file": "model/visual-v21/previews/outdoor-kitchen.jpg",
+    "sha256": "ff7801aae73fcc6ca59af7a7f2744915721a23ab80bf38fa48739777294a6264",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "lounge",
+    "room": "lounge",
+    "scene": "CP_V08_TERRACE_DUSK",
+    "camera": "V21_CAM_lounge",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 14.31,
+    "file": "model/visual-v21/previews/lounge.jpg",
+    "sha256": "21bf2569ab5f07e114cb0e6a0b9ea1d0bb97609bd529b1b3aca8b838e16e2fed",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "grill-detail",
+    "room": "grill-detail",
+    "scene": "CP_V08_TERRACE_DUSK",
+    "camera": "V21_CAM_grill-detail",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 14.49,
+    "file": "model/visual-v21/previews/grill-detail.jpg",
+    "sha256": "788322fdf83c1dc3340817530cf1027cb49ee57220ad0d29c04d7301ae225276",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "lounge-evening",
+    "room": "lounge",
+    "scene": "CP_V21_TERRACE_EVENING",
+    "camera": "V21_CAM_lounge",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 14.45,
+    "file": "model/visual-v21/previews/lounge-evening.jpg",
+    "sha256": "2b162c8fbc18eb007cf3cd03909b7d6612cfb3e8775ec5a6bc131cf0538c6b90",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "outdoor-kitchen-evening",
+    "room": "outdoor-kitchen",
+    "scene": "CP_V21_TERRACE_EVENING",
+    "camera": "V21_CAM_outdoor-kitchen",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 14.46,
+    "file": "model/visual-v21/previews/outdoor-kitchen-evening.jpg",
+    "sha256": "58b9d2173eda67e75506cdc2bde362e6b6c75ae9b2fccbd53ca63f2acde4fb24",
+    "status": "preview",
+    "original_png": null
+  }
+]
