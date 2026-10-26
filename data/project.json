@@ -646,5 +646,15 @@
     ],
     "umbrella_diameter_m": 2.5,
     "floor": "greige limestone visual proposal, exact product unknown"
+  },
+  "visual_revision_v23": {
+    "master": "model/blender/Casa_Palma_Master_v23.blend",
+    "gallery": "model/visual-v23/index.html",
+    "status": "visual_study_pending_validation",
+    "pool_original_unchanged": true,
+    "sunlounger": false,
+    "umbrella": false,
+    "planter": "glass side and behind L seating, connected to pool side",
+    "bench_translation_x_m": -0.2
   }
 }

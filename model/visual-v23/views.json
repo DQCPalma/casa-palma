@@ -1,0 +1,23 @@
+[
+  {
+    "id": "lounge-planter",
+    "room": "lounge-planter",
+    "floor": "Terrace",
+    "scene": "CP_V08_TERRACE_DUSK",
+    "camera": "V23_CAM_lounge-planter"
+  },
+  {
+    "id": "pool-connection",
+    "room": "pool-connection",
+    "floor": "Terrace",
+    "scene": "CP_V08_TERRACE_DUSK",
+    "camera": "V23_CAM_pool-connection"
+  },
+  {
+    "id": "glass-side",
+    "room": "glass-side",
+    "floor": "Terrace",
+    "scene": "CP_V08_TERRACE_DUSK",
+    "camera": "V23_CAM_glass-side"
+  }
+]

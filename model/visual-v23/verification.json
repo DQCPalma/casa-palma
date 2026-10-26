@@ -1,0 +1,45 @@
+{
+  "pool_before": "47351442655f634771e71a3870d4aa4db884a177f0af4be79ec4538b1faf02c3",
+  "pool_after": "47351442655f634771e71a3870d4aa4db884a177f0af4be79ec4538b1faf02c3",
+  "pool_unchanged": true,
+  "segments": [
+    [
+      "east",
+      [
+        7.74319,
+        -5.09
+      ],
+      [
+        7.98319,
+        -2.539
+      ]
+    ],
+    [
+      "return",
+      [
+        5.48319,
+        -5.09
+      ],
+      [
+        7.74319,
+        -4.85
+      ]
+    ],
+    [
+      "pool_link",
+      [
+        5.48319,
+        -5.57
+      ],
+      [
+        5.72319,
+        -5.09
+      ]
+    ]
+  ],
+  "bench_shift_x_m": -0.2,
+  "removed_sunlounger_umbrella": true,
+  "soil_z": 3.982,
+  "coping_z": 4.03,
+  "status": "visual proposal; construction and planting depth pending"
+}
