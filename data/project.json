@@ -611,5 +611,19 @@
       7760,
       7442
     ]
+  },
+  "visual_revision_v20": {
+    "master": "model/blender/Casa_Palma_Master_v20.blend",
+    "gallery": "model/visual-v20/index.html",
+    "status": "visual_study_pending_validation",
+    "sideboard_width_m": 0.75,
+    "recess_m": 0.25,
+    "ceiling": "white",
+    "kitchen_stone_boundary_x": 4.1,
+    "desk_dimensions_m": [
+      1.2,
+      0.55,
+      0.76
+    ]
   }
 }

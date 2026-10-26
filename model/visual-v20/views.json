@@ -1,0 +1,37 @@
+[
+  {
+    "id": "office-wide",
+    "room": "office-wide",
+    "floor": "P1",
+    "scene": "CP_V08_P1",
+    "camera": "V20_CAM_office-wide"
+  },
+  {
+    "id": "office-detail",
+    "room": "office-detail",
+    "floor": "P1",
+    "scene": "CP_V08_P1",
+    "camera": "V20_CAM_office-detail"
+  },
+  {
+    "id": "office-decor",
+    "room": "office-decor",
+    "floor": "P1",
+    "scene": "CP_V08_P1",
+    "camera": "V20_CAM_office-decor"
+  },
+  {
+    "id": "living-corrected",
+    "room": "living-corrected",
+    "floor": "P1",
+    "scene": "CP_V08_P1",
+    "camera": "V20_CAM_living-corrected"
+  },
+  {
+    "id": "kitchen-stone",
+    "room": "kitchen-stone",
+    "floor": "P1",
+    "scene": "CP_V08_P1",
+    "camera": "V20_CAM_kitchen-stone"
+  }
+]

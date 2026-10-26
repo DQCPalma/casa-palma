@@ -1,0 +1,92 @@
+[
+  {
+    "id": "living-corrected",
+    "room": "living-corrected",
+    "scene": "CP_V08_P1",
+    "camera": "V20_CAM_living-corrected",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 14.86,
+    "file": "model/visual-v20/previews/living-corrected.jpg",
+    "sha256": "44404b7dc5d8e910ebedf73454de60519a8f916e15dad7db24a284765c17eab2",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "kitchen-stone",
+    "room": "kitchen-stone",
+    "scene": "CP_V08_P1",
+    "camera": "V20_CAM_kitchen-stone",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 14.98,
+    "file": "model/visual-v20/previews/kitchen-stone.jpg",
+    "sha256": "e6b768c50867cdd1f722236ad7c04084a60e9c436fbe16d16d0ab9d5fc82fc95",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "office-wide",
+    "room": "office-wide",
+    "scene": "CP_V08_P1",
+    "camera": "V20_CAM_office-wide",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 15.0,
+    "file": "model/visual-v20/previews/office-wide.jpg",
+    "sha256": "433fff7f434c2d72825f54f0365472dd47a56f962ff4fd8f83354efc3063966c",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "office-detail",
+    "room": "office-detail",
+    "scene": "CP_V08_P1",
+    "camera": "V20_CAM_office-detail",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 15.21,
+    "file": "model/visual-v20/previews/office-detail.jpg",
+    "sha256": "e7439f9e9defdd89c7bae9dc9f8d90ed120e9a37b364ee31f23f5bec65cb15b5",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "office-decor",
+    "room": "office-decor",
+    "scene": "CP_V08_P1",
+    "camera": "V20_CAM_office-decor",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 15.07,
+    "file": "model/visual-v20/previews/office-decor.jpg",
+    "sha256": "fc44088779b7b43afe3dee136a737879fd8d18cbd6b6564e4f2ad44a3d40af8a",
+    "status": "preview",
+    "original_png": null
+  }
+]
