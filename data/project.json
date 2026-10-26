@@ -633,5 +633,18 @@
     "pool_unchanged": true,
     "high_table": "omitted; insufficient working and circulation clearance",
     "counter_to_pool_m": 2.15381
+  },
+  "visual_revision_v22": {
+    "master": "model/blender/Casa_Palma_Master_v22.blend",
+    "gallery": "model/visual-v22/index.html",
+    "status": "visual_study_pending_validation",
+    "pool_original_unchanged": true,
+    "continuous_planter": true,
+    "sunlounger_m": [
+      1.9,
+      0.72
+    ],
+    "umbrella_diameter_m": 2.5,
+    "floor": "greige limestone visual proposal, exact product unknown"
   }
 }

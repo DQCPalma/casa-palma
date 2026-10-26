@@ -1,0 +1,44 @@
+[
+  {
+    "id": "terrace-new",
+    "room": "terrace-new",
+    "floor": "Terrace",
+    "scene": "CP_V08_TERRACE_DUSK",
+    "camera": "V22_CAM_terrace-new"
+  },
+  {
+    "id": "sunlounger",
+    "room": "sunlounger",
+    "floor": "Terrace",
+    "scene": "CP_V08_TERRACE_DUSK",
+    "camera": "V22_CAM_sunlounger"
+  },
+  {
+    "id": "shelf-lantern",
+    "room": "shelf-lantern",
+    "floor": "Terrace",
+    "scene": "CP_V08_TERRACE_DUSK",
+    "camera": "V22_CAM_shelf-lantern"
+  },
+  {
+    "id": "planter-continuity",
+    "room": "planter-continuity",
+    "floor": "Terrace",
+    "scene": "CP_V08_TERRACE_DUSK",
+    "camera": "V22_CAM_planter-continuity"
+  },
+  {
+    "id": "terrace-new-evening",
+    "room": "terrace-new",
+    "floor": "Terrace",
+    "scene": "CP_V22_TERRACE_EVENING",
+    "camera": "V22_CAM_terrace-new"
+  },
+  {
+    "id": "shelf-lantern-evening",
+    "room": "shelf-lantern",
+    "floor": "Terrace",
+    "scene": "CP_V22_TERRACE_EVENING",
+    "camera": "V22_CAM_shelf-lantern"
+  }
+]

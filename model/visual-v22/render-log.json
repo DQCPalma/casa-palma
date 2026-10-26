@@ -1,0 +1,110 @@
+[
+  {
+    "id": "terrace-new",
+    "room": "terrace-new",
+    "scene": "CP_V08_TERRACE_DUSK",
+    "camera": "V22_CAM_terrace-new",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 15.55,
+    "file": "model/visual-v22/previews/terrace-new.jpg",
+    "sha256": "e2b1b788d134df713bed01c8700d60c728be855287e7d3f26ea306fd1a9dce14",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "sunlounger",
+    "room": "sunlounger",
+    "scene": "CP_V08_TERRACE_DUSK",
+    "camera": "V22_CAM_sunlounger",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 15.71,
+    "file": "model/visual-v22/previews/sunlounger.jpg",
+    "sha256": "10074957402502e72ff79239b419c32f613d1ec68b8c2d71897a65c6f8761c99",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "shelf-lantern",
+    "room": "shelf-lantern",
+    "scene": "CP_V08_TERRACE_DUSK",
+    "camera": "V22_CAM_shelf-lantern",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 14.98,
+    "file": "model/visual-v22/previews/shelf-lantern.jpg",
+    "sha256": "a1adb8bc75457be3496cf389143e0770a4859b79e2aee94beb88c7bae4c4bd9a",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "planter-continuity",
+    "room": "planter-continuity",
+    "scene": "CP_V08_TERRACE_DUSK",
+    "camera": "V22_CAM_planter-continuity",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 14.68,
+    "file": "model/visual-v22/previews/planter-continuity.jpg",
+    "sha256": "a4596e9cd9477f532cd0af20f3de694509ebdea91e46216370f3528d1e985159",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "terrace-new-evening",
+    "room": "terrace-new",
+    "scene": "CP_V22_TERRACE_EVENING",
+    "camera": "V22_CAM_terrace-new",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 15.07,
+    "file": "model/visual-v22/previews/terrace-new-evening.jpg",
+    "sha256": "c8f443d07b44c82b318f22942f63d7061e72beeeb262acc1878477057a2d6753",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "shelf-lantern-evening",
+    "room": "shelf-lantern",
+    "scene": "CP_V22_TERRACE_EVENING",
+    "camera": "V22_CAM_shelf-lantern",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 15.06,
+    "file": "model/visual-v22/previews/shelf-lantern-evening.jpg",
+    "sha256": "5c0f6df9b1f0e14286489fa7ff387c47c2096cb222e3dbafaa3a370fa4dff9bf",
+    "status": "preview",
+    "original_png": null
+  }
+]

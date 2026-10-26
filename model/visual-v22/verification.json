@@ -1,0 +1,29 @@
+{
+  "pool_hash_before": "47351442655f634771e71a3870d4aa4db884a177f0af4be79ec4538b1faf02c3",
+  "pool_hash_after": "47351442655f634771e71a3870d4aa4db884a177f0af4be79ec4538b1faf02c3",
+  "pool_unchanged": true,
+  "planter_extension_bounds": [
+    [
+      1.60319,
+      -5.33381,
+      3.16
+    ],
+    [
+      1.84319,
+      -2.54,
+      4.03
+    ]
+  ],
+  "soil_level": 3.982,
+  "sunlounger_m": [
+    1.9,
+    0.72
+  ],
+  "umbrella_diameter_m": 2.5,
+  "counter_to_lounger_gap_m": 1.2,
+  "umbrella_base_within_gap": true,
+  "stone_product": "visual interpretation; exact product unknown",
+  "status": "visual proposal, not approved construction",
+  "pool_final": "47351442655f634771e71a3870d4aa4db884a177f0af4be79ec4538b1faf02c3",
+  "missing_maps": []
+}
