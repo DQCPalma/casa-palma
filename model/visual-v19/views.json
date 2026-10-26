@@ -1,0 +1,37 @@
+[
+  {
+    "id": "living-kitchen",
+    "room": "living-kitchen",
+    "floor": "P1",
+    "scene": "CP_V08_P1",
+    "camera": "V19_CAM_living-kitchen"
+  },
+  {
+    "id": "living",
+    "room": "living",
+    "floor": "P1",
+    "scene": "CP_V08_P1",
+    "camera": "V19_CAM_living"
+  },
+  {
+    "id": "kitchen",
+    "room": "kitchen",
+    "floor": "P1",
+    "scene": "CP_V08_P1",
+    "camera": "V19_CAM_kitchen"
+  },
+  {
+    "id": "dining",
+    "room": "dining",
+    "floor": "P1",
+    "scene": "CP_V08_P1",
+    "camera": "V19_CAM_dining"
+  },
+  {
+    "id": "decor",
+    "room": "decor",
+    "floor": "P1",
+    "scene": "CP_V08_P1",
+    "camera": "V19_CAM_decor"
+  }
+]

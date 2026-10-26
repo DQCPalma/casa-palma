@@ -599,5 +599,17 @@
       7442
     ],
     "bed_cot_nominal_gap_m": 0.77
+  },
+  "visual_revision_v19": {
+    "master": "model/blender/Casa_Palma_Master_v19.blend",
+    "gallery": "model/visual-v19/index.html",
+    "status": "visual_study_pending_validation",
+    "upper_cabinets": 5,
+    "circulation": "dining/island unresolved",
+    "poliiigon_assets": [
+      7827,
+      7760,
+      7442
+    ]
   }
 }

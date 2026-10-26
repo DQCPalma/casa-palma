@@ -1,0 +1,92 @@
+[
+  {
+    "id": "living",
+    "room": "living",
+    "scene": "CP_V08_P1",
+    "camera": "V19_CAM_living",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 14.56,
+    "file": "model/visual-v19/previews/living.jpg",
+    "sha256": "374f7141acc4acdf24102c527f25475695d5dac75d3f1d1364e880b2bac225d1",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "kitchen",
+    "room": "kitchen",
+    "scene": "CP_V08_P1",
+    "camera": "V19_CAM_kitchen",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 14.62,
+    "file": "model/visual-v19/previews/kitchen.jpg",
+    "sha256": "f70a6fd9165093f3b4c843b2bce69d1608848af8a454d1183566bdf581d02688",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "dining",
+    "room": "dining",
+    "scene": "CP_V08_P1",
+    "camera": "V19_CAM_dining",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 14.19,
+    "file": "model/visual-v19/previews/dining.jpg",
+    "sha256": "10e21d6a70ccdd35030f8969b280c945ae9d30a82a40178faac3116e3627162c",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "living-kitchen",
+    "room": "living-kitchen",
+    "scene": "CP_V08_P1",
+    "camera": "V19_CAM_living-kitchen",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 14.62,
+    "file": "model/visual-v19/previews/living-kitchen.jpg",
+    "sha256": "81d74e8dda48db531968f0ec68bcd561c17e56a1864928ead6109fadc26d34ff",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "decor",
+    "room": "decor",
+    "scene": "CP_V08_P1",
+    "camera": "V19_CAM_decor",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 14.5,
+    "file": "model/visual-v19/previews/decor.jpg",
+    "sha256": "82a2f8a397983dbfe6cd8025964de228929c1f38159367459da79303010ac5ec",
+    "status": "preview",
+    "original_png": null
+  }
+]

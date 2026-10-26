@@ -1,0 +1,28 @@
+{
+  "upper_cabinets": 5,
+  "cabinet_bounds": [
+    [
+      1.73,
+      0.2,
+      4.35
+    ],
+    [
+      2.104,
+      2.795,
+      5.07
+    ]
+  ],
+  "counter_to_upper_clearance_m": 0.62,
+  "roof_clearance_minimum_m": 0.025,
+  "roof_test": "all authored cabinet vertices pass",
+  "kitchen_finishes": "existing lacquer and Neolith-type retained",
+  "island_footprint": "unchanged; photo 4-stool island not adopted",
+  "poliiigon_assets": [
+    7827,
+    7760,
+    7442
+  ],
+  "status": "visual study, circulation pending",
+  "external_maps": 17,
+  "missing_maps": []
+}
