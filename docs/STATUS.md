@@ -1,3 +1,18 @@
+# Estado de retoma — 26 outubro 2026 (Master v16)
+
+**Versão mais recente confirmada:** `model/blender/Casa_Palma_Master_v16.blend`; galeria `model/visual-v16/index.html`. O modelo incorpora o mobiliário conceptual da v15 e as sucessivas revisões da piscina e dos vãos. **Não está aprovado como projeto de execução, render fotográfico final ou walkthrough definitivo.**
+
+- **Última alteração v16:** janelas do escritório `P1_V09` e `P1_V11` com peitoril 1,07 m, altura 0,88 m, topo 1,95 m, larguras CAD mantidas (1,115 m e 1,585 m); janela `P1_V10` junto à escada permanece até ao chão. Ver `history/summaries/2026-10-26-office-v16.md` e `model/visual-v16/geometry.json`.
+- **Evidência visual v16:** apenas duas previews Cycles/OptiX, de sala e escritório, 1920 × 1080; `model/visual-v16/render-log.json`. Não existem novos 4K finais aprovados nesta revisão.
+- **Mobiliário v15:** biblioteca autoral com 16 conjuntos, em `model/blender/Casa_Palma_Furniture_Library_v15.blend`; `docs/FURNITURE_V15.md`. Dimensões de produto e circulação ainda carecem de confirmação.
+- **Piscina e terraço:** sequência v09–v13 integra banco único, lounge lateral, almofadas na faixa posterior de 40 cm, vegetação e canteiros no topo do bloco. Zonas de água **nominais** não equivalem a medidas livres: estrutura, impermeabilização, cargas, drenagem e segurança por validar.
+- **Principais pendências:** compatibilização CAD/escada/altura no acesso ao terraço; revisão técnica das medidas e equipamentos; renders finais por divisão com aprovação; vídeo contínuo e visualizador 3D final autónomo; importação das mensagens literais do chat DUPLEX. Ver `docs/WORKPLAN.md` e `docs/CHAT_EXPORT.md`.
+- **Atenção à nomenclatura:** `model/web-v16/` representa a **recuperação da visita web histórica v1.6**, não a entrega web final do atual Master v16.
+
+A cronologia histórica encontra-se preservada abaixo. Priorizar esta secção ao iniciar novas sessões. Resumo de handoff: `docs/CONTINUITY_2026-10-26.md`.
+
+---
+
 # Revisão v08 — 25 outubro 2026
 
 - v07 preservada como estudo; a entrega integral ainda não estava concluída. Galerias v07/v08 produzidas nesta sessão.
