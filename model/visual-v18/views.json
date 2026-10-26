@@ -1,0 +1,30 @@
+[
+  {
+    "id": "children-wide",
+    "room": "Quarto das crianças",
+    "floor": "P0",
+    "scene": "CP_V08_P0",
+    "camera": "V18_CAM_children-wide"
+  },
+  {
+    "id": "children-bed",
+    "room": "Quarto das crianças",
+    "floor": "P0",
+    "scene": "CP_V08_P0",
+    "camera": "V18_CAM_children-bed"
+  },
+  {
+    "id": "children-play",
+    "room": "Quarto das crianças",
+    "floor": "P0",
+    "scene": "CP_V08_P0",
+    "camera": "V18_CAM_children-play"
+  },
+  {
+    "id": "children-toys",
+    "room": "Brinquedos e puffs",
+    "scene": "CP_V08_P0",
+    "camera": "V18_CAM_children-toys",
+    "floor": "P0"
+  }
+]

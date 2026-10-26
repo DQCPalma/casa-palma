@@ -588,5 +588,16 @@
       7442
     ],
     "circulation_pinch_m": 0.56
+  },
+  "visual_revision_v18": {
+    "master": "model/blender/Casa_Palma_Master_v18.blend",
+    "gallery": "model/visual-v18/index.html",
+    "status": "visual_study_pending_validation",
+    "poliiigon_assets": [
+      7827,
+      7760,
+      7442
+    ],
+    "bed_cot_nominal_gap_m": 0.77
   }
 }

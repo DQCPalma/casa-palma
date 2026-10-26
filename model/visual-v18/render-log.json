@@ -1,0 +1,74 @@
+[
+  {
+    "id": "children-wide",
+    "room": "Quarto das crianças",
+    "scene": "CP_V08_P0",
+    "camera": "V18_CAM_children-wide",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 16.57,
+    "file": "model/visual-v18/previews/children-wide.jpg",
+    "sha256": "e5a21577e4f88371d9cc32f8fe0e837432b957a1bf7f17e2bed4a56a123c5c72",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "children-bed",
+    "room": "Quarto das crianças",
+    "scene": "CP_V08_P0",
+    "camera": "V18_CAM_children-bed",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 16.59,
+    "file": "model/visual-v18/previews/children-bed.jpg",
+    "sha256": "165f8c9939628f05106b56a71e80762b4b703a04a3a861c4be4bc70f09bc74e0",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "children-play",
+    "room": "Quarto das crianças",
+    "scene": "CP_V08_P0",
+    "camera": "V18_CAM_children-play",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 16.79,
+    "file": "model/visual-v18/previews/children-play.jpg",
+    "sha256": "fcf189dc977ba25231fbb616da63898c0a3c1ae28537b2f2de155d0a7d9814da",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "children-toys",
+    "room": "Brinquedos e puffs",
+    "scene": "CP_V08_P0",
+    "camera": "V18_CAM_children-toys",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 16.35,
+    "file": "model/visual-v18/previews/children-toys.jpg",
+    "sha256": "f9177f4a5a90b57320f8856bff1ca52da937c372ce296f517eafe931f1f65c15",
+    "status": "preview",
+    "original_png": null
+  }
+]

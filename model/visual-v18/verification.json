@@ -1,0 +1,21 @@
+{
+  "cot_bounds": [
+    [
+      7.077500343322754,
+      0.9775000214576721,
+      0.019999999552965164
+    ],
+    [
+      7.802499771118164,
+      2.3625001907348633,
+      0.9424999952316284
+    ]
+  ],
+  "cot_to_bed_nominal_gap_m": 0.77,
+  "architecture_changed": false,
+  "full_circulation_validation": false,
+  "cot_wall_penetration_corrected_after_preview": true,
+  "actual_objects": 470,
+  "texture_maps": 17,
+  "missing_textures": []
+}
