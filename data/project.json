@@ -656,5 +656,26 @@
     "umbrella": false,
     "planter": "glass side and behind L seating, connected to pool side",
     "bench_translation_x_m": -0.2
+  },
+  "visual_revision_v24": {
+    "master": "model/blender/Casa_Palma_Master_v24.blend",
+    "gallery": "model/visual-v24/index.html",
+    "status": "visual_study_pending_validation",
+    "pool_unchanged": true,
+    "water_free_m": [
+      2.24,
+      1.84
+    ],
+    "water_requested_m": [
+      2.4,
+      2
+    ],
+    "pool_envelope_m": [
+      3.88,
+      2.6
+    ],
+    "top_above_base_m": 0.87,
+    "paving_module_m": 1.2,
+    "conflict": "requested water dimensions incompatible with current nominal zones and 8cm walls"
   }
 }

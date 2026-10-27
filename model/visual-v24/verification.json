@@ -1,0 +1,25 @@
+{
+  "pool_unchanged": true,
+  "pool_before": "47351442655f634771e71a3870d4aa4db884a177f0af4be79ec4538b1faf02c3",
+  "pool_after": "47351442655f634771e71a3870d4aa4db884a177f0af4be79ec4538b1faf02c3",
+  "tile_pitch_m": 1.2,
+  "joints_m": 0.003,
+  "poliigon_result": [
+    "FINISHED"
+  ],
+  "nominal_water": [
+    2.4,
+    2
+  ],
+  "actual_water": [
+    2.239999771118164,
+    1.8400001525878906,
+    0.7190003395080566
+  ],
+  "actual_glass": [
+    2.239999771118164,
+    0.032000064849853516,
+    0.5900001525878906
+  ],
+  "status": "measured model, not validated construction"
+}

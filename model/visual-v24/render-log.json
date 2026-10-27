@@ -1,0 +1,92 @@
+[
+  {
+    "id": "pool-front",
+    "room": "pool-front",
+    "scene": "CP_V24_POOL_MEASURED",
+    "camera": "V24_CAM_pool-front",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 17.21,
+    "file": "model/visual-v24/previews/pool-front.jpg",
+    "sha256": "0ce7da0d1c739953906f2e5fa89d1402844141dd54fe7306a7143d55e782fdc6",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "pool-plan",
+    "room": "pool-plan",
+    "scene": "CP_V24_POOL_PLAN",
+    "camera": "V24_CAM_pool-plan",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 16.53,
+    "file": "model/visual-v24/previews/pool-plan.jpg",
+    "sha256": "91a8bd9f8482f6f64cf86a6061b7550c49b98fdcfce702fc35151ef6cb3ea055",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "wall-decor",
+    "room": "wall-decor",
+    "scene": "CP_V08_TERRACE_DUSK",
+    "camera": "V24_CAM_wall-decor",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 39.69,
+    "file": "model/visual-v24/previews/wall-decor.jpg",
+    "sha256": "18a92a3acaebca86dc9f099112785694ace390a3539a8d1211fa2457d763894a",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "terrace-floor",
+    "room": "terrace-floor",
+    "scene": "CP_V08_TERRACE_DUSK",
+    "camera": "V24_CAM_terrace-floor",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 46.59,
+    "file": "model/visual-v24/previews/terrace-floor.jpg",
+    "sha256": "7e97a81611880c77d277cac5453b669019a62e578113369269da3b67f29df967",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "pool-axon",
+    "room": "pool-axon",
+    "scene": "CP_V24_POOL_MEASURED",
+    "camera": "V24_CAM_pool-axon",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 18.34,
+    "file": "model/visual-v24/previews/pool-axon.jpg",
+    "sha256": "d33e7c1b3a5aa25581e76d6abfd4437c6455d5437ba08e732e1486c9b51324ab",
+    "status": "preview",
+    "original_png": null
+  }
+]

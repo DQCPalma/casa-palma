@@ -1,0 +1,37 @@
+[
+  {
+    "id": "wall-decor",
+    "room": "wall-decor",
+    "floor": "Terrace",
+    "scene": "CP_V08_TERRACE_DUSK",
+    "camera": "V24_CAM_wall-decor"
+  },
+  {
+    "id": "terrace-floor",
+    "room": "terrace-floor",
+    "floor": "Terrace",
+    "scene": "CP_V08_TERRACE_DUSK",
+    "camera": "V24_CAM_terrace-floor"
+  },
+  {
+    "id": "pool-front",
+    "room": "pool-front",
+    "floor": "Terrace",
+    "scene": "CP_V24_POOL_MEASURED",
+    "camera": "V24_CAM_pool-front"
+  },
+  {
+    "id": "pool-axon",
+    "room": "pool-axon",
+    "floor": "Terrace",
+    "scene": "CP_V24_POOL_MEASURED",
+    "camera": "V24_CAM_pool-axon"
+  },
+  {
+    "id": "pool-plan",
+    "room": "pool-plan",
+    "floor": "Terrace",
+    "scene": "CP_V24_POOL_PLAN",
+    "camera": "V24_CAM_pool-plan"
+  }
+]
