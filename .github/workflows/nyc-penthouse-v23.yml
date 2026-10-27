@@ -1,0 +1,47 @@
+name: Casa Palma — NYC penthouse 25 views / v23
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/nyc-penthouse-v23.yml
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Recover compressed Blender v23 into a temporary native copy
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y zstd
+          python3 - <<'PY'
+          from pathlib import Path
+          p=Path("model/blender/Casa_Palma_Master_v23.blend")
+          magic=p.open("rb").read(7)
+          print("STORED_MASTER_MAGIC",repr(magic), "SIZE",p.stat().st_size)
+          PY
+          mkdir -p /tmp/casapalma
+          zstd -d -f model/blender/Casa_Palma_Master_v23.blend -o /tmp/casapalma/Casa_Palma_Master_v23.blend
+          python3 - <<'PY'
+          from pathlib import Path
+          p=Path("/tmp/casapalma/Casa_Palma_Master_v23.blend")
+          magic=p.open("rb").read(7)
+          print("DECOMPRESSED_MASTER_MAGIC",repr(magic),"SIZE",p.stat().st_size)
+          assert magic==b"BLENDER","Decompression output is still not a native Blender file"
+          PY
+      - name: Install Blender
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y blender
+      - name: Render 25 NYC material-study views from original v23
+        run: blender -b /tmp/casapalma/Casa_Palma_Master_v23.blend --python scripts/render_nyc_penthouse_v23.py
+      - name: Save private previews
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: casa-palma-nyc-penthouse-v23-25views
+          path: model/penthouse-nyc-v23/
+          if-no-files-found: error
+          retention-days: 14
