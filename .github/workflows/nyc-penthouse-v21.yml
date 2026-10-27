@@ -1,0 +1,28 @@
+name: Casa Palma — NYC penthouse 25 Blender views
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/nyc-penthouse-v21.yml
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Blender
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y blender
+      - name: Render 25 NYC concept views from genuine v21
+        run: blender -b model/blender/Casa_Palma_Master_v21.blend --python scripts/render_nyc_penthouse_v21.py
+      - name: Save private preview gallery
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: casa-palma-nyc-penthouse-v21-25views
+          path: model/penthouse-nyc-v21/
+          if-no-files-found: error
+          retention-days: 14
