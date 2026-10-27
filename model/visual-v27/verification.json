@@ -1,0 +1,87 @@
+{
+  "objects": 798,
+  "archived": [
+    "V15_mirror_back.001",
+    "V15_mirror_back",
+    "V15_mirror_back.002"
+  ],
+  "poliigon": "{'FINISHED'}",
+  "rooms": [
+    {
+      "id": "master",
+      "floor": "P0",
+      "x": 2.98,
+      "X": 3.82,
+      "y": -1.138,
+      "Y": -0.618,
+      "z": 0,
+      "front": -1,
+      "mirror": "V15_mirror_back.001",
+      "shower": [
+        1.7,
+        -2.148,
+        2.4,
+        -0.658
+      ],
+      "rug": [
+        2.95,
+        -1.92,
+        3.7,
+        -1.39
+      ]
+    },
+    {
+      "id": "child",
+      "floor": "P0",
+      "x": 8.33,
+      "X": 9.19,
+      "y": 1.412,
+      "Y": 1.932,
+      "z": 0,
+      "front": 1,
+      "mirror": "V15_mirror_back",
+      "shower": [
+        10.05,
+        1.382,
+        10.9,
+        3.062
+      ],
+      "rug": [
+        8.45,
+        2.1,
+        9.2,
+        2.8
+      ]
+    },
+    {
+      "id": "social",
+      "floor": "P1",
+      "x": 3.17,
+      "X": 3.91,
+      "y": -2.013,
+      "Y": -1.493,
+      "z": 2.8,
+      "front": 1,
+      "mirror": "V15_mirror_back.002",
+      "shower": [
+        1.72,
+        -2.003,
+        2.52,
+        -0.653
+      ],
+      "rug": [
+        3.18,
+        -1.36,
+        3.85,
+        -0.88
+      ]
+    }
+  ],
+  "limitations": [
+    "Builder lacquer/chrome retained rather than photographic oak/bronze",
+    "Existing fixture positions retained; no architectural approval",
+    "No bathtub introduced; shower accesses require visual QA"
+  ],
+  "qa": "Old partial shower glazing archived; recessed stone basins; curved leaves; sand tone is provisional, builder sintered stone category retained.",
+  "qa_added": 28
+}

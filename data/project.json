@@ -709,5 +709,15 @@
       0.91
     ],
     "poliigon_asset": 7442
+  },
+  "visual_revision_v27": {
+    "master": "model/blender/Casa_Palma_Master_v27.blend",
+    "gallery": "model/visual-v27/index.html",
+    "status": "preview_reference_adaptation_pending_validation",
+    "rooms": 3,
+    "cameras": 6,
+    "builder_finish_categories_retained": true,
+    "stone_colour": "working_assumption",
+    "poliigon_asset": 7442
   }
 }

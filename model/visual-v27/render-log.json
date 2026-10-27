@@ -1,0 +1,110 @@
+[
+  {
+    "id": "wc-master-a",
+    "room": "WC principal",
+    "scene": "CP_V08_P0",
+    "camera": "V08_CAM_wc-master-a",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 19.62,
+    "file": "model/visual-v27/previews/wc-master-a.jpg",
+    "sha256": "72061302a95a66f2e5af4145dd7eb473691f3fe67acd55499d72f5c5f027360e",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "wc-master-b",
+    "room": "WC principal",
+    "scene": "CP_V08_P0",
+    "camera": "V08_CAM_wc-master-b",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 20.47,
+    "file": "model/visual-v27/previews/wc-master-b.jpg",
+    "sha256": "9706318c3369a7f9af7811240e01dfdb03d27140672f4dbc6650fa38144bdbf0",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "wc-child-a",
+    "room": "WC das criancas",
+    "scene": "CP_V08_P0",
+    "camera": "V08_CAM_wc-child-a",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 20.71,
+    "file": "model/visual-v27/previews/wc-child-a.jpg",
+    "sha256": "1ba6399345849b322f4b04a0cc4bb4646d60a6bf92102f62a590f79c1cdd325e",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "wc-child-b",
+    "room": "WC das criancas",
+    "scene": "CP_V08_P0",
+    "camera": "V08_CAM_wc-child-b",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 24.79,
+    "file": "model/visual-v27/previews/wc-child-b.jpg",
+    "sha256": "7a8c1ada39265e68f3e8d5c882b71891094421f199142615d3e241a5093093e2",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "wc-social-a",
+    "room": "WC social",
+    "scene": "CP_V08_P1",
+    "camera": "V08_CAM_wc-social-a",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 22.42,
+    "file": "model/visual-v27/previews/wc-social-a.jpg",
+    "sha256": "fbe94d4e9ee770b3967feb70f32a4aed54d9043218f5e90deff33cf8e48d0f76",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "wc-social-b",
+    "room": "WC social",
+    "scene": "CP_V08_P1",
+    "camera": "V08_CAM_wc-social-b",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 36.37,
+    "file": "model/visual-v27/previews/wc-social-b.jpg",
+    "sha256": "553f54cdea048174bfaee7c609feff2e6bc12f13fa987ddfa7174fa93dfe1363",
+    "status": "preview",
+    "original_png": null
+  }
+]
