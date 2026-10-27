@@ -719,5 +719,16 @@
     "builder_finish_categories_retained": true,
     "stone_colour": "working_assumption",
     "poliigon_asset": 7442
+  },
+  "visual_revision_v28": {
+    "master": "model/blender/Casa_Palma_Master_v27.blend",
+    "gallery": "model/visual-v28/index.html",
+    "images": 30,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "engine": "Cycles/OptiX",
+    "status": "current_state_survey_not_final_approval"
   }
 }

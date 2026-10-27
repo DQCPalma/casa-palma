@@ -1,5 +1,7 @@
 # CASA PALMA
 
+> **Visita integral atual — v28:** [30 imagens Full HD Cycles/OptiX](model/visual-v28/index.html), renderizadas do [Master v27](model/blender/Casa_Palma_Master_v27.blend). [Notas e limitações](docs/OVERVIEW_V28.md). Estado atual de estudo, não aprovação final.
+
 > **Estado atual — 26-10-2026 (Master Blender v16):** [resumo de continuidade](docs/CONTINUITY_2026-10-26.md) · [master v16](model/blender/Casa_Palma_Master_v16.blend) · [galeria de revisão v16](model/visual-v16/index.html) · [estado detalhado](docs/STATUS.md). Duas previews v16 a 1920×1080; **não** são renders finais nem modelo de execução validado. A pasta `model/web-v16/` é a importação da antiga visita web v1.6, não um novo website final.
 
 > **Mobiliário v15:** [galeria](model/visual-v15/index.html) · [Master Duplex](model/blender/Casa_Palma_Master_v15.blend) · [biblioteca Blender](model/blender/Casa_Palma_Furniture_Library_v15.blend). 16 conjuntos interpretados das fotografias; previews e dimensões propostas.
