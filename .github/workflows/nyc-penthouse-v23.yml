@@ -12,6 +12,15 @@ jobs:
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
+      - name: Verify actual Blender master (fail fast)
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          p=Path("model/blender/Casa_Palma_Master_v23.blend")
+          print("MASTER_BYTES",p.stat().st_size,"MAGIC",repr(p.open("rb").read(32)),flush=True)
+          if p.open("rb").read(7) != b"BLENDER":
+              raise SystemExit("INVALID_MASTER: File is not native Blender bytes; must recover original binary from Codex/Blender before producing legitimate renders.")
+          PY
       - name: Install Blender
         run: |
           sudo apt-get update -qq
