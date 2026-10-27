@@ -1,0 +1,23 @@
+[
+  {
+    "id": "pool-overview",
+    "room": "pool-overview",
+    "floor": "Terrace",
+    "scene": "CP_V24_POOL_MEASURED",
+    "camera": "V25_CAM_pool-overview"
+  },
+  {
+    "id": "low-lounge",
+    "room": "low-lounge",
+    "floor": "Terrace",
+    "scene": "CP_V08_TERRACE_DUSK",
+    "camera": "V25_CAM_low-lounge"
+  },
+  {
+    "id": "rear-platform",
+    "room": "rear-platform",
+    "floor": "Terrace",
+    "scene": "CP_V08_TERRACE_DUSK",
+    "camera": "V25_CAM_rear-platform"
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "pool-overview",
+    "room": "pool-overview",
+    "scene": "CP_V24_POOL_MEASURED",
+    "camera": "V25_CAM_pool-overview",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 16.52,
+    "file": "model/visual-v25/previews/pool-overview.jpg",
+    "sha256": "4e8bcbcd1a7720067b82c8c1cc9a8f137949b6a9fe0ccbd3d7fc32e3c078d22a",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "low-lounge",
+    "room": "low-lounge",
+    "scene": "CP_V08_TERRACE_DUSK",
+    "camera": "V25_CAM_low-lounge",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 36.08,
+    "file": "model/visual-v25/previews/low-lounge.jpg",
+    "sha256": "8d42ce581dba447d782fd9b0c9b8cd7aa30a4092cac120978b77269ab6d71f56",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "rear-platform",
+    "room": "rear-platform",
+    "scene": "CP_V08_TERRACE_DUSK",
+    "camera": "V25_CAM_rear-platform",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 43.06,
+    "file": "model/visual-v25/previews/rear-platform.jpg",
+    "sha256": "04394faca91acefabca94a79ad1f9b540ece7eea8cdf44e1fcbcd61b5ee021d2",
+    "status": "preview",
+    "original_png": null
+  }
+]

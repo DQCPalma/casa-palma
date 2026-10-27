@@ -677,5 +677,22 @@
     "top_above_base_m": 0.87,
     "paving_module_m": 1.2,
     "conflict": "requested water dimensions incompatible with current nominal zones and 8cm walls"
+  },
+  "visual_revision_v25": {
+    "master": "model/blender/Casa_Palma_Master_v25.blend",
+    "gallery": "model/visual-v25/index.html",
+    "status": "client_dimension_correction_site_compatibility_pending",
+    "pool_envelope_m": [
+      3.88,
+      2.8
+    ],
+    "rear_platform_depth_m": 0.6,
+    "water_unchanged": true,
+    "mattress_m": [
+      0.76,
+      1.66,
+      0.14
+    ],
+    "slab_compatibility": "new rear boundary 20cm beyond prior slab model; not validated"
   }
 }
