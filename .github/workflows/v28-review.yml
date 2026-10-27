@@ -1,0 +1,25 @@
+name: Casa Palma v28 source image review
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/v28-review.yml
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Copy original Cycles OptiX contact sheets
+        run: |
+          mkdir -p /tmp/review
+          cp model/visual-v28/contact-*.jpg /tmp/review/
+          cp model/visual-v28/verification.json /tmp/review/
+          cp model/visual-v28/render-log.json /tmp/review/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: casa-palma-v28-contacts-original
+          path: /tmp/review/
+          if-no-files-found: error
+          retention-days: 14
