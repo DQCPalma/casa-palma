@@ -1,0 +1,23 @@
+[
+  {
+    "id": "chaise-detail",
+    "room": "chaise-detail",
+    "floor": "Terrace",
+    "scene": "CP_V08_TERRACE_DUSK",
+    "camera": "V26_CAM_chaise-detail"
+  },
+  {
+    "id": "chaise-side",
+    "room": "chaise-side",
+    "floor": "Terrace",
+    "scene": "CP_V08_TERRACE_DUSK",
+    "camera": "V26_CAM_chaise-side"
+  },
+  {
+    "id": "pool-overview",
+    "room": "pool-overview",
+    "floor": "Terrace",
+    "scene": "CP_V24_POOL_MEASURED",
+    "camera": "V26_CAM_pool-overview"
+  }
+]

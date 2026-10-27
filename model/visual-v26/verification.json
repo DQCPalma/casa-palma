@@ -1,0 +1,30 @@
+{
+  "water_unchanged": true,
+  "pool_envelope_m": [
+    3.88,
+    2.8
+  ],
+  "chaise_bounds": [
+    [
+      1.9231899976730347,
+      -7.693809986114502,
+      4.0320000648498535
+    ],
+    [
+      2.7631900310516357,
+      -5.908999919891357,
+      4.941932678222656
+    ]
+  ],
+  "chaise_size": [
+    0.8400000333786011,
+    1.7848100662231445,
+    0.9099326133728027
+  ],
+  "platform_clearance_each_side_m": 0.08,
+  "poliigon": [
+    "FINISHED"
+  ],
+  "reference_sha256": "660dd194011951a8de1d65168e35d140574c24f9676439fe70e7a83bdbecb5b3",
+  "status": "visual reference interpretation; dimensions adapted, not exact product replica"
+}

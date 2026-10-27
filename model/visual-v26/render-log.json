@@ -1,0 +1,56 @@
+[
+  {
+    "id": "chaise-detail",
+    "room": "chaise-detail",
+    "scene": "CP_V08_TERRACE_DUSK",
+    "camera": "V26_CAM_chaise-detail",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 15.72,
+    "file": "model/visual-v26/previews/chaise-detail.jpg",
+    "sha256": "a5ceaaf878afb1e798c9e2cd9089612590a51045676f1bacb3e543adc4aedd2d",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "chaise-side",
+    "room": "chaise-side",
+    "scene": "CP_V08_TERRACE_DUSK",
+    "camera": "V26_CAM_chaise-side",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 15.51,
+    "file": "model/visual-v26/previews/chaise-side.jpg",
+    "sha256": "ce9c948febdd2f43dba995681092756428cd7d9427f73822637381727a83d9f9",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "pool-overview",
+    "room": "pool-overview",
+    "scene": "CP_V24_POOL_MEASURED",
+    "camera": "V26_CAM_pool-overview",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 11.38,
+    "file": "model/visual-v26/previews/pool-overview.jpg",
+    "sha256": "93001a1433d3df3b4f528f03635747306ec4f0375c0ff092e23eb770abdfae34",
+    "status": "preview",
+    "original_png": null
+  }
+]

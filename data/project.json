@@ -694,5 +694,20 @@
       0.14
     ],
     "slab_compatibility": "new rear boundary 20cm beyond prior slab model; not validated"
+  },
+  "visual_revision_v26": {
+    "master": "model/blender/Casa_Palma_Master_v26.blend",
+    "gallery": "model/visual-v26/index.html",
+    "status": "reference_interpretation_pending_validation",
+    "pool_envelope_m": [
+      3.88,
+      2.8
+    ],
+    "chaise_nominal_m": [
+      0.84,
+      1.785,
+      0.91
+    ],
+    "poliigon_asset": 7442
   }
 }
