@@ -768,5 +768,14 @@
     "verified_full_hd_renders": 38,
     "guard_height_m": 1.1,
     "guard_status": "working_assumption"
+  },
+  "visual_revision_v33": {
+    "status": "visual_proposal",
+    "master": "model/blender/Casa_Palma_Master_v33.blend",
+    "gallery": "model/visual-v33/index.html",
+    "full_hd_previews": 10,
+    "shower_selected_by_user": "WC principal",
+    "corridor_wardrobe_width_m": 1.975,
+    "living_tv_cabinet_width_m": 2.689
   }
 }

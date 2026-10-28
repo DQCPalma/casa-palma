@@ -1,0 +1,72 @@
+[
+  {
+    "id": "suite-head",
+    "room": "Suite cabeceira",
+    "floor": "P0",
+    "scene": "CP_V08_P0",
+    "camera": "V29_CAM_suite-head"
+  },
+  {
+    "id": "suite-tv",
+    "room": "Suite TV",
+    "floor": "P0",
+    "scene": "CP_V08_P0",
+    "camera": "V29_CAM_suite-tv"
+  },
+  {
+    "id": "doors",
+    "room": "Portas brancas",
+    "floor": "P0",
+    "scene": "CP_V08_P0",
+    "camera": "V08_CAM_hall-b"
+  },
+  {
+    "id": "living",
+    "room": "Movel TV",
+    "floor": "P1",
+    "scene": "CP_V08_P1",
+    "camera": "V32_CAM_living-4"
+  },
+  {
+    "id": "kitchen",
+    "room": "Cozinha",
+    "floor": "P1",
+    "scene": "CP_V08_P1",
+    "camera": "V31_CAM_kitchen_corner"
+  },
+  {
+    "id": "stools",
+    "room": "Bancos cozinha",
+    "floor": "P1",
+    "scene": "CP_V08_P1",
+    "camera": "V33_CAM_stools"
+  },
+  {
+    "id": "terrace",
+    "room": "Lanterna",
+    "floor": "P1",
+    "scene": "CP_V08_P1",
+    "camera": "V33_CAM_terrace"
+  },
+  {
+    "id": "corridor",
+    "room": "Roupeiro do corredor",
+    "floor": "P0",
+    "scene": "CP_V08_P0",
+    "camera": "V33_CAM_corridor"
+  },
+  {
+    "id": "wc-master-a",
+    "room": "WC principal — duche invertido",
+    "floor": "P0",
+    "scene": "CP_V08_P0",
+    "camera": "V08_CAM_wc-master-a"
+  },
+  {
+    "id": "wc-master-b",
+    "room": "WC principal — duche invertido",
+    "floor": "P0",
+    "scene": "CP_V08_P0",
+    "camera": "V08_CAM_wc-master-b"
+  }
+]

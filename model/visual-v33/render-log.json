@@ -1,0 +1,182 @@
+﻿[
+  {
+    "id": "suite-head",
+    "room": "Suite cabeceira",
+    "scene": "CP_V08_P0",
+    "camera": "V29_CAM_suite-head",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 22.98,
+    "file": "model/visual-v33/previews/suite-head.jpg",
+    "sha256": "2dfea3478d12b0e9f522621a88d12ac1567375717d06046db3e1fef6662f226d",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "suite-tv",
+    "room": "Suite TV",
+    "scene": "CP_V08_P0",
+    "camera": "V29_CAM_suite-tv",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 22.55,
+    "file": "model/visual-v33/previews/suite-tv.jpg",
+    "sha256": "7139f366209991a32a722bc73929af2310f041cc15927d8abbf1d8e4136fe409",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "doors",
+    "room": "Portas brancas",
+    "scene": "CP_V08_P0",
+    "camera": "V08_CAM_hall-b",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 22.22,
+    "file": "model/visual-v33/previews/doors.jpg",
+    "sha256": "25a56019cba73cc50c75ac11dc72dabbe8d8cf9ede42c5f556f3b988adfa21dc",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "living",
+    "room": "Movel TV",
+    "scene": "CP_V08_P1",
+    "camera": "V32_CAM_living-4",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 19.49,
+    "file": "model/visual-v33/previews/living.jpg",
+    "sha256": "17cee46e4faa090a70987f6fe828b2a06b4a7f21f5f88d20fc4d12fadf584d02",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "corridor",
+    "room": "Roupeiro do corredor",
+    "scene": "CP_V08_P0",
+    "camera": "V33_CAM_corridor",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 21.59,
+    "file": "model/visual-v33/previews/corridor.jpg",
+    "sha256": "60eb44c3f77ee0c229111fb374953c3e0dd1a67fa29de59d442b7828655634a3",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "kitchen",
+    "room": "Cozinha",
+    "scene": "CP_V08_P1",
+    "camera": "V31_CAM_kitchen_corner",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 12.58,
+    "file": "model/visual-v33/previews/kitchen.jpg",
+    "sha256": "fc360b27cfcc9474f25d7543fda7092908a958f69627f28d6675dea889ef3b7b",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "stools",
+    "room": "Bancos cozinha",
+    "scene": "CP_V08_P1",
+    "camera": "V33_CAM_stools",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 12.32,
+    "file": "model/visual-v33/previews/stools.jpg",
+    "sha256": "8774a4db4cdf077df848a144973eb9fde1aeb222cc03cedbe751937682421533",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "wc-master-a",
+    "room": "WC principal — duche invertido",
+    "scene": "CP_V08_P0",
+    "camera": "V08_CAM_wc-master-a",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 14.98,
+    "file": "model/visual-v33/previews/wc-master-a.jpg",
+    "sha256": "b2fe13941474816453e868406e856a3b75dd8bfa367e5be66806c043cd22ec57",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "wc-master-b",
+    "room": "WC principal — duche invertido",
+    "scene": "CP_V08_P0",
+    "camera": "V08_CAM_wc-master-b",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 14.64,
+    "file": "model/visual-v33/previews/wc-master-b.jpg",
+    "sha256": "6d11aac9104203ded1ab08005e4e3b212539082c6aea45113e0df21678b05110",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "terrace",
+    "room": "Lanterna",
+    "scene": "CP_V08_P1",
+    "camera": "V33_CAM_terrace",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 12.17,
+    "file": "model/visual-v33/previews/terrace.jpg",
+    "sha256": "747294c5ab572c13874be07651efa37d4eed2f7482f8a67010465ac51821f231",
+    "status": "preview",
+    "original_png": null
+  }
+]

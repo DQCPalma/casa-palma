@@ -1,3 +1,8 @@
+# Estado atual — Master v33 / 28 outubro 2026
+
+[Galeria das correções](../model/visual-v33/index.html) · [Alterações e limites](CHANGES_V33.md). Dez previews Full HD Cycles/OptiX. Portas brancas, roupeiro voltado ao hall, frentes da suíte alinhadas, duche principal invertido, móvel TV entre postes, bancos recuados sob o balcão, remate da cozinha e lanterna junto ao banco. Visita integral anterior preservada em v32.
+
+---
 # Estado atual — Master v32 / 28 outubro 2026
 
 [Visita completa: 38 renders Full HD](../model/visual-v32/index.html) · [Alterações e limites](CHANGES_V32.md). Guarda de vidro em L proposta a 1,10m, TV apoiada no móvel e cadeiras aproximadas 18cm. Renders Cycles/OptiX concluídos e inspecionados; quatro vistas por espaço e duas por WC.

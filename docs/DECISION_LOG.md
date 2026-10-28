@@ -367,3 +367,7 @@ Esta revisão valida os encaixes visuais no modelo, não medidas de fabrico, fer
 ## 2026-10-28 — v32
 
 Muro da TV arquivado a pedido do cliente e substituído por guarda de vidro em L a 1,10m (hipótese visual, não certificada), conservando postes CAD. TV sobre pedestal no móvel. Cadeiras aproximadas 18cm e apoios corrigidos. 38 renders Full HD concluídos; ver CHANGES_V32.md.
+
+
+## 2026-10-28 — v33
+Pedido explícito: portas P0 brancas com maçanetas; roupeiro com acesso pelo hall; alinhamento frontal dos superiores da suíte; duche identificado como WC principal; TV de poste a poste; bancos parcialmente sob balcão; cozinha sem lacuna junto ao WC; lanterna no fim do banco L. Executado em novo master. Ver CHANGES_V33.md para dimensões e limites. Acabamento branco e orientação do acesso são decisões do utilizador; geometria construtiva continua proposta a validar.
