@@ -1,3 +1,8 @@
+# Estado atual — Master v32 / 28 outubro 2026
+
+[Visita completa: 38 renders Full HD](../model/visual-v32/index.html) · [Alterações e limites](CHANGES_V32.md). Guarda de vidro em L proposta a 1,10m, TV apoiada no móvel e cadeiras aproximadas 18cm. Renders Cycles/OptiX concluídos e inspecionados; quatro vistas por espaço e duas por WC.
+
+---
 # Estado atual — Master v31 / 28 outubro 2026
 
 [Galeria v31](../model/visual-v31/index.html) · [Correções verificadas e limitações](CHANGES_V31.md). Cinco previews Full HD. Cozinha contínua em L, beliche encostado, roupeiro infantil branco/preto e hall rematado. Secções seguintes históricas.

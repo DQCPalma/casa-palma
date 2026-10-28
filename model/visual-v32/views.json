@@ -1,5 +1,89 @@
 [
   {
+    "id": "hall-1",
+    "room": "Hall e escadas",
+    "floor": "P0",
+    "scene": "CP_V08_P0",
+    "camera": "V30_CAM_hall"
+  },
+  {
+    "id": "hall-2",
+    "room": "Hall e escadas",
+    "floor": "P0",
+    "scene": "CP_V08_P0",
+    "camera": "V08_CAM_hall-a"
+  },
+  {
+    "id": "hall-3",
+    "room": "Hall e escadas",
+    "floor": "P0",
+    "scene": "CP_V08_P0",
+    "camera": "V08_CAM_hall-b"
+  },
+  {
+    "id": "hall-4",
+    "room": "Hall e escadas",
+    "floor": "P0",
+    "scene": "CP_V08_P0",
+    "camera": "V32_CAM_hall-4"
+  },
+  {
+    "id": "suite-1",
+    "room": "Suite principal",
+    "floor": "P0",
+    "scene": "CP_V08_P0",
+    "camera": "V29_CAM_suite-head"
+  },
+  {
+    "id": "suite-2",
+    "room": "Suite principal",
+    "floor": "P0",
+    "scene": "CP_V08_P0",
+    "camera": "V29_CAM_suite-tv"
+  },
+  {
+    "id": "suite-3",
+    "room": "Suite principal",
+    "floor": "P0",
+    "scene": "CP_V08_P0",
+    "camera": "V29_CAM_suite-wide"
+  },
+  {
+    "id": "suite-4",
+    "room": "Suite principal",
+    "floor": "P0",
+    "scene": "CP_V08_P0",
+    "camera": "V32_CAM_suite-4"
+  },
+  {
+    "id": "children-1",
+    "room": "Quarto das crianÃ§as",
+    "floor": "P0",
+    "scene": "CP_V08_P0",
+    "camera": "V30_CAM_bunk"
+  },
+  {
+    "id": "children-2",
+    "room": "Quarto das crianÃ§as",
+    "floor": "P0",
+    "scene": "CP_V08_P0",
+    "camera": "V30_CAM_bunk-detail"
+  },
+  {
+    "id": "children-3",
+    "room": "Quarto das crianÃ§as",
+    "floor": "P0",
+    "scene": "CP_V08_P0",
+    "camera": "V30_CAM_wardrobe"
+  },
+  {
+    "id": "children-4",
+    "room": "Quarto das crianÃ§as",
+    "floor": "P0",
+    "scene": "CP_V08_P0",
+    "camera": "V32_CAM_children-4"
+  },
+  {
     "id": "wc-master-a",
     "room": "WC principal",
     "floor": "P0",
@@ -28,83 +112,6 @@
     "camera": "V08_CAM_wc-child-b"
   },
   {
-    "id": "wc-social-a",
-    "room": "WC social",
-    "floor": "P1",
-    "scene": "CP_V08_P1",
-    "camera": "V08_CAM_wc-social-a"
-  },
-  {
-    "id": "wc-social-b",
-    "room": "WC social",
-    "floor": "P1",
-    "scene": "CP_V08_P1",
-    "camera": "V08_CAM_wc-social-b"
-  },
-  {
-    "id": "hall-1",
-    "room": "Hall e escadas",
-    "floor": "P0",
-    "scene": "CP_V08_P0",
-    "camera": "V30_CAM_hall"
-  },
-  {
-    "id": "hall-2",
-    "room": "Hall e escadas",
-    "floor": "P0",
-    "scene": "CP_V08_P0",
-    "camera": "V08_CAM_hall-a"
-  },
-  {
-    "id": "hall-3",
-    "room": "Hall e escadas",
-    "floor": "P0",
-    "scene": "CP_V08_P0",
-    "camera": "V08_CAM_hall-b"
-  },
-  {
-    "id": "suite-1",
-    "room": "Suite principal",
-    "floor": "P0",
-    "scene": "CP_V08_P0",
-    "camera": "V29_CAM_suite-head"
-  },
-  {
-    "id": "suite-2",
-    "room": "Suite principal",
-    "floor": "P0",
-    "scene": "CP_V08_P0",
-    "camera": "V29_CAM_suite-tv"
-  },
-  {
-    "id": "suite-3",
-    "room": "Suite principal",
-    "floor": "P0",
-    "scene": "CP_V08_P0",
-    "camera": "V29_CAM_suite-wide"
-  },
-  {
-    "id": "children-1",
-    "room": "Quarto das crianças",
-    "floor": "P0",
-    "scene": "CP_V08_P0",
-    "camera": "V30_CAM_bunk"
-  },
-  {
-    "id": "children-2",
-    "room": "Quarto das crianças",
-    "floor": "P0",
-    "scene": "CP_V08_P0",
-    "camera": "V30_CAM_bunk-detail"
-  },
-  {
-    "id": "children-3",
-    "room": "Quarto das crianças",
-    "floor": "P0",
-    "scene": "CP_V08_P0",
-    "camera": "V30_CAM_wardrobe"
-  },
-  {
     "id": "living-1",
     "room": "Sala",
     "floor": "P1",
@@ -124,6 +131,13 @@
     "floor": "P1",
     "scene": "CP_V08_P1",
     "camera": "V30_CAM_sideboards"
+  },
+  {
+    "id": "living-4",
+    "room": "Sala",
+    "floor": "P1",
+    "scene": "CP_V08_P1",
+    "camera": "V32_CAM_living-4"
   },
   {
     "id": "kitchen-1",
@@ -147,6 +161,13 @@
     "camera": "V19_CAM_living-kitchen"
   },
   {
+    "id": "kitchen-4",
+    "room": "Cozinha",
+    "floor": "P1",
+    "scene": "CP_V08_P1",
+    "camera": "V32_CAM_kitchen-4"
+  },
+  {
     "id": "dining-1",
     "room": "Jantar",
     "floor": "P1",
@@ -158,91 +179,7 @@
     "room": "Jantar",
     "floor": "P1",
     "scene": "CP_V08_P1",
-    "camera": "V19_CAM_decor"
-  },
-  {
-    "id": "office-1",
-    "room": "Escritório",
-    "floor": "P1",
-    "scene": "CP_V08_P1",
-    "camera": "V20_CAM_office-wide"
-  },
-  {
-    "id": "office-2",
-    "room": "Escritório",
-    "floor": "P1",
-    "scene": "CP_V08_P1",
-    "camera": "V20_CAM_office-detail"
-  },
-  {
-    "id": "office-3",
-    "room": "Escritório",
-    "floor": "P1",
-    "scene": "CP_V08_P1",
-    "camera": "V20_CAM_office-decor"
-  },
-  {
-    "id": "terrace-1",
-    "room": "Terraço",
-    "floor": "T",
-    "scene": "CP_V08_P1",
-    "camera": "V21_CAM_terrace-overview"
-  },
-  {
-    "id": "terrace-2",
-    "room": "Terraço",
-    "floor": "T",
-    "scene": "CP_V08_P1",
-    "camera": "V21_CAM_outdoor-kitchen"
-  },
-  {
-    "id": "terrace-3",
-    "room": "Terraço",
-    "floor": "T",
-    "scene": "CP_V08_P1",
-    "camera": "V26_CAM_pool-overview"
-  },
-  {
-    "id": "terrace-4",
-    "room": "Terraço",
-    "floor": "T",
-    "scene": "CP_V08_P1",
-    "camera": "V23_CAM_lounge-planter"
-  },
-  {
-    "id": "hall-4",
-    "room": "Hall e escadas",
-    "floor": "P0",
-    "scene": "CP_V08_P0",
-    "camera": "V32_CAM_hall-4"
-  },
-  {
-    "id": "suite-4",
-    "room": "Suite principal",
-    "floor": "P0",
-    "scene": "CP_V08_P0",
-    "camera": "V32_CAM_suite-4"
-  },
-  {
-    "id": "children-4",
-    "room": "Quarto das crianças",
-    "floor": "P0",
-    "scene": "CP_V08_P0",
-    "camera": "V32_CAM_children-4"
-  },
-  {
-    "id": "living-4",
-    "room": "Sala",
-    "floor": "P1",
-    "scene": "CP_V08_P1",
-    "camera": "V32_CAM_living-4"
-  },
-  {
-    "id": "kitchen-4",
-    "room": "Cozinha",
-    "floor": "P1",
-    "scene": "CP_V08_P1",
-    "camera": "V32_CAM_kitchen-4"
+    "camera": "V32_CAM_dining_2"
   },
   {
     "id": "dining-3",
@@ -259,10 +196,73 @@
     "camera": "V32_CAM_dining-4"
   },
   {
+    "id": "office-1",
+    "room": "EscritÃ³rio",
+    "floor": "P1",
+    "scene": "CP_V08_P1",
+    "camera": "V20_CAM_office-wide"
+  },
+  {
+    "id": "office-2",
+    "room": "EscritÃ³rio",
+    "floor": "P1",
+    "scene": "CP_V08_P1",
+    "camera": "V20_CAM_office-detail"
+  },
+  {
+    "id": "office-3",
+    "room": "EscritÃ³rio",
+    "floor": "P1",
+    "scene": "CP_V08_P1",
+    "camera": "V20_CAM_office-decor"
+  },
+  {
     "id": "office-4",
-    "room": "Escritório",
+    "room": "EscritÃ³rio",
     "floor": "P1",
     "scene": "CP_V08_P1",
     "camera": "V32_CAM_office-4"
+  },
+  {
+    "id": "wc-social-a",
+    "room": "WC social",
+    "floor": "P1",
+    "scene": "CP_V08_P1",
+    "camera": "V08_CAM_wc-social-a"
+  },
+  {
+    "id": "wc-social-b",
+    "room": "WC social",
+    "floor": "P1",
+    "scene": "CP_V08_P1",
+    "camera": "V08_CAM_wc-social-b"
+  },
+  {
+    "id": "terrace-1",
+    "room": "TerraÃ§o",
+    "floor": "T",
+    "scene": "CP_V08_P1",
+    "camera": "V21_CAM_terrace-overview"
+  },
+  {
+    "id": "terrace-2",
+    "room": "TerraÃ§o",
+    "floor": "T",
+    "scene": "CP_V08_P1",
+    "camera": "V21_CAM_outdoor-kitchen"
+  },
+  {
+    "id": "terrace-3",
+    "room": "TerraÃ§o",
+    "floor": "T",
+    "scene": "CP_V08_P1",
+    "camera": "V26_CAM_pool-overview"
+  },
+  {
+    "id": "terrace-4",
+    "room": "TerraÃ§o",
+    "floor": "T",
+    "scene": "CP_V08_P1",
+    "camera": "V23_CAM_lounge-planter"
   }
 ]

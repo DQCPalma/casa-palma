@@ -760,5 +760,13 @@
     "gallery": "model/visual-v31/index.html",
     "notes": "docs/CHANGES_V31.md",
     "verified_previews": 5
+  },
+  "visual_revision_v32": {
+    "status": "visual_proposal",
+    "master": "model/blender/Casa_Palma_Master_v32.blend",
+    "gallery": "model/visual-v32/index.html",
+    "verified_full_hd_renders": 38,
+    "guard_height_m": 1.1,
+    "guard_status": "working_assumption"
   }
 }

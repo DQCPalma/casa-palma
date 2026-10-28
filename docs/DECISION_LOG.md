@@ -362,3 +362,8 @@ Executado no Blender; master v30 preservado e novo Casa_Palma_Master_v31.blend g
 Addon Poliigon executado com asset 7760 já disponível (FINISHED); sem compras. A modelação à medida foi efetuada em bpy, mantendo os materiais existentes adequados, incluindo o lacado. Nenhuma fotografia aplicada como textura.
 
 Esta revisão valida os encaixes visuais no modelo, não medidas de fabrico, ferragens ou segurança do beliche. A chamada de render perdeu a resposta MCP, mas os cinco ficheiros e respetivos logs foram concluídos; ligação Blender novamente confirmada após o lote. Sem novos binários em assets/.
+
+
+## 2026-10-28 — v32
+
+Muro da TV arquivado a pedido do cliente e substituído por guarda de vidro em L a 1,10m (hipótese visual, não certificada), conservando postes CAD. TV sobre pedestal no móvel. Cadeiras aproximadas 18cm e apoios corrigidos. 38 renders Full HD concluídos; ver CHANGES_V32.md.
