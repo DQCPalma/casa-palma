@@ -1,0 +1,92 @@
+﻿[
+  {
+    "id": "kitchen",
+    "room": "Cozinha — armários contínuos em L",
+    "scene": "CP_V08_P1",
+    "camera": "V19_CAM_kitchen",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 16.92,
+    "file": "model/visual-v31/previews/kitchen.jpg",
+    "sha256": "13d1104e6680566ca3d2079e78ca3933a1dd736ed1c529be67688b49f054486a",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "bunk",
+    "room": "Beliche encostado ao início da parede",
+    "scene": "CP_V08_P0",
+    "camera": "V30_CAM_bunk",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 41.8,
+    "file": "model/visual-v31/previews/bunk.jpg",
+    "sha256": "985ba938a6c34c4346f94fa35de56e5db5ec690ec02c4cb1ddbcf6e58f7eac0d",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "wardrobe",
+    "room": "Roupeiro branco e puxadores pretos",
+    "scene": "CP_V08_P0",
+    "camera": "V30_CAM_wardrobe",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 54.06,
+    "file": "model/visual-v31/previews/wardrobe.jpg",
+    "sha256": "215e82eb5bd331c1b7a0e95c066eda2098f1f2dbec842d4fdf3390ed018bbb3f",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "hall",
+    "room": "Hall sem folgas periféricas",
+    "scene": "CP_V08_P0",
+    "camera": "V30_CAM_hall",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 53.27,
+    "file": "model/visual-v31/previews/hall.jpg",
+    "sha256": "7f9a4657a3f539b941ccb5a8c98b4deaa748b6db54bfde40a379c6eaf299da32",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "kitchen-corner",
+    "room": "Continuidade sobre os eletrodomésticos",
+    "scene": "CP_V08_P1",
+    "camera": "V31_CAM_kitchen_corner",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 46.17,
+    "file": "model/visual-v31/previews/kitchen-corner.jpg",
+    "sha256": "e93986fc2e499f4a4912ddca7b1aba0ae0af72e36b0933f6f56a6ea28fc58388",
+    "status": "preview",
+    "original_png": null
+  }
+]

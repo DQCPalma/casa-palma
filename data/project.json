@@ -753,5 +753,12 @@
     "hall_top_m": 2.485,
     "sideboard_width_m": 1.05,
     "sideboard_recess_approx_m": 0.09
+  },
+  "visual_revision_v31": {
+    "status": "visual_proposal",
+    "master": "model/blender/Casa_Palma_Master_v31.blend",
+    "gallery": "model/visual-v31/index.html",
+    "notes": "docs/CHANGES_V31.md",
+    "verified_previews": 5
   }
 }

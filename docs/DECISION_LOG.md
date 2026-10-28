@@ -348,3 +348,17 @@ Armários do hall reconstruídos segundo os degraus existentes, com 12mm de folg
 Aparadores da sala: largura efetiva medida 1,05m em ambos, antes 0,75m; deslocação de 15cm para dentro da sala, profundidade mantida, encastramento aproximado 9cm face à parede Y3,8156. Nichos Boolean e saliências da v20 alargados reversivelmente; solução da parede permanece proposta, não detalhe estrutural aprovado.
 
 Master independente Casa_Palma_Master_v30.blend; galeria visual-v30 com cinco previews nativas Cycles/OptiX 1920×1080, 64 samples e denoise. Ficheiros e SHA256 verificados. Não declarados perfeitos ou finais aprovados. Dimensões do beliche, resistência, guardas, acessos, ferragens e circulação são estudo a validar antes de fabrico. Conservados todos os masters anteriores. Nenhum asset binário novo em assets/.
+
+
+## 2026-10-28 — v31, correções solicitadas de carpintaria
+
+Executado no Blender; master v30 preservado e novo Casa_Palma_Master_v31.blend guardado. Cinco previews nativas Cycles/OptiX, 1920×1080, 64 samples, inspecionadas visualmente.
+
+- Cozinha: substituídos os módulos superiores anteriores por conjunto contínuo em L. Retorno alinhado com a frente das colunas (Y=0,1066), prolongado até X=3,9102 e assente a Z=4,70. Topos acompanham a cobertura existente; juntas funcionais de portas conservadas. Lacado do construtor preservado.
+- Beliche: deslocação X−0,030 / Y−0,228 m. Encosta à parede X=5,175 e começa em Y=−0,158, face traseira do armário existente do corredor que delimita a parede livre. Não foi sobreposto a esse armário. Escada-gavetas permanece junto à janela.
+- Roupeiro infantil: lacado branco existente da suíte, puxadores pretos. Porta arquitetónica preservada: aberta cobre parte das frentes, exigindo fecho para acesso a esses módulos.
+- Hall: remates laterais até à parede X=8,75 e superiores até Z=2,50; folgas superiores sob os degraus fechadas na geometria. Escada não alterada.
+
+Addon Poliigon executado com asset 7760 já disponível (FINISHED); sem compras. A modelação à medida foi efetuada em bpy, mantendo os materiais existentes adequados, incluindo o lacado. Nenhuma fotografia aplicada como textura.
+
+Esta revisão valida os encaixes visuais no modelo, não medidas de fabrico, ferragens ou segurança do beliche. A chamada de render perdeu a resposta MCP, mas os cinco ficheiros e respetivos logs foram concluídos; ligação Blender novamente confirmada após o lote. Sem novos binários em assets/.

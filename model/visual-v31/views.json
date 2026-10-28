@@ -1,0 +1,37 @@
+[
+  {
+    "id": "kitchen",
+    "scene": "CP_V08_P1",
+    "camera": "V19_CAM_kitchen",
+    "room": "Cozinha \u2014 arm\u00e1rios cont\u00ednuos em L",
+    "floor": "P1"
+  },
+  {
+    "id": "bunk",
+    "scene": "CP_V08_P0",
+    "camera": "V30_CAM_bunk",
+    "room": "Beliche encostado ao in\u00edcio da parede",
+    "floor": "P0"
+  },
+  {
+    "id": "wardrobe",
+    "scene": "CP_V08_P0",
+    "camera": "V30_CAM_wardrobe",
+    "room": "Roupeiro branco e puxadores pretos",
+    "floor": "P0"
+  },
+  {
+    "id": "hall",
+    "scene": "CP_V08_P0",
+    "camera": "V30_CAM_hall",
+    "room": "Hall sem folgas perif\u00e9ricas",
+    "floor": "P0"
+  },
+  {
+    "id": "kitchen-corner",
+    "scene": "CP_V08_P1",
+    "camera": "V31_CAM_kitchen_corner",
+    "room": "Continuidade sobre os eletrodom\u00e9sticos",
+    "floor": "P1"
+  }
+]

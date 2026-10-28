@@ -1,0 +1,16 @@
+{
+  "poliigon": "{'FINISHED'}",
+  "bunk_translation_m": [
+    -0.03,
+    -0.228,
+    0
+  ],
+  "bunk_start_y": -0.158,
+  "bunk_wall_x": 5.175,
+  "reason": "Aligned to existing corridor wardrobe rear face; no overlap with storage",
+  "hall_left_wall_x": 8.75,
+  "hall_top_z": 2.5,
+  "kitchen_return_front_y": 0.1066,
+  "kitchen_return_end_x": 3.9102,
+  "status": "visual_proposal"
+}

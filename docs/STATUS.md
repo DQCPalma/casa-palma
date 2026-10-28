@@ -1,3 +1,8 @@
+# Estado atual — Master v31 / 28 outubro 2026
+
+[Galeria v31](../model/visual-v31/index.html) · [Correções verificadas e limitações](CHANGES_V31.md). Cinco previews Full HD. Cozinha contínua em L, beliche encostado, roupeiro infantil branco/preto e hall rematado. Secções seguintes históricas.
+
+---
 # Estado atual — Master v30 / 28 outubro 2026
 
 [Galeria v30](../model/visual-v30/index.html) · [Alterações e limitações](CHANGES_V30.md). Cinco previews Full HD verificadas. As secções seguintes são históricas.
