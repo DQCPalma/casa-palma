@@ -742,5 +742,16 @@
     "TV_storage_depth_m": 0.51,
     "bunk_top_m": 2.43,
     "kitchen_roof_gap_m": 0.025
+  },
+  "visual_revision_v30": {
+    "master": "model/blender/Casa_Palma_Master_v30.blend",
+    "gallery": "model/visual-v30/index.html",
+    "status": "working_assumption_not_fabrication_approved",
+    "bunk_stairs": "right_near_window",
+    "drawer_steps": 5,
+    "child_wardrobe_doors": 6,
+    "hall_top_m": 2.485,
+    "sideboard_width_m": 1.05,
+    "sideboard_recess_approx_m": 0.09
   }
 }

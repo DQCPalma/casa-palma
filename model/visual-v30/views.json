@@ -1,0 +1,37 @@
+[
+  {
+    "id": "bunk",
+    "room": "Beliche e degraus-gaveta \u00e0 direita",
+    "scene": "CP_V08_P0",
+    "camera": "V30_CAM_bunk",
+    "floor": "P0"
+  },
+  {
+    "id": "bunk-detail",
+    "room": "Escada com arruma\u00e7\u00e3o junto \u00e0 janela",
+    "scene": "CP_V08_P0",
+    "camera": "V30_CAM_bunk-detail",
+    "floor": "P0"
+  },
+  {
+    "id": "wardrobe",
+    "room": "Roupeiro \u00e0 direita da entrada",
+    "scene": "CP_V08_P0",
+    "camera": "V30_CAM_wardrobe",
+    "floor": "P0"
+  },
+  {
+    "id": "hall",
+    "room": "Arm\u00e1rios ajustados \u00e0 escada e ao teto",
+    "scene": "CP_V08_P0",
+    "camera": "V30_CAM_hall",
+    "floor": "P0"
+  },
+  {
+    "id": "sideboards",
+    "room": "Aparadores de 1,05 m menos encastrados",
+    "scene": "CP_V08_P1",
+    "camera": "V30_CAM_sideboards",
+    "floor": "P1"
+  }
+]

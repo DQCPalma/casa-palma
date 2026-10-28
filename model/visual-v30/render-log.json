@@ -1,0 +1,92 @@
+﻿[
+  {
+    "id": "hall",
+    "room": "Armários ajustados à escada e ao teto",
+    "scene": "CP_V08_P0",
+    "camera": "V30_CAM_hall",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 11.15,
+    "file": "model/visual-v30/previews/hall.jpg",
+    "sha256": "87ff25ac9b09fae3111bcf1746a32d5a59cf0eca4eedd8d3c9d270d8909ad42c",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "sideboards",
+    "room": "Aparadores de 1,05 m menos encastrados",
+    "scene": "CP_V08_P1",
+    "camera": "V30_CAM_sideboards",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 9.42,
+    "file": "model/visual-v30/previews/sideboards.jpg",
+    "sha256": "afed1411510242e352f245ca00f0024933b6f5e9d85023e9bbb74a77be467afb",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "wardrobe",
+    "room": "Roupeiro à direita da entrada",
+    "scene": "CP_V08_P0",
+    "camera": "V30_CAM_wardrobe",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 18.51,
+    "file": "model/visual-v30/previews/wardrobe.jpg",
+    "sha256": "e6f8a0627418c69fd1bc1ff8a8229391a3945c62a60ecfbe79778d6c45cba767",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "bunk",
+    "room": "Beliche e degraus-gaveta à direita",
+    "scene": "CP_V08_P0",
+    "camera": "V30_CAM_bunk",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 11.96,
+    "file": "model/visual-v30/previews/bunk.jpg",
+    "sha256": "bc687922d0ce671c6303abca46ed8930b553aa944235f59fad03fb6d659d1b47",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "bunk-detail",
+    "room": "Escada com arrumação junto à janela",
+    "scene": "CP_V08_P0",
+    "camera": "V30_CAM_bunk-detail",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 10.57,
+    "file": "model/visual-v30/previews/bunk-detail.jpg",
+    "sha256": "0419f25da7918991fbcd7ceef7db591d2fe00a3c72faf8282637cc86bbaab50f",
+    "status": "preview",
+    "original_png": null
+  }
+]

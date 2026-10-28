@@ -1,5 +1,7 @@
 # CASA PALMA
 
+> **Revisão atual v30:** [Beliche e carpintarias — 5 previews](model/visual-v30/index.html) · [Master Blender](model/blender/Casa_Palma_Master_v30.blend) · [Notas](docs/CHANGES_V30.md).
+
 > **Revisão atual v29:** [9 previews Full HD](model/visual-v29/index.html) · [Master Blender v29](model/blender/Casa_Palma_Master_v29.blend) · [Alterações e limitações](docs/CHANGES_V29.md).
 
 > **Visita integral atual — v28:** [30 imagens Full HD Cycles/OptiX](model/visual-v28/index.html), renderizadas do [Master v27](model/blender/Casa_Palma_Master_v27.blend). [Notas e limitações](docs/OVERVIEW_V28.md). Estado atual de estudo, não aprovação final.
