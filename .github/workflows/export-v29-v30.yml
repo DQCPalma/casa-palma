@@ -1,0 +1,27 @@
+name: Export Casa Palma V29 V30 visual galleries
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/export-v29-v30.yml
+permissions:
+  contents: read
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Package original previews and contact sheets
+        run: |
+          mkdir -p /tmp/casa-palma/v29 /tmp/casa-palma/v30
+          cp -R model/visual-v29/previews /tmp/casa-palma/v29/
+          cp -R model/visual-v30/previews /tmp/casa-palma/v30/
+          cp model/visual-v29/contact-1.jpg /tmp/casa-palma/v29/
+          cp model/visual-v30/contact-1.jpg /tmp/casa-palma/v30/
+          cp model/visual-v29/views.json /tmp/casa-palma/v29/
+          cp model/visual-v30/views.json /tmp/casa-palma/v30/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Casa-Palma-v29-v30-images
+          path: /tmp/casa-palma/
+          if-no-files-found: error
