@@ -1,0 +1,164 @@
+[
+  {
+    "id": "living",
+    "room": "living",
+    "scene": "CP_V08_P1",
+    "camera": "V19_CAM_living",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 14.07,
+    "file": "model/visual-v29/previews/living.jpg",
+    "sha256": "03eec4795f8a8490915950405f0f708f1132411b083cc7f05a948a36ba98d5f0",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "hall-a",
+    "room": "Hall e escadas",
+    "scene": "CP_V08_P0",
+    "camera": "V08_CAM_hall-a",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 15.92,
+    "file": "model/visual-v29/previews/hall-a.jpg",
+    "sha256": "d0edf7adebe52385203864622687a4f59e666d1e089698eb14854f000b22b62f",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "hall-b",
+    "room": "Hall e escadas",
+    "scene": "CP_V08_P0",
+    "camera": "V08_CAM_hall-b",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 15.69,
+    "file": "model/visual-v29/previews/hall-b.jpg",
+    "sha256": "c29650e7fcecd6bf6bda1350176ac35c6a82945390bba332f5f5cbabc78e4fb3",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "children-bed",
+    "room": "Quarto das crianças",
+    "scene": "CP_V08_P0",
+    "camera": "V18_CAM_children-bed",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 10.48,
+    "file": "model/visual-v29/previews/children-bed.jpg",
+    "sha256": "90deeffa14371eb4afb8f9c4debd844acbf8dfdfd1b4b60aab5677666126b088",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "kitchen",
+    "room": "kitchen",
+    "scene": "CP_V08_P1",
+    "camera": "V19_CAM_kitchen",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 13.3,
+    "file": "model/visual-v29/previews/kitchen.jpg",
+    "sha256": "4782ec8382b2794aa9b8df39da18b1c8d49b8504c20eeb41193d3dd45dd656cc",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "suite-head",
+    "room": "Suite principal",
+    "scene": "CP_V08_P0",
+    "camera": "V29_CAM_suite-head",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 14.24,
+    "file": "model/visual-v29/previews/suite-head.jpg",
+    "sha256": "e069c4181cfa757e29216a44cfdd42bdb9860158153da8395667f966a2769104",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "suite-tv",
+    "room": "Suite principal",
+    "scene": "CP_V08_P0",
+    "camera": "V29_CAM_suite-tv",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 12.08,
+    "file": "model/visual-v29/previews/suite-tv.jpg",
+    "sha256": "70a5b7ddbab9786e1bb0efea10fab8a2a18d19a0da6756a72db14858325045d7",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "suite-wide",
+    "room": "Suite principal",
+    "scene": "CP_V08_P0",
+    "camera": "V29_CAM_suite-wide",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 13.38,
+    "file": "model/visual-v29/previews/suite-wide.jpg",
+    "sha256": "ee6a2347a5b674d113669a17eaad20262713ad9c4765f908b82a36a5101508f2",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "bunk",
+    "room": "Beliche",
+    "scene": "CP_V08_P0",
+    "camera": "V29_CAM_bunk",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 15.53,
+    "file": "model/visual-v29/previews/bunk.jpg",
+    "sha256": "8b3e74e7c1a0e9803d43e6aa42ad37f982e10f287c961eb11670df293913fa85",
+    "status": "preview",
+    "original_png": null
+  }
+]

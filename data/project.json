@@ -730,5 +730,17 @@
     ],
     "engine": "Cycles/OptiX",
     "status": "current_state_survey_not_final_approval"
+  },
+  "visual_revision_v29": {
+    "master": "model/blender/Casa_Palma_Master_v29.blend",
+    "gallery": "model/visual-v29/index.html",
+    "images": 9,
+    "status": "working_assumption_not_fabrication_approved",
+    "suite_headboard_wall": "former_dresser_wall",
+    "wall_choice_status": "confirmed_client_intent",
+    "foot_clearance_m": 0.66,
+    "TV_storage_depth_m": 0.51,
+    "bunk_top_m": 2.43,
+    "kitchen_roof_gap_m": 0.025
   }
 }

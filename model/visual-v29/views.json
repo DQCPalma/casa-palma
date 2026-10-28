@@ -1,0 +1,95 @@
+[
+  {
+    "id": "bunk",
+    "room": "Beliche",
+    "floor": "P0",
+    "scene": "CP_V08_P0",
+    "camera": "V29_CAM_bunk"
+  },
+  {
+    "id": "children-bed",
+    "room": "Quarto das crian\u00e7as",
+    "floor": "P0",
+    "scene": "CP_V08_P0",
+    "camera": "V18_CAM_children-bed"
+  },
+  {
+    "id": "kitchen",
+    "room": "kitchen",
+    "floor": "P1",
+    "scene": "CP_V08_P1",
+    "camera": "V19_CAM_kitchen"
+  },
+  {
+    "id": "living",
+    "room": "living",
+    "floor": "P1",
+    "scene": "CP_V08_P1",
+    "camera": "V19_CAM_living"
+  },
+  {
+    "id": "hall-a",
+    "room": "Hall e escadas",
+    "floor": "P0",
+    "scene": "CP_V08_P0",
+    "camera": "V08_CAM_hall-a",
+    "position": [
+      8.95,
+      -2.0,
+      1.55
+    ],
+    "target": [
+      10.1,
+      0.9,
+      1.4
+    ],
+    "lens": 19,
+    "status": "preview_pending_review",
+    "limitations": [
+      "Vertical levels and selected fixture details remain provisional"
+    ]
+  },
+  {
+    "id": "hall-b",
+    "room": "Hall e escadas",
+    "floor": "P0",
+    "scene": "CP_V08_P0",
+    "camera": "V08_CAM_hall-b",
+    "position": [
+      4.5,
+      -1.65,
+      1.55
+    ],
+    "target": [
+      8.9,
+      -1.6,
+      1.3
+    ],
+    "lens": 22,
+    "status": "preview_pending_review",
+    "limitations": [
+      "Vertical levels and selected fixture details remain provisional"
+    ]
+  },
+  {
+    "id": "suite-head",
+    "room": "Suite principal",
+    "floor": "P0",
+    "scene": "CP_V08_P0",
+    "camera": "V29_CAM_suite-head"
+  },
+  {
+    "id": "suite-tv",
+    "room": "Suite principal",
+    "floor": "P0",
+    "scene": "CP_V08_P0",
+    "camera": "V29_CAM_suite-tv"
+  },
+  {
+    "id": "suite-wide",
+    "room": "Suite principal",
+    "floor": "P0",
+    "scene": "CP_V08_P0",
+    "camera": "V29_CAM_suite-wide"
+  }
+]
