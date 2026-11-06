@@ -1,5 +1,7 @@
 # CASA PALMA
 
+> **Visita atual v35:** [38 imagens Full HD Cycles/OptiX](model/visual-v35/index.html) · [Notas](docs/OVERVIEW_V35.md). Renderizadas em 6 novembro 2026 do Master v34.
+
 > **Atual v34:** [Exterior e correções](model/visual-v34/index.html) · [Master Blender](model/blender/Casa_Palma_Master_v34.blend) · [Medidas e limites](docs/CHANGES_V34.md).
 
 > **Atual v32:** [Visita completa — 38 renders Full HD](model/visual-v32/index.html) · [Master Blender](model/blender/Casa_Palma_Master_v32.blend) · [Notas](docs/CHANGES_V32.md).

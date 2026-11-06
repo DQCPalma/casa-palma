@@ -1,3 +1,8 @@
+# Estado atual — Visita v35 / 6 novembro 2026
+
+[38 imagens Full HD](../model/visual-v35/index.html) do Master v34, Cycles/OptiX, quatro por espaço e duas por WC. [Evidência e limites](OVERVIEW_V35.md). Correções v34 preservadas e versionadas.
+
+---
 # Estado atual — Master v34 / 28 outubro 2026
 
 [Galeria exterior e correções](../model/visual-v34/index.html) · [Medidas, fontes e limites](CHANGES_V34.md). Três varandas CAD, floreiras P0 e cozinha, TV/quadro centrados, lanterna junto à piscina e ligação do terraço em pedra. Alturas exteriores propostas; fachada integral ainda não validada.

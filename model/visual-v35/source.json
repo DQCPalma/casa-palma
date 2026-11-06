@@ -1,0 +1,14 @@
+{
+  "master": "model/blender/Casa_Palma_Master_v34.blend",
+  "sha256": "68bdd9efe25d6c51e7450697f75f97ae3736a689dba3770c709a16b4e7235a95",
+  "date": "2026-11-06",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "engine": "CYCLES",
+  "device": "OPTIX",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "samples": 64,
+  "status": "38 renders completed and visually reviewed"
+}

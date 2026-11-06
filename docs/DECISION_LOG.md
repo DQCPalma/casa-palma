@@ -375,3 +375,7 @@ Pedido explícito: portas P0 brancas com maçanetas; roupeiro com acesso pelo ha
 
 ## 2026-10-28 — v34
 Utilizador solicita varandas P0 segundo planta final e floreira exterior da cozinha; três contornos CAD reconstruídos, faixa estreita P0 tratada como floreira. Alturas e guardas propostas, não validadas. TV/quadro centrados, lanterna junto ao muro da piscina, patamar separado arquivado e terraço ligado à fachada em pedra sem mover piscina. Ver CHANGES_V34.md.
+
+
+## 2026-11-06 — Visita integral v35
+Pedido de 38 enquadramentos após correções: novo lote do Master v34, Full HD Cycles/OptiX, quatro por espaço e duas por WC. Geometria não alterada na passagem de renderização. Ver OVERVIEW_V35.md.

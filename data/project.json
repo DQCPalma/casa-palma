@@ -789,5 +789,14 @@
     ],
     "exterior_heights_status": "working_assumption",
     "facade_complete_validation": false
+  },
+  "visual_revision_v35": {
+    "status": "rendered_study",
+    "master": "model/blender/Casa_Palma_Master_v34.blend",
+    "gallery": "model/visual-v35/index.html",
+    "full_hd_renders": 38,
+    "date": "2026-11-06",
+    "engine": "CYCLES",
+    "device": "OPTIX"
   }
 }
