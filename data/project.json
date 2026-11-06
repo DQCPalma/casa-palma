@@ -777,5 +777,17 @@
     "shower_selected_by_user": "WC principal",
     "corridor_wardrobe_width_m": 1.975,
     "living_tv_cabinet_width_m": 2.689
+  },
+  "visual_revision_v34": {
+    "status": "visual_proposal",
+    "master": "model/blender/Casa_Palma_Master_v34.blend",
+    "gallery": "model/visual-v34/index.html",
+    "balcony_plan_source_handles": [
+      "8CD132",
+      "8CD134",
+      "8CD136"
+    ],
+    "exterior_heights_status": "working_assumption",
+    "facade_complete_validation": false
   }
 }

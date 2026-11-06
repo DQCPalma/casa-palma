@@ -371,3 +371,7 @@ Muro da TV arquivado a pedido do cliente e substituído por guarda de vidro em L
 
 ## 2026-10-28 — v33
 Pedido explícito: portas P0 brancas com maçanetas; roupeiro com acesso pelo hall; alinhamento frontal dos superiores da suíte; duche identificado como WC principal; TV de poste a poste; bancos parcialmente sob balcão; cozinha sem lacuna junto ao WC; lanterna no fim do banco L. Executado em novo master. Ver CHANGES_V33.md para dimensões e limites. Acabamento branco e orientação do acesso são decisões do utilizador; geometria construtiva continua proposta a validar.
+
+
+## 2026-10-28 — v34
+Utilizador solicita varandas P0 segundo planta final e floreira exterior da cozinha; três contornos CAD reconstruídos, faixa estreita P0 tratada como floreira. Alturas e guardas propostas, não validadas. TV/quadro centrados, lanterna junto ao muro da piscina, patamar separado arquivado e terraço ligado à fachada em pedra sem mover piscina. Ver CHANGES_V34.md.

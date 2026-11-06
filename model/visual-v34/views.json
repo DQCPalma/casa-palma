@@ -1,0 +1,44 @@
+[
+  {
+    "id": "balconies",
+    "room": "Varandas Piso 0",
+    "floor": "P0",
+    "scene": "CP_V08_P0",
+    "camera": "V34_CAM_balconies"
+  },
+  {
+    "id": "balcony-detail",
+    "room": "Varanda — detalhe",
+    "floor": "P0",
+    "scene": "CP_V08_P0",
+    "camera": "V34_CAM_balcony-detail"
+  },
+  {
+    "id": "kitchen-planter",
+    "room": "Floreira da cozinha",
+    "floor": "P1",
+    "scene": "CP_V08_P1",
+    "camera": "V34_CAM_kitchen-planter"
+  },
+  {
+    "id": "terrace-joint",
+    "room": "Encontro terraço / duplex",
+    "floor": "P1",
+    "scene": "CP_V08_P1",
+    "camera": "V34_CAM_terrace-joint"
+  },
+  {
+    "id": "lantern",
+    "room": "Lanterna junto ao muro",
+    "floor": "P1",
+    "scene": "CP_V08_P1",
+    "camera": "V34_CAM_lantern"
+  },
+  {
+    "id": "living",
+    "room": "TV e quadro centrados",
+    "floor": "P1",
+    "scene": "CP_V08_P1",
+    "camera": "V32_CAM_living-4"
+  }
+]

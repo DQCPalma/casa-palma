@@ -1,3 +1,8 @@
+# Estado atual — Master v34 / 28 outubro 2026
+
+[Galeria exterior e correções](../model/visual-v34/index.html) · [Medidas, fontes e limites](CHANGES_V34.md). Três varandas CAD, floreiras P0 e cozinha, TV/quadro centrados, lanterna junto à piscina e ligação do terraço em pedra. Alturas exteriores propostas; fachada integral ainda não validada.
+
+---
 # Estado atual — Master v33 / 28 outubro 2026
 
 [Galeria das correções](../model/visual-v33/index.html) · [Alterações e limites](CHANGES_V33.md). Dez previews Full HD Cycles/OptiX. Portas brancas, roupeiro voltado ao hall, frentes da suíte alinhadas, duche principal invertido, móvel TV entre postes, bancos recuados sob o balcão, remate da cozinha e lanterna junto ao banco. Visita integral anterior preservada em v32.

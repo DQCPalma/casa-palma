@@ -1,0 +1,28 @@
+{
+  "balconies": [
+    {
+      "handle": "8CD132",
+      "width": 1.650000000025103,
+      "projection": 1.0968688564618243
+    },
+    {
+      "handle": "8CD134",
+      "width": 1.638865339276359,
+      "projection": 1.096868856456363
+    },
+    {
+      "handle": "8CD136",
+      "width": 1.6500000000284576,
+      "projection": 1.096868856460413
+    }
+  ],
+  "tv_center_y": 1.2965,
+  "poliigon": "{'FINISHED'}",
+  "balcony_heights": "working_assumption",
+  "kitchen_planter_height": "working_assumption",
+  "lantern_center": [
+    5.36,
+    -5.2
+  ],
+  "terrace_front_y": -2.33835578
+}

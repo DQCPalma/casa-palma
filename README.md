@@ -1,5 +1,7 @@
 # CASA PALMA
 
+> **Atual v34:** [Exterior e correções](model/visual-v34/index.html) · [Master Blender](model/blender/Casa_Palma_Master_v34.blend) · [Medidas e limites](docs/CHANGES_V34.md).
+
 > **Atual v32:** [Visita completa — 38 renders Full HD](model/visual-v32/index.html) · [Master Blender](model/blender/Casa_Palma_Master_v32.blend) · [Notas](docs/CHANGES_V32.md).
 
 > **Revisão atual v31:** [Cinco previews das correções](model/visual-v31/index.html) · [Master Blender](model/blender/Casa_Palma_Master_v31.blend) · [Notas](docs/CHANGES_V31.md).

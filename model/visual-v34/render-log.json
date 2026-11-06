@@ -1,0 +1,110 @@
+﻿[
+  {
+    "id": "balconies",
+    "room": "Varandas Piso 0",
+    "scene": "CP_V08_P0",
+    "camera": "V34_CAM_balconies",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 33.36,
+    "file": "model/visual-v34/previews/balconies.jpg",
+    "sha256": "d5ffe3160de73e41012dc4a9888ecf98cbfd8e6868afadd5a420b467a6f6a346",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "balcony-detail",
+    "room": "Varanda — detalhe",
+    "scene": "CP_V08_P0",
+    "camera": "V34_CAM_balcony-detail",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 20.61,
+    "file": "model/visual-v34/previews/balcony-detail.jpg",
+    "sha256": "9e7604bac1ec71c7f2187d76e36aec5bf2fdd268f9f9f2858e6110f81130edc1",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "kitchen-planter",
+    "room": "Floreira da cozinha",
+    "scene": "CP_V08_P1",
+    "camera": "V34_CAM_kitchen-planter",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 12.82,
+    "file": "model/visual-v34/previews/kitchen-planter.jpg",
+    "sha256": "87d2deed8906e912be92d80c5fb1e05f87b8987a7bece8892f85ff49093631b0",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "terrace-joint",
+    "room": "Encontro terraço / duplex",
+    "scene": "CP_V08_P1",
+    "camera": "V34_CAM_terrace-joint",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 12.77,
+    "file": "model/visual-v34/previews/terrace-joint.jpg",
+    "sha256": "4ee4d1a5aadc5c5fb8cd1ac6e70f2ecd99d113c9ea2157a66cd669b09ee9d669",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "lantern",
+    "room": "Lanterna junto ao muro",
+    "scene": "CP_V08_P1",
+    "camera": "V34_CAM_lantern",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 9.81,
+    "file": "model/visual-v34/previews/lantern.jpg",
+    "sha256": "3cfc1de9f2401c05ae66c1f3325f3e52c30d405639680ada2fc3c5c759d4c6c3",
+    "status": "preview",
+    "original_png": null
+  },
+  {
+    "id": "living",
+    "room": "TV e quadro centrados",
+    "scene": "CP_V08_P1",
+    "camera": "V32_CAM_living-4",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 10.2,
+    "file": "model/visual-v34/previews/living.jpg",
+    "sha256": "fee350dfca0c2f5d584fd1270fca56c7fabd37f7e5bd20f21a6bd6da034de642",
+    "status": "preview",
+    "original_png": null
+  }
+]
