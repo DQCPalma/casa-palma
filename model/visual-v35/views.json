@@ -264,5 +264,45 @@
     "floor": "T",
     "scene": "CP_V08_P1",
     "camera": "V23_CAM_lounge-planter"
+  },
+  {
+    "id": "terrace-5",
+    "room": "Terraço",
+    "floor": "T",
+    "scene": "CP_V08_P1",
+    "camera": "V35_CAM_terrace-5",
+    "title": "Sofá em L com piscina ao fundo"
+  },
+  {
+    "id": "terrace-6",
+    "room": "Terraço",
+    "floor": "T",
+    "scene": "CP_V08_P1",
+    "camera": "V35_CAM_terrace-6",
+    "title": "Da piscina para a sala"
+  },
+  {
+    "id": "terrace-7",
+    "room": "Terraço",
+    "floor": "T",
+    "scene": "CP_V08_P1",
+    "camera": "V35_CAM_terrace-7",
+    "title": "Piscina e patamar de perto"
+  },
+  {
+    "id": "terrace-8",
+    "room": "Terraço",
+    "floor": "T",
+    "scene": "CP_V08_P1",
+    "camera": "V35_CAM_terrace-8",
+    "title": "Lounge e iluminação"
+  },
+  {
+    "id": "terrace-9",
+    "room": "Terraço",
+    "floor": "T",
+    "scene": "CP_V08_P1",
+    "camera": "V35_CAM_terrace-9",
+    "title": "Bancada e ligação à sala"
   }
 ]

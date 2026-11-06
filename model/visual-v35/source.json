@@ -10,5 +10,6 @@
   "device": "OPTIX",
   "gpu": "NVIDIA GeForce RTX 4090",
   "samples": 64,
-  "status": "38 renders completed and visually reviewed"
+  "status": "43 renders completed and visually reviewed",
+  "terrace_additional_samples": 96
 }

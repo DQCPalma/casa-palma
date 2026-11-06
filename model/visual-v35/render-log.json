@@ -1,4 +1,4 @@
-﻿[
+[
   {
     "id": "hall-1",
     "room": "Hall e escadas",
@@ -682,5 +682,90 @@
     "sha256": "9d9166fb257e65c094cd534e553a8ecada651b5649820108f519de9618cdc8b0",
     "status": "preview",
     "original_png": null
+  },
+  {
+    "id": "terrace-5",
+    "room": "Terraço",
+    "scene": "CP_V08_P1",
+    "camera": "V35_CAM_terrace-5",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 96,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 9.94,
+    "file": "model/visual-v35/previews/terrace-5.jpg",
+    "sha256": "e9cf99603cf5228cd2b1f77cd45b8e3bba90263ba8221cc84156926267fe7447",
+    "status": "preview"
+  },
+  {
+    "id": "terrace-6",
+    "room": "Terraço",
+    "scene": "CP_V08_P1",
+    "camera": "V35_CAM_terrace-6",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 96,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 10.44,
+    "file": "model/visual-v35/previews/terrace-6.jpg",
+    "sha256": "7dac612db081ccf445c4726d0ae8b07d26780610e3d0f5808f3cdfe756b2c815",
+    "status": "preview"
+  },
+  {
+    "id": "terrace-7",
+    "room": "Terraço",
+    "scene": "CP_V08_P1",
+    "camera": "V35_CAM_terrace-7",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 96,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 12.17,
+    "file": "model/visual-v35/previews/terrace-7.jpg",
+    "sha256": "5b4367bcd7c9af1e189cd2338fafddd421bdcae1c4262080337d4c6516f5a578",
+    "status": "preview"
+  },
+  {
+    "id": "terrace-8",
+    "room": "Terraço",
+    "scene": "CP_V08_P1",
+    "camera": "V35_CAM_terrace-8",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 96,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 17.09,
+    "file": "model/visual-v35/previews/terrace-8.jpg",
+    "sha256": "3664d63ca6fa4b4e6178d2d317be696c19f53990cd7b19bed32bf0f2a26bcfa7",
+    "status": "preview"
+  },
+  {
+    "id": "terrace-9",
+    "room": "Terraço",
+    "scene": "CP_V08_P1",
+    "camera": "V35_CAM_terrace-9",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 96,
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "seconds": 19.83,
+    "file": "model/visual-v35/previews/terrace-9.jpg",
+    "sha256": "3d5a57dbfc8bbb356fbdb4e2fdbff94f9998bd91c45d675c097491b04c5c79ed",
+    "status": "preview"
   }
 ]

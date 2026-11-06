@@ -794,9 +794,10 @@
     "status": "rendered_study",
     "master": "model/blender/Casa_Palma_Master_v34.blend",
     "gallery": "model/visual-v35/index.html",
-    "full_hd_renders": 38,
+    "full_hd_renders": 43,
     "date": "2026-11-06",
     "engine": "CYCLES",
-    "device": "OPTIX"
+    "device": "OPTIX",
+    "terrace_renders": 9
   }
 }
