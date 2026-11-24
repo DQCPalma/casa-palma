@@ -1,3 +1,14 @@
+# Atualização de 24-11-2026
+
+A escala deixou de estar por validar: **1 unidade de desenho = 1 metro**, medido contra os
+rótulos de área do próprio CAD, e o `$INSUNITS=4` do cabeçalho está errado. As 35 cotas estão
+localizadas e classificadas por piso, e as paredes do master foram confrontadas com a layer
+`_PAREDES`. Ver `CAD_VALIDATION_2026-11-24.md` e os scripts `scripts/cad/extract_dimensions.py`,
+`scripts/blender_export_walls.py` e `scripts/cad/verify_model_against_cad.py`.
+
+Das «próximas fases» abaixo, a fase 2 fica cumprida quanto à escala e à separação de pisos.
+Mantém-se por fazer a comparação da hierarquia de revisões entre os DWG/DXF recebidos.
+
 # Atualização de 20-10-2026
 
 O DXF integral já foi integrado e verificado no manifesto. O master Blender foi preservado e existe uma referência 2D filtrada. Consultar `BLENDER_QUICKSTART.md` e `AUDIT_2026-10-20.md`. As notas abaixo documentam o diagnóstico anterior; o upload deixou de estar pendente.

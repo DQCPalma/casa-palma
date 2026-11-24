@@ -395,3 +395,18 @@ Ampliada entrega com PDF A3 de oito páginas, identificação C1-C7 dos canteiro
 
 ## 2026-11-24 — Prancha visual única
 Criada planta_terraco_todas_medidas.png (6600 × 5500 px) e SVG, a partir da extração Blender v34. Planta geral com sete canteiros identificados, ampliações cotadas banco L/piscina/bancada e mapa de 38 conjuntos na mesma imagem. Verificação visual realizada. Sem alterações ao modelo; mantidas divergências e limitações documentadas.
+
+
+## 2026-11-24 — Validação das cotas CAD e da geometria por piso
+
+| Tema | Fundamento / ação | Estado |
+|---|---|---|
+| Escala CAD | Polígonos de varanda da layer `VIF` medem 1,810 e 1,798 u² contra o rótulo de área do próprio CAD de 1,81 m²; razão 0,9999 | **Medido**: 1 unidade = 1 metro. Substitui a inferência anterior pela cota 1.110010708. O `$INSUNITS=4` do cabeçalho está errado. Não certifica obra |
+| Cotas localizadas | 35 entidades `DIMENSION` da Fração L extraídas com posição, eixo e piso: 12 em P0, 23 em P1 | `data/cad/2026-10-15-dimensions.json`; reproduzível por `scripts/cad/extract_dimensions.py` |
+| Eixos e rotação | Todas as cotas em apenas dois eixos, 202,8277° e 292,8277°, perpendiculares; rotação do edifício 22,8277° | Confirma por via independente o valor já registado em 2026-10-21 |
+| Registo CAD→master | Rotação −22,8276632962846° e translação (−29468.160, −17840.376) | **Ajuste único para os dois pisos**, encontrado por procura separada em cada um. Revê o registo anterior de «rotação/translação por piso e por conjunto» |
+| Cotas projetadas | Cinco cotas cujo valor difere da distância entre os pontos de extensão: 4,270 (+32,9 mm), 0,855 (+26,0), 2,497 (+14,1), 3,880 (+5,4), 8,011 (+4,0) | Não usar como distância ponto a ponto ao reconstruir geometria |
+| Paredes por piso | Sobreposição `_PAREDES` × `P*_architecture_wall`, amostra a 10 cm nos dois sentidos: desvio mediano 0,21 mm (P0) e 0,22 mm (P1); 83 % dentro de 50 mm | Modelo efetivamente construído sobre este CAD. Não valida espessuras, vãos nem pé-direito |
+| Corredor piso 0 | CAD tem cota única de 1,11001 m entre Suíte e Hall; modelo deixa vão livre de 1,1100 m em x = 6,983, entre y −2,188 e −1,078 | **Pedido do cliente de 19-10-2026 verificado**; diferença 0,01 mm. Deixa de estar «por verificar na planta final» |
+| Faixa sem correspondência | ~9 × 4,2 m no CAD do piso 0 (modelo x 1,36…10,30, y −6,79…−2,64), rotulada «Circulação 13.91 m²», sem qualquer arquitetura P0 no master | **Por esclarecer.** Leitura provável: circulação comum do edifício, fora da fração. Se pertencer à fração, falta no modelo. Confirmar antes de entregar |
+| Ficheiros | Nenhum DXF, DWG ou master alterado; só novos scripts e JSON de análise | Ver `docs/CAD_VALIDATION_2026-11-24.md` |

@@ -1,0 +1,120 @@
+{
+  "dxf": "2026.10.15 - RCC - Medidas Duplex Alterado.dxf",
+  "model_walls": "data/cad/model-walls-v34.json",
+  "source_blend": "/code/casa-palma/model/blender/Casa_Palma_Master_v34.blend",
+  "registration": {
+    "rotation_deg": -22.8276632962846,
+    "translation_m": [
+      -29468.16,
+      -17840.376
+    ],
+    "note": "Ajuste único; o mesmo serve os dois pisos."
+  },
+  "floors": {
+    "P0": {
+      "cad_segments": 119,
+      "model_segments": 237,
+      "model_to_cad": {
+        "samples": 1637,
+        "median_mm": 0.21,
+        "p90_mm": 74.79,
+        "p99_mm": 269.69,
+        "max_mm": 269.79,
+        "within_10mm_pct": 71.78,
+        "within_50mm_pct": 83.32
+      },
+      "cad_to_model": {
+        "samples": 1323,
+        "median_mm": 0.21,
+        "p90_mm": 3640.7,
+        "p99_mm": 4450.09,
+        "max_mm": 4450.09,
+        "within_10mm_pct": 67.5,
+        "within_50mm_pct": 67.57
+      },
+      "cad_points_without_model_wall": {
+        "threshold_mm": 300,
+        "count": 425,
+        "bbox_model_m": [
+          1.355,
+          -6.788,
+          10.295,
+          -2.642
+        ]
+      },
+      "corridor_1_11": {
+        "probe_x_m": 6.983,
+        "nominal_m": 1.11,
+        "gaps": [
+          {
+            "from_y": -2.3384,
+            "to_y": -2.2232,
+            "width_m": 0.1152
+          },
+          {
+            "from_y": -2.2232,
+            "to_y": -2.1884,
+            "width_m": 0.0348
+          },
+          {
+            "from_y": -2.1884,
+            "to_y": -1.0784,
+            "width_m": 1.11
+          },
+          {
+            "from_y": -1.0784,
+            "to_y": -1.0476,
+            "width_m": 0.0308
+          },
+          {
+            "from_y": -1.0476,
+            "to_y": -0.9484,
+            "width_m": 0.0992
+          }
+        ],
+        "closest_gap": {
+          "from_y": -2.1884,
+          "to_y": -1.0784,
+          "width_m": 1.11
+        },
+        "delta_mm": 0.0
+      }
+    },
+    "P1": {
+      "cad_segments": 30,
+      "model_segments": 66,
+      "model_to_cad": {
+        "samples": 791,
+        "median_mm": 0.22,
+        "p90_mm": 74.78,
+        "p99_mm": 149.78,
+        "max_mm": 149.82,
+        "within_10mm_pct": 73.58,
+        "within_50mm_pct": 83.69
+      },
+      "cad_to_model": {
+        "samples": 513,
+        "median_mm": 0.22,
+        "p90_mm": 0.93,
+        "p99_mm": 2418.39,
+        "max_mm": 2440.77,
+        "within_10mm_pct": 90.45,
+        "within_50mm_pct": 90.64
+      },
+      "cad_points_without_model_wall": {
+        "threshold_mm": 300,
+        "count": 46,
+        "bbox_model_m": [
+          1.355,
+          -0.469,
+          1.625,
+          3.572
+        ]
+      }
+    }
+  },
+  "limits": [
+    "Compara traçados de parede em planta; não valida espessuras, vãos nem pé-direito.",
+    "Não é levantamento da obra nem certificação de execução."
+  ]
+}
