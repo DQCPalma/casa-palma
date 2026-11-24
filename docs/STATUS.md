@@ -1,3 +1,8 @@
+# Estado atual — Validação CAD / 24 novembro 2026
+
+[Cotas e geometria por piso verificadas](CAD_VALIDATION_2026-11-24.md). Escala do DXF **medida** em 1 unidade = 1 metro contra os rótulos de área do próprio desenho; o `$INSUNITS=4` do cabeçalho está errado. As 35 cotas foram localizadas e classificadas: 12 no piso 0, 23 no piso 1. Registo CAD→master por um único ajuste comum aos dois pisos. Paredes do modelo e do CAD coincidem com desvio mediano de 0,2 mm. Corredor do piso 0 confirmado a 1,1100 m contra a cota CAD de 1,11001 m. Fica por esclarecer uma faixa de ~9 × 4,2 m rotulada «Circulação 13.91 m²» presente no CAD do piso 0 e ausente do modelo, provavelmente área comum do edifício. Nenhum ficheiro de desenho ou o master foram alterados.
+
+---
 # Estado atual — Visita v35 / 6 novembro 2026
 
 [38 imagens Full HD](../model/visual-v35/index.html) do Master v34, Cycles/OptiX, quatro por espaço e duas por WC. [Evidência e limites](OVERVIEW_V35.md). Correções v34 preservadas e versionadas.

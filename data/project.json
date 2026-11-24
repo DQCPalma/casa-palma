@@ -11,7 +11,8 @@
     "confirmed_client_intent": "Pedido ou especificação expressa do utilizador; pode depender de compatibilização técnica",
     "approved_design_direction": "Aprovado como linguagem estética; não é aprovação de execução",
     "working_assumption": "Hipótese operacional; não constitui medição ou cotagem validada",
-    "pending_validation": "Pendente de CAD, arquiteto, promotor ou compatibilização"
+    "pending_validation": "Pendente de CAD, arquiteto, promotor ou compatibilização",
+    "verified_against_cad": "Verificado contra o desenho CAD recebido e, quando indicado, contra o master Blender; fecha a validação dessa medida. Não é levantamento da obra nem certificação de execução."
   },
   "facts": [
     {
@@ -133,10 +134,35 @@
       "status": "confirmed_client_intent",
       "source": "apps/legacy-site/PROJECT_DECISIONS.md, revisão 1.2",
       "validation": "Confrontar vãos horizontais fotografados, localização por vão e níveis acabados; não aplicar indiscriminadamente"
+    },
+    {
+      "id": "F15",
+      "item": "Escala do DXF",
+      "value": "1 unidade de desenho = 1 metro; o $INSUNITS=4 (milímetros) do cabeçalho está errado",
+      "status": "verified_against_cad",
+      "source": "assets/architecture/cad/2026.10.15 - RCC - Medidas Duplex Alterado.dxf; docs/CAD_VALIDATION_2026-11-24.md",
+      "validation": "Medido: polígonos de varanda da layer VIF dão 1,810 e 1,798 u² contra o rótulo de área do próprio CAD de 1,81 m². Não certifica obra"
+    },
+    {
+      "id": "F16",
+      "item": "Corredor do piso 0",
+      "value": "1,11 m de largura livre",
+      "status": "verified_against_cad",
+      "source": "Cota CAD 1,11001 m; vão livre de 1,1100 m em P0_architecture_wall, x = 6,983",
+      "validation": "Verificado nas duas pontas, diferença 0,01 mm. Larguras de vão, soleiras e circulação em uso continuam por validar"
+    },
+    {
+      "id": "F17",
+      "item": "Faixa «Circulação 13.91 m²» do piso 0",
+      "value": "Cerca de 9 × 4,2 m com paredes no CAD e sem arquitetura correspondente no master v34",
+      "status": "pending_validation",
+      "source": "data/cad/2026-10-15-model-validation.json",
+      "validation": "Leitura provável: circulação comum do edifício, fora da Fração L. Se pertencer à fração, falta no modelo. Confirmar antes de entregar"
     }
   ],
   "pending": [
-    "Verificar cotas CAD e hierarquia de revisões",
+    "Esclarecer a faixa «Circulação 13.91 m²» do piso 0, presente no CAD e ausente do modelo",
+    "Hierarquia de revisões entre os DWG/DXF recebidos (as cotas ficaram verificadas em 2026-11-24)",
     "Exportação literal do histórico DUPLEX",
     "Renders finais e video walkthrough verificados"
   ],
@@ -817,5 +843,62 @@
     "rear_slab_conflict_m": 0.2,
     "architect_dossier": "output/pdf/Casa_Palma_Terraco_Caderno_Cotado.pdf",
     "expanded_dxf_dimensions": 99
+  },
+  "cad_validation_2026_11_24": {
+    "report": "docs/CAD_VALIDATION_2026-11-24.md",
+    "dimensions_file": "data/cad/2026-10-15-dimensions.json",
+    "model_validation_file": "data/cad/2026-10-15-model-validation.json",
+    "model_walls_file": "data/cad/model-walls-v34.json",
+    "master": "model/blender/Casa_Palma_Master_v34.blend",
+    "metre_per_drawing_unit": 1.0,
+    "unit_status": "measured_against_cad_area_labels_not_as_built_certification",
+    "dimensions_total": 35,
+    "dimensions_by_floor": {
+      "P0": 12,
+      "P1": 23
+    },
+    "building_rotation_deg": 22.8276632962846,
+    "model_registration": {
+      "rotation_deg": -22.8276632962846,
+      "translation_m": [
+        -29468.16,
+        -17840.376
+      ],
+      "scope": "single_transform_fits_both_floors"
+    },
+    "wall_overlay_median_mm": {
+      "P0": 0.21,
+      "P1": 0.22
+    },
+    "wall_overlay_within_50mm_pct": {
+      "P0": 83.32,
+      "P1": 83.69
+    },
+    "corridor_p0_m": {
+      "cad": 1.11001,
+      "model": 1.11,
+      "delta_mm": 0.01,
+      "status": "verified"
+    },
+    "unmatched_cad_band_p0": {
+      "label": "Circulação 13.91 m²",
+      "bbox_model_m": [
+        1.36,
+        -6.79,
+        10.3,
+        -2.64
+      ],
+      "status": "pending_validation"
+    },
+    "scripts": [
+      "scripts/cad/extract_dimensions.py",
+      "scripts/blender_export_walls.py",
+      "scripts/cad/verify_model_against_cad.py"
+    ],
+    "limits": [
+      "Compara traçados de parede em planta; não valida espessuras, vãos, soleiras nem pé-direito.",
+      "Não é levantamento da obra nem certificação de execução.",
+      "Nenhum DXF, DWG ou master foi alterado."
+    ]
   }
 }

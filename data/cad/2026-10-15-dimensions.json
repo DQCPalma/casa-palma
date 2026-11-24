@@ -1,0 +1,1294 @@
+{
+  "source": "2026.10.15 - RCC - Medidas Duplex Alterado.dxf",
+  "cad_version": "AC1018",
+  "header_insunits": 4,
+  "unit_metre_per_drawing_unit": 1.0,
+  "unit_evidence": "Polígonos de varanda da layer VIF medem 1.810 e 1.798 u² contra o rótulo de área do próprio CAD de 1.81 m² (razão 0.9999 e 0.9932). Logo 1 unidade de desenho = 1 metro e o $INSUNITS=4 (milímetros) do cabeçalho está errado.",
+  "plan_split_x": 20239.87,
+  "floor_convention": "P0 = planta à direita do corte (Suíte, Hall, I.S., Varandas); P1 = planta à esquerda (Sala, Cozinha, Terraço). Segue a convenção de coleções do master Blender.",
+  "building_rotation_deg": 22.8277,
+  "dimension_axes_deg": [
+    202.8277,
+    292.8277
+  ],
+  "model_transform": {
+    "rotation_deg": -22.8276632962846,
+    "translation_m": [
+      -29468.16,
+      -17840.376
+    ],
+    "note": "Aplicar a coordenadas do DXF para obter coordenadas do master Blender v34. Ajuste único, igual nos dois pisos."
+  },
+  "dimensions_total": 35,
+  "dimensions_by_floor": {
+    "P0": 12,
+    "P1": 23
+  },
+  "room_labels": [
+    {
+      "text": "I.S.",
+      "x": 20241.91629008838,
+      "y": 27875.29134128351,
+      "floor": "P0"
+    },
+    {
+      "text": "Circulação",
+      "x": 20243.47414471615,
+      "y": 27871.88454139827,
+      "floor": "P0"
+    },
+    {
+      "text": "T1\\PFração L",
+      "x": 20247.9067937486,
+      "y": 27877.34264633495,
+      "floor": "P0"
+    },
+    {
+      "text": "Varanda",
+      "x": 20241.98704525828,
+      "y": 27881.1555804336,
+      "floor": "P0"
+    },
+    {
+      "text": "1.81 m²",
+      "x": 20243.58460728278,
+      "y": 27881.81498677301,
+      "floor": "P0"
+    },
+    {
+      "text": "Varanda",
+      "x": 20243.81196363055,
+      "y": 27881.92374248338,
+      "floor": "P0"
+    },
+    {
+      "text": "Varanda",
+      "x": 20245.6276652434,
+      "y": 27882.68802492681,
+      "floor": "P0"
+    },
+    {
+      "text": "Floreira",
+      "x": 20247.2356478499,
+      "y": 27883.36487230461,
+      "floor": "P0"
+    },
+    {
+      "text": "1.81 m²",
+      "x": 20245.22504420302,
+      "y": 27882.81831500489,
+      "floor": "P0"
+    },
+    {
+      "text": "1.81 m²",
+      "x": 20246.83302680952,
+      "y": 27883.49516238269,
+      "floor": "P0"
+    },
+    {
+      "text": "13.91 m²",
+      "x": 20243.05453055024,
+      "y": 27872.05520195156,
+      "floor": "P0"
+    },
+    {
+      "text": "1.81 m²",
+      "x": 20241.5844242179,
+      "y": 27881.28587051169,
+      "floor": "P0"
+    },
+    {
+      "text": "Suíte",
+      "x": 20244.39969984088,
+      "y": 27879.09886707519,
+      "floor": "P0"
+    },
+    {
+      "text": "Suíte",
+      "x": 20241.21251756015,
+      "y": 27878.29142148944,
+      "floor": "P0"
+    },
+    {
+      "text": "I.S.",
+      "x": 20246.51455848146,
+      "y": 27881.35715394086,
+      "floor": "P0"
+    },
+    {
+      "text": "Hall",
+      "x": 20247.83690357659,
+      "y": 27878.74164410689,
+      "floor": "P0"
+    },
+    {
+      "text": "I.S.",
+      "x": 20231.30896852384,
+      "y": 27869.71613727094,
+      "floor": "P1"
+    },
+    {
+      "text": "Circulação",
+      "x": 20238.25153893542,
+      "y": 27872.52577372271,
+      "floor": "P1"
+    },
+    {
+      "text": "Floreira",
+      "x": 20234.80111957599,
+      "y": 27877.23764778124,
+      "floor": "P1"
+    },
+    {
+      "text": "Cozinha",
+      "x": 20229.66670858545,
+      "y": 27873.48493274793,
+      "floor": "P1"
+    },
+    {
+      "text": "Terraço",
+      "x": 20234.20352847959,
+      "y": 27867.90797340466,
+      "floor": "P1"
+    },
+    {
+      "text": "Floreira",
+      "x": 20229.12433373411,
+      "y": 27874.84812093196,
+      "floor": "P1"
+    },
+    {
+      "text": "Sala",
+      "x": 20234.10428693945,
+      "y": 27873.42912725816,
+      "floor": "P1"
+    }
+  ],
+  "dimensions": [
+    {
+      "index": 0,
+      "floor": "P0",
+      "measurement_m": 4.27,
+      "extension_span_m": 4.30294,
+      "projection_delta_mm": 32.9,
+      "axis_angle_deg": 292.8277,
+      "layer": "_COTAS",
+      "text_override": "",
+      "text_midpoint": [
+        20244.7992,
+        27879.3731
+      ],
+      "defpoint2": [
+        20245.4507,
+        27877.3309
+      ],
+      "defpoint3": [
+        20243.3043,
+        27881.0603
+      ],
+      "model_defpoint2": [
+        6.8918,
+        -0.9485
+      ],
+      "model_defpoint3": [
+        6.3604,
+        3.3215
+      ],
+      "nearest_room_label": "Suíte",
+      "nearest_room_distance_m": 0.485
+    },
+    {
+      "index": 1,
+      "floor": "P0",
+      "measurement_m": 1.11001,
+      "extension_span_m": 1.11001,
+      "projection_delta_mm": 0.0,
+      "axis_angle_deg": 292.8277,
+      "layer": "_COTAS",
+      "text_override": "",
+      "text_midpoint": [
+        20245.8932,
+        27876.774
+      ],
+      "defpoint2": [
+        20245.5855,
+        27877.2466
+      ],
+      "defpoint3": [
+        20246.0162,
+        27876.2236
+      ],
+      "model_defpoint2": [
+        6.9834,
+        -1.0785
+      ],
+      "model_defpoint3": [
+        6.9834,
+        -2.1885
+      ],
+      "nearest_room_label": "T1\\PFração L",
+      "nearest_room_distance_m": 2.092
+    },
+    {
+      "index": 2,
+      "floor": "P0",
+      "measurement_m": 2.81,
+      "extension_span_m": 2.81,
+      "projection_delta_mm": -0.0,
+      "axis_angle_deg": 202.8277,
+      "layer": "_COTAS",
+      "text_override": "",
+      "text_midpoint": [
+        20246.962,
+        27880.6319
+      ],
+      "defpoint2": [
+        20248.1708,
+        27881.3818
+      ],
+      "defpoint3": [
+        20245.5809,
+        27880.2916
+      ],
+      "model_defpoint2": [
+        10.9704,
+        1.7298
+      ],
+      "model_defpoint3": [
+        8.1604,
+        1.7298
+      ],
+      "nearest_room_label": "I.S.",
+      "nearest_room_distance_m": 0.852
+    },
+    {
+      "index": 3,
+      "floor": "P0",
+      "measurement_m": 2.835,
+      "extension_span_m": 2.83514,
+      "projection_delta_mm": 0.1,
+      "axis_angle_deg": 202.8277,
+      "layer": "_COTAS",
+      "text_override": "",
+      "text_midpoint": [
+        20244.2234,
+        27879.4762
+      ],
+      "defpoint2": [
+        20245.4906,
+        27880.1195
+      ],
+      "defpoint3": [
+        20242.8884,
+        27878.9941
+      ],
+      "model_defpoint2": [
+        8.0104,
+        1.6062
+      ],
+      "model_defpoint3": [
+        5.1754,
+        1.5785
+      ],
+      "nearest_room_label": "Suíte",
+      "nearest_room_distance_m": 0.417
+    },
+    {
+      "index": 4,
+      "floor": "P0",
+      "measurement_m": 3.08996,
+      "extension_span_m": 3.09047,
+      "projection_delta_mm": 0.5,
+      "axis_angle_deg": 292.8277,
+      "layer": "_COTAS",
+      "text_override": "",
+      "text_midpoint": [
+        20240.0529,
+        27877.9069
+      ],
+      "defpoint2": [
+        20240.3207,
+        27876.3433
+      ],
+      "defpoint3": [
+        20239.0701,
+        27879.1695
+      ],
+      "model_defpoint2": [
+        1.7805,
+        0.1315
+      ],
+      "model_defpoint3": [
+        1.7243,
+        3.2215
+      ],
+      "nearest_room_label": "Suíte",
+      "nearest_room_distance_m": 1.222
+    },
+    {
+      "index": 5,
+      "floor": "P0",
+      "measurement_m": 2.22,
+      "extension_span_m": 2.22,
+      "projection_delta_mm": -0.0,
+      "axis_angle_deg": 202.8277,
+      "layer": "_COTAS",
+      "text_override": "",
+      "text_midpoint": [
+        20247.5254,
+        27879.505
+      ],
+      "defpoint2": [
+        20248.7447,
+        27880.0182
+      ],
+      "defpoint3": [
+        20246.6986,
+        27879.157
+      ],
+      "model_defpoint2": [
+        10.9704,
+        0.2504
+      ],
+      "model_defpoint3": [
+        8.7504,
+        0.2504
+      ],
+      "nearest_room_label": "Hall",
+      "nearest_room_distance_m": 0.824
+    },
+    {
+      "index": 6,
+      "floor": "P0",
+      "measurement_m": 0.6,
+      "extension_span_m": 0.6,
+      "projection_delta_mm": -0.0,
+      "axis_angle_deg": 202.8277,
+      "layer": "_COTAS",
+      "text_override": "",
+      "text_midpoint": [
+        20246.3326,
+        27878.8923
+      ],
+      "defpoint2": [
+        20246.5698,
+        27879.102
+      ],
+      "defpoint3": [
+        20246.0168,
+        27878.8693
+      ],
+      "model_defpoint2": [
+        8.6104,
+        0.2497
+      ],
+      "model_defpoint3": [
+        8.0104,
+        0.2497
+      ],
+      "nearest_room_label": "Hall",
+      "nearest_room_distance_m": 1.512
+    },
+    {
+      "index": 7,
+      "floor": "P0",
+      "measurement_m": 2.835,
+      "extension_span_m": 2.835,
+      "projection_delta_mm": 0.0,
+      "axis_angle_deg": 202.8277,
+      "layer": "_COTAS",
+      "text_override": "",
+      "text_midpoint": [
+        20244.7496,
+        27878.226
+      ],
+      "defpoint2": [
+        20246.0168,
+        27878.8693
+      ],
+      "defpoint3": [
+        20243.4039,
+        27877.7694
+      ],
+      "model_defpoint2": [
+        8.0104,
+        0.2497
+      ],
+      "model_defpoint3": [
+        5.1754,
+        0.2497
+      ],
+      "nearest_room_label": "Suíte",
+      "nearest_room_distance_m": 0.94
+    },
+    {
+      "index": 8,
+      "floor": "P0",
+      "measurement_m": 3.42015,
+      "extension_span_m": 3.42108,
+      "projection_delta_mm": 0.9,
+      "axis_angle_deg": 202.8277,
+      "layer": "_COTAS",
+      "text_override": "",
+      "text_midpoint": [
+        20240.8746,
+        27879.0352
+      ],
+      "defpoint2": [
+        20242.3485,
+        27879.9415
+      ],
+      "defpoint3": [
+        20239.1653,
+        27878.6882
+      ],
+      "model_defpoint2": [
+        5.0454,
+        2.6611
+      ],
+      "model_defpoint3": [
+        1.6253,
+        2.741
+      ],
+      "nearest_room_label": "Suíte",
+      "nearest_room_distance_m": 0.817
+    },
+    {
+      "index": 9,
+      "floor": "P0",
+      "measurement_m": 1.0,
+      "extension_span_m": 1.00011,
+      "projection_delta_mm": 0.1,
+      "axis_angle_deg": 202.8277,
+      "layer": "_COTAS",
+      "text_override": "",
+      "text_midpoint": [
+        20243.3196,
+        27876.3457
+      ],
+      "defpoint2": [
+        20243.7469,
+        27876.6194
+      ],
+      "defpoint3": [
+        20242.8195,
+        27876.2451
+      ],
+      "model_defpoint2": [
+        5.0454,
+        -0.9433
+      ],
+      "model_defpoint3": [
+        4.0454,
+        -0.9285
+      ],
+      "nearest_room_label": "I.S.",
+      "nearest_room_distance_m": 1.755
+    },
+    {
+      "index": 10,
+      "floor": "P0",
+      "measurement_m": 2.29011,
+      "extension_span_m": 2.29013,
+      "projection_delta_mm": 0.0,
+      "axis_angle_deg": 202.8277,
+      "layer": "_COTAS",
+      "text_override": "",
+      "text_midpoint": [
+        20241.68,
+        27875.6656
+      ],
+      "defpoint2": [
+        20242.6997,
+        27876.1946
+      ],
+      "defpoint3": [
+        20240.5853,
+        27875.3147
+      ],
+      "model_defpoint2": [
+        3.9154,
+        -0.9285
+      ],
+      "model_defpoint3": [
+        1.6253,
+        -0.9192
+      ],
+      "nearest_room_label": "I.S.",
+      "nearest_room_distance_m": 0.443
+    },
+    {
+      "index": 11,
+      "floor": "P0",
+      "measurement_m": 1.57,
+      "extension_span_m": 1.57,
+      "projection_delta_mm": 0.0,
+      "axis_angle_deg": 292.8277,
+      "layer": "_COTAS",
+      "text_override": "",
+      "text_midpoint": [
+        20241.2354,
+        27875.0629
+      ],
+      "defpoint2": [
+        20241.4873,
+        27874.3172
+      ],
+      "defpoint3": [
+        20240.8782,
+        27875.7642
+      ],
+      "model_defpoint2": [
+        2.0696,
+        -2.1885
+      ],
+      "model_defpoint3": [
+        2.0696,
+        -0.6185
+      ],
+      "nearest_room_label": "I.S.",
+      "nearest_room_distance_m": 0.718
+    },
+    {
+      "index": 12,
+      "floor": "P1",
+      "measurement_m": 1.39,
+      "extension_span_m": 1.39,
+      "projection_delta_mm": -0.0,
+      "axis_angle_deg": 292.8277,
+      "layer": "_COTAS",
+      "text_override": "",
+      "text_midpoint": [
+        20230.7539,
+        27869.3651
+      ],
+      "defpoint2": [
+        20231.1278,
+        27868.7684
+      ],
+      "defpoint3": [
+        20230.5886,
+        27870.0495
+      ],
+      "model_defpoint2": [
+        -9.6312,
+        -3.2837
+      ],
+      "model_defpoint3": [
+        -9.6312,
+        -1.8937
+      ],
+      "nearest_room_label": "I.S.",
+      "nearest_room_distance_m": 0.657
+    },
+    {
+      "index": 13,
+      "floor": "P1",
+      "measurement_m": 2.291,
+      "extension_span_m": 2.291,
+      "projection_delta_mm": 0.0,
+      "axis_angle_deg": 202.8277,
+      "layer": "_COTAS",
+      "text_override": "",
+      "text_midpoint": [
+        20231.587,
+        27869.1697
+      ],
+      "defpoint2": [
+        20230.4824,
+        27868.8413
+      ],
+      "defpoint3": [
+        20232.5939,
+        27869.7301
+      ],
+      "model_defpoint2": [
+        -10.1978,
+        -2.9661
+      ],
+      "model_defpoint3": [
+        -7.9068,
+        -2.9661
+      ],
+      "nearest_room_label": "I.S.",
+      "nearest_room_distance_m": 0.613
+    },
+    {
+      "index": 14,
+      "floor": "P1",
+      "measurement_m": 8.011,
+      "extension_span_m": 8.01497,
+      "projection_delta_mm": 4.0,
+      "axis_angle_deg": 202.8277,
+      "layer": "_COTAS",
+      "text_override": "",
+      "text_midpoint": [
+        20233.3464,
+        27872.3616
+      ],
+      "defpoint2": [
+        20237.291,
+        27873.3152
+      ],
+      "defpoint3": [
+        20230.0052,
+        27869.9749
+      ],
+      "model_defpoint2": [
+        -2.1868,
+        -1.4841
+      ],
+      "model_defpoint3": [
+        -10.1978,
+        -1.7361
+      ],
+      "nearest_room_label": "Sala",
+      "nearest_room_distance_m": 1.309
+    },
+    {
+      "index": 15,
+      "floor": "P1",
+      "measurement_m": 1.0,
+      "extension_span_m": 1.00056,
+      "projection_delta_mm": 0.6,
+      "axis_angle_deg": 202.8277,
+      "layer": "_COTAS",
+      "text_override": "",
+      "text_midpoint": [
+        20238.1081,
+        27873.3071
+      ],
+      "defpoint2": [
+        20238.4384,
+        27873.8112
+      ],
+      "defpoint3": [
+        20237.5297,
+        27873.3924
+      ],
+      "model_defpoint2": [
+        -0.9368,
+        -1.472
+      ],
+      "model_defpoint3": [
+        -1.9368,
+        -1.5055
+      ],
+      "nearest_room_label": "Circulação",
+      "nearest_room_distance_m": 0.794
+    },
+    {
+      "index": 16,
+      "floor": "P1",
+      "measurement_m": 1.74,
+      "extension_span_m": 1.74251,
+      "projection_delta_mm": 2.5,
+      "axis_angle_deg": 292.8277,
+      "layer": "_COTAS",
+      "text_override": "",
+      "text_midpoint": [
+        20237.4046,
+        27872.3544
+      ],
+      "defpoint2": [
+        20238.0643,
+        27871.6881
+      ],
+      "defpoint3": [
+        20237.4754,
+        27873.3281
+      ],
+      "model_defpoint2": [
+        -2.1053,
+        -3.2837
+      ],
+      "model_defpoint3": [
+        -2.0118,
+        -1.5437
+      ],
+      "nearest_room_label": "Circulação",
+      "nearest_room_distance_m": 0.864
+    },
+    {
+      "index": 17,
+      "floor": "P1",
+      "measurement_m": 2.77,
+      "extension_span_m": 2.77058,
+      "projection_delta_mm": 0.6,
+      "axis_angle_deg": 202.8277,
+      "layer": "_COTAS",
+      "text_override": "",
+      "text_midpoint": [
+        20237.8199,
+        27871.7107
+      ],
+      "defpoint2": [
+        20236.6347,
+        27870.9562
+      ],
+      "defpoint3": [
+        20239.1657,
+        27872.0833
+      ],
+      "model_defpoint2": [
+        -3.7068,
+        -3.4037
+      ],
+      "model_defpoint3": [
+        -0.9368,
+        -3.3468
+      ],
+      "nearest_room_label": "Circulação",
+      "nearest_room_distance_m": 0.922
+    },
+    {
+      "index": 18,
+      "floor": "P1",
+      "measurement_m": 0.855,
+      "extension_span_m": 0.88099,
+      "projection_delta_mm": 26.0,
+      "axis_angle_deg": 292.8277,
+      "layer": "_COTAS",
+      "text_override": "",
+      "text_midpoint": [
+        20235.6649,
+        27876.4899
+      ],
+      "defpoint2": [
+        20235.7128,
+        27876.9738
+      ],
+      "defpoint3": [
+        20236.2403,
+        27876.2682
+      ],
+      "model_defpoint2": [
+        -2.2219,
+        2.5003
+      ],
+      "model_defpoint3": [
+        -2.0095,
+        1.6453
+      ],
+      "nearest_room_label": "Floreira",
+      "nearest_room_distance_m": 1.143
+    },
+    {
+      "index": 19,
+      "floor": "P1",
+      "measurement_m": 4.244,
+      "extension_span_m": 4.244,
+      "projection_delta_mm": -0.0,
+      "axis_angle_deg": 292.8277,
+      "layer": "_COTAS",
+      "text_override": "",
+      "text_midpoint": [
+        20231.6747,
+        27872.9718
+      ],
+      "defpoint2": [
+        20230.5978,
+        27874.8208
+      ],
+      "defpoint3": [
+        20232.2443,
+        27870.9092
+      ],
+      "model_defpoint2": [
+        -7.7716,
+        2.5003
+      ],
+      "model_defpoint3": [
+        -7.7716,
+        -1.7437
+      ],
+      "nearest_room_label": "Cozinha",
+      "nearest_room_distance_m": 2.073
+    },
+    {
+      "index": 20,
+      "floor": "P1",
+      "measurement_m": 1.77,
+      "extension_span_m": 1.77,
+      "projection_delta_mm": -0.0,
+      "axis_angle_deg": 202.8277,
+      "layer": "_COTAS",
+      "text_override": "",
+      "text_midpoint": [
+        20233.2909,
+        27875.8456
+      ],
+      "defpoint2": [
+        20234.0095,
+        27876.4196
+      ],
+      "defpoint3": [
+        20232.3782,
+        27875.7329
+      ],
+      "model_defpoint2": [
+        -4.0068,
+        2.6503
+      ],
+      "model_defpoint3": [
+        -5.7768,
+        2.6503
+      ],
+      "nearest_room_label": "Floreira",
+      "nearest_room_distance_m": 2.054
+    },
+    {
+      "index": 21,
+      "floor": "P1",
+      "measurement_m": 1.77,
+      "extension_span_m": 1.77,
+      "projection_delta_mm": 0.0,
+      "axis_angle_deg": 202.8277,
+      "layer": "_COTAS",
+      "text_override": "",
+      "text_midpoint": [
+        20231.4476,
+        27875.0697
+      ],
+      "defpoint2": [
+        20232.2244,
+        27875.5055
+      ],
+      "defpoint3": [
+        20230.593,
+        27874.8188
+      ],
+      "model_defpoint2": [
+        -6.0068,
+        2.5003
+      ],
+      "model_defpoint3": [
+        -7.7768,
+        2.5003
+      ],
+      "nearest_room_label": "Floreira",
+      "nearest_room_distance_m": 2.334
+    },
+    {
+      "index": 22,
+      "floor": "P1",
+      "measurement_m": 0.3,
+      "extension_span_m": 0.3,
+      "projection_delta_mm": 0.0,
+      "axis_angle_deg": 292.8277,
+      "layer": "_COTAS",
+      "text_override": "",
+      "text_midpoint": [
+        20232.5854,
+        27875.8202
+      ],
+      "defpoint2": [
+        20232.4364,
+        27875.5947
+      ],
+      "defpoint3": [
+        20232.32,
+        27875.8712
+      ],
+      "model_defpoint2": [
+        -5.7768,
+        2.5003
+      ],
+      "model_defpoint3": [
+        -5.7768,
+        2.8003
+      ],
+      "nearest_room_label": "Floreira",
+      "nearest_room_distance_m": 2.63
+    },
+    {
+      "index": 23,
+      "floor": "P1",
+      "measurement_m": 0.3,
+      "extension_span_m": 0.3,
+      "projection_delta_mm": 0.0,
+      "axis_angle_deg": 292.8277,
+      "layer": "_COTAS",
+      "text_override": "",
+      "text_midpoint": [
+        20230.7942,
+        27875.0662
+      ],
+      "defpoint2": [
+        20230.593,
+        27874.8188
+      ],
+      "defpoint3": [
+        20230.4766,
+        27875.0953
+      ],
+      "model_defpoint2": [
+        -7.7768,
+        2.5003
+      ],
+      "model_defpoint3": [
+        -7.7768,
+        2.8003
+      ],
+      "nearest_room_label": "Floreira",
+      "nearest_room_distance_m": 1.684
+    },
+    {
+      "index": 24,
+      "floor": "P1",
+      "measurement_m": 3.189,
+      "extension_span_m": 3.18908,
+      "projection_delta_mm": 0.1,
+      "axis_angle_deg": 292.8277,
+      "layer": "_COTAS",
+      "text_override": "",
+      "text_midpoint": [
+        20236.4494,
+        27874.6262
+      ],
+      "defpoint2": [
+        20236.1483,
+        27876.2295
+      ],
+      "defpoint3": [
+        20237.4062,
+        27873.299
+      ],
+      "model_defpoint2": [
+        -2.1093,
+        1.6453
+      ],
+      "model_defpoint3": [
+        -2.0868,
+        -1.5437
+      ],
+      "nearest_room_label": "Sala",
+      "nearest_room_distance_m": 2.633
+    },
+    {
+      "index": 25,
+      "floor": "P1",
+      "measurement_m": 2.45,
+      "extension_span_m": 2.45,
+      "projection_delta_mm": 0.0,
+      "axis_angle_deg": 202.8277,
+      "layer": "_COTAS",
+      "text_override": "",
+      "text_midpoint": [
+        20230.9325,
+        27870.9294
+      ],
+      "defpoint2": [
+        20232.2662,
+        27870.9184
+      ],
+      "defpoint3": [
+        20230.0081,
+        27869.9679
+      ],
+      "model_defpoint2": [
+        -7.7478,
+        -1.7437
+      ],
+      "model_defpoint3": [
+        -10.1978,
+        -1.7437
+      ],
+      "nearest_room_label": "I.S.",
+      "nearest_room_distance_m": 1.27
+    },
+    {
+      "index": 26,
+      "floor": "P1",
+      "measurement_m": 2.49655,
+      "extension_span_m": 2.51064,
+      "projection_delta_mm": 14.1,
+      "axis_angle_deg": 202.8277,
+      "layer": "_COTAS",
+      "text_override": "",
+      "text_midpoint": [
+        20236.3697,
+        27867.8012
+      ],
+      "defpoint2": [
+        20237.5725,
+        27868.1613
+      ],
+      "defpoint3": [
+        20235.3745,
+        27866.948
+      ],
+      "model_defpoint2": [
+        -3.9268,
+        -6.3435
+      ],
+      "model_defpoint3": [
+        -6.4233,
+        -6.6091
+      ],
+      "nearest_room_label": "Terraço",
+      "nearest_room_distance_m": 2.169
+    },
+    {
+      "index": 27,
+      "floor": "P1",
+      "measurement_m": 2.795,
+      "extension_span_m": 2.795,
+      "projection_delta_mm": -0.0,
+      "axis_angle_deg": 292.8277,
+      "layer": "_COTAS",
+      "text_override": "",
+      "text_midpoint": [
+        20236.8508,
+        27869.3356
+      ],
+      "defpoint2": [
+        20237.5862,
+        27868.1289
+      ],
+      "defpoint3": [
+        20236.5018,
+        27870.7049
+      ],
+      "model_defpoint2": [
+        -3.9268,
+        -6.3787
+      ],
+      "model_defpoint3": [
+        -3.9268,
+        -3.5837
+      ],
+      "nearest_room_label": "Terraço",
+      "nearest_room_distance_m": 3.008
+    },
+    {
+      "index": 28,
+      "floor": "P1",
+      "measurement_m": 0.25,
+      "extension_span_m": 0.25,
+      "projection_delta_mm": -0.0,
+      "axis_angle_deg": 202.8277,
+      "layer": "_COTAS",
+      "text_override": "",
+      "text_midpoint": [
+        20237.532,
+        27873.0647
+      ],
+      "defpoint2": [
+        20237.496,
+        27873.4724
+      ],
+      "defpoint3": [
+        20237.2656,
+        27873.3754
+      ],
+      "model_defpoint2": [
+        -1.9368,
+        -1.4187
+      ],
+      "model_defpoint3": [
+        -2.1868,
+        -1.4187
+      ],
+      "nearest_room_label": "Circulação",
+      "nearest_room_distance_m": 0.899
+    },
+    {
+      "index": 29,
+      "floor": "P1",
+      "measurement_m": 1.25,
+      "extension_span_m": 1.25,
+      "projection_delta_mm": -0.0,
+      "axis_angle_deg": 202.8277,
+      "layer": "_COTAS",
+      "text_override": "",
+      "text_midpoint": [
+        20238.1213,
+        27872.9535
+      ],
+      "defpoint2": [
+        20238.4178,
+        27873.8601
+      ],
+      "defpoint3": [
+        20237.2657,
+        27873.3752
+      ],
+      "model_defpoint2": [
+        -0.9368,
+        -1.419
+      ],
+      "model_defpoint3": [
+        -2.1868,
+        -1.419
+      ],
+      "nearest_room_label": "Circulação",
+      "nearest_room_distance_m": 0.447
+    },
+    {
+      "index": 30,
+      "floor": "P1",
+      "measurement_m": 0.9,
+      "extension_span_m": 0.9,
+      "projection_delta_mm": 0.0,
+      "axis_angle_deg": 292.8277,
+      "layer": "_COTAS",
+      "text_override": "",
+      "text_midpoint": [
+        20230.7918,
+        27873.8717
+      ],
+      "defpoint2": [
+        20230.873,
+        27873.4177
+      ],
+      "defpoint3": [
+        20230.5238,
+        27874.2472
+      ],
+      "model_defpoint2": [
+        -8.0623,
+        1.1003
+      ],
+      "model_defpoint3": [
+        -8.0623,
+        2.0003
+      ],
+      "nearest_room_label": "Cozinha",
+      "nearest_room_distance_m": 1.19
+    },
+    {
+      "index": 31,
+      "floor": "P1",
+      "measurement_m": 1.221,
+      "extension_span_m": 1.221,
+      "projection_delta_mm": 0.0,
+      "axis_angle_deg": 202.8277,
+      "layer": "_COTAS",
+      "text_override": "",
+      "text_midpoint": [
+        20230.3111,
+        27872.3682
+      ],
+      "defpoint2": [
+        20230.8294,
+        27872.7107
+      ],
+      "defpoint3": [
+        20229.704,
+        27872.237
+      ],
+      "model_defpoint2": [
+        -8.3768,
+        0.4656
+      ],
+      "model_defpoint3": [
+        -9.5978,
+        0.4656
+      ],
+      "nearest_room_label": "Cozinha",
+      "nearest_room_distance_m": 1.289
+    },
+    {
+      "index": 32,
+      "floor": "P1",
+      "measurement_m": 0.9,
+      "extension_span_m": 0.9,
+      "projection_delta_mm": -0.0,
+      "axis_angle_deg": 292.8277,
+      "layer": "_COTAS",
+      "text_override": "",
+      "text_midpoint": [
+        20231.627,
+        27871.8199
+      ],
+      "defpoint2": [
+        20231.3832,
+        27872.2055
+      ],
+      "defpoint3": [
+        20231.7324,
+        27871.376
+      ],
+      "model_defpoint2": [
+        -8.0623,
+        -0.2149
+      ],
+      "model_defpoint3": [
+        -8.0623,
+        -1.1149
+      ],
+      "nearest_room_label": "I.S.",
+      "nearest_room_distance_m": 2.128
+    },
+    {
+      "index": 33,
+      "floor": "P1",
+      "measurement_m": 3.88,
+      "extension_span_m": 3.88544,
+      "projection_delta_mm": 5.4,
+      "axis_angle_deg": 202.8277,
+      "layer": "_COTAS",
+      "text_override": "",
+      "text_midpoint": [
+        20233.4312,
+        27866.5642
+      ],
+      "defpoint2": [
+        20235.2851,
+        27867.1603
+      ],
+      "defpoint3": [
+        20231.7888,
+        27865.4656
+      ],
+      "model_defpoint2": [
+        -6.4233,
+        -6.3787
+      ],
+      "model_defpoint3": [
+        -10.3033,
+        -6.5842
+      ],
+      "nearest_room_label": "Terraço",
+      "nearest_room_distance_m": 1.55
+    },
+    {
+      "index": 34,
+      "floor": "P1",
+      "measurement_m": 2.8,
+      "extension_span_m": 2.8,
+      "projection_delta_mm": 0.0,
+      "axis_angle_deg": 292.8277,
+      "layer": "_COTAS",
+      "text_override": "",
+      "text_midpoint": [
+        20235.6208,
+        27865.7826
+      ],
+      "defpoint2": [
+        20236.3714,
+        27864.5796
+      ],
+      "defpoint3": [
+        20235.2851,
+        27867.1603
+      ],
+      "model_defpoint2": [
+        -6.4233,
+        -9.1787
+      ],
+      "model_defpoint3": [
+        -6.4233,
+        -6.3787
+      ],
+      "nearest_room_label": "Terraço",
+      "nearest_room_distance_m": 2.555
+    }
+  ],
+  "limits": [
+    "Cotas lidas do desenho recebido; não constituem levantamento da obra.",
+    "A classificação por piso deriva das etiquetas de compartimento, não de cotas de nível.",
+    "Não valida espessuras, vãos, pé-direito nem compatibilização com arquitetura."
+  ]
+}
