@@ -799,5 +799,21 @@
     "engine": "CYCLES",
     "device": "OPTIX",
     "terrace_renders": 9
+  },
+  "terrace_dimensioned_plan": {
+    "date": "2026-11-24",
+    "status": "model_measurement_not_execution",
+    "source": "Casa_Palma_Master_v34.blend",
+    "dxf": "model/terrace-plan/Casa_Palma_Terraco_Cotado.dxf",
+    "dimensions": 85,
+    "water_model_m": [
+      2.24,
+      1.84
+    ],
+    "pool_block_m": [
+      3.88,
+      2.8
+    ],
+    "rear_slab_conflict_m": 0.2
   }
 }

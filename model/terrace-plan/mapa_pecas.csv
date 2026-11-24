@@ -1,0 +1,39 @@
+﻿ID;Elemento;X_m;Y_m;Altura_m;Z_base_rel_m;Z_topo_rel_m;Objetos_Blender
+T01;Laje terrace / contorno CAD;6.377;5.595;0.150;-0.150;-0.000;V08_CAD_P1_TERRACE_ENVELOPE
+T02;Bloco piscina incluindo canteiros;3.880;2.800;0.870;-0.000;0.870;"V12_POOL_integrated_block_left; V12_POOL_integrated_block_right; V12_POOL_integrated_block_rear; V09_POOL_rear_platform; V10_POOL_level_lateral_deck; V09_POOL_left_wall"
+T03;Agua util modelada;2.240;1.840;0.719;0.101;0.820;V09_POOL_water
+T04;Vidro frontal piscina;2.240;0.032;0.590;0.280;0.870;V09_POOL_glass
+T05;Patamar lateral;1.000;2.150;0.870;0.000;0.870;V10_POOL_level_lateral_deck
+T06;Degrau banco piscina;1.000;0.450;0.450;0.000;0.450;V10_POOL_sitting_step
+T07;Patamar traseiro;3.400;0.600;0.870;-0.000;0.870;V09_POOL_rear_platform
+T08;Parede traseira;3.880;0.100;2.500;0.000;2.500;V10_POOL_rear_wall_250
+T09;Canteiro left;0.240;2.800;0.800;0.000;0.800;V12_POOL_integrated_block_left
+T10;Canteiro right;0.240;2.800;0.800;0.000;0.800;V12_POOL_integrated_block_right
+T11;Canteiro rear;3.400;0.200;0.800;0.000;0.800;V12_POOL_integrated_block_rear
+T12;Canteiro block;0.240;2.794;0.820;0.000;0.820;V22_continuous_block
+T13;Canteiro block;0.240;2.551;0.818;0.000;0.818;V23_east_block
+T14;Canteiro block;2.260;0.240;0.818;0.000;0.818;V23_return_block
+T15;Canteiro block;0.240;0.480;0.818;0.000;0.818;V23_pool_link_block
+T16;Banco L completo;2.150;2.210;0.740;0.110;0.850;"V21_bench_body; V21_bench_body.001; V21_bench_back_long; V21_bench_back_return"
+T17;Banco L braco longo;0.680;2.210;0.260;0.110;0.370;V21_bench_body
+T18;Banco L retorno;1.470;0.680;0.260;0.110;0.370;V21_bench_body.001
+T19;Mesa centro;0.750;0.650;0.360;0.000;0.360;"V21_coffee_base; V21_coffee_top"
+T20;Bancada exterior;2.340;0.640;0.905;0.000;0.905;"V21_counter_plinth; V21_counter_carcass; V21_counter_top"
+T21;Lavalouca;0.410;0.390;0.235;0.660;0.895;"V21_sink_bottom; V21_sink_side; V21_sink_side.001; V21_sink_side.002; V21_sink_side.003"
+T22;Barbecue;0.800;0.648;0.360;0.905;1.265;"V21_grill_base; V21_grill_hood; V21_grill_handle"
+T23;Frigorifico frente;0.770;0.035;0.720;0.110;0.830;"V21_fridge_frame; V21_fridge_frame.001; V21_fridge_frame.002; V21_fridge_frame.003"
+T24;Prateleira superior;2.260;0.220;0.060;1.420;1.480;V22_shelf_stone
+T25;Prateleira lateral;0.160;2.040;0.040;0.470;0.510;V24_oak_wall_ledge
+T26;Chaise piscina;0.840;1.785;0.910;0.872;1.782;"V26_triple_plinth_1; V26_triple_plinth_2; V26_triple_plinth_3; V26_seat; V26_back_shell; V26_back_cushion; V26_sage_pillow"
+T27;Almofada traseira;0.720;0.360;0.110;0.873;0.983;V11_POOL_rear_seat_1
+T28;Almofada traseira;0.720;0.360;0.110;0.873;0.983;V11_POOL_rear_seat_2
+T29;Almofada traseira;0.720;0.360;0.110;0.873;0.983;V11_POOL_rear_seat_3
+T30;Acesso 1;3.780;0.260;0.120;-0.360;-0.240;V08_TERRACE_STEP_1
+T31;Acesso 2;3.780;0.260;0.240;-0.360;-0.120;V08_TERRACE_STEP_2
+T32;Acesso 3;3.780;0.260;0.360;-0.360;0.000;V08_TERRACE_STEP_3
+T33;Acesso connection;3.780;0.201;0.005;-0.005;0.000;V34_terrace_stone_connection
+T34;Lanterna / implantacao;0.180;0.180;0.012;0.870;0.882;V25_lantern_frame
+T35;Lanterna / implantacao;0.200;0.200;0.018;0.004;0.022;V22_lantern_frame
+T36;Lanterna / implantacao;0.200;0.200;0.018;0.905;0.923;V22_lantern_frame.002
+T37;Lanterna / implantacao;0.120;0.120;0.012;0.510;0.522;V24_wall_lantern_frame
+T38;Lanterna / implantacao;0.120;0.120;0.012;0.510;0.522;V24_wall_lantern_frame.002
