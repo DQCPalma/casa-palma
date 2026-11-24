@@ -814,6 +814,8 @@
       3.88,
       2.8
     ],
-    "rear_slab_conflict_m": 0.2
+    "rear_slab_conflict_m": 0.2,
+    "architect_dossier": "output/pdf/Casa_Palma_Terraco_Caderno_Cotado.pdf",
+    "expanded_dxf_dimensions": 99
   }
 }
