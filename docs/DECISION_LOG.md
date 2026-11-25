@@ -410,3 +410,18 @@ Criada planta_terraco_todas_medidas.png (6600 × 5500 px) e SVG, a partir da ext
 | Corredor piso 0 | CAD tem cota única de 1,11001 m entre Suíte e Hall; modelo deixa vão livre de 1,1100 m em x = 6,983, entre y −2,188 e −1,078 | **Pedido do cliente de 19-10-2026 verificado**; diferença 0,01 mm. Deixa de estar «por verificar na planta final» |
 | Faixa sem correspondência | ~9 × 4,2 m no CAD do piso 0 (modelo x 1,36…10,30, y −6,79…−2,64), rotulada «Circulação 13.91 m²», sem qualquer arquitetura P0 no master | **Por esclarecer.** Leitura provável: circulação comum do edifício, fora da fração. Se pertencer à fração, falta no modelo. Confirmar antes de entregar |
 | Ficheiros | Nenhum DXF, DWG ou master alterado; só novos scripts e JSON de análise | Ver `docs/CAD_VALIDATION_2026-11-24.md` |
+
+
+## 2026-11-25 — Cruzamento do terraço e correção da validação de 24-11
+
+| Tema | Fundamento / ação | Estado |
+|---|---|---|
+| **Correção** | A nota de 24-11 comparou `P*_architecture_wall`, que contém `V03_CAD_*`: pegadas CAD importadas na v03, com SOLIDIFY de altura zero. Não são a arquitetura construída. As cenas de render usam `V08_CAD_*` em `P*_V07_wall` | **Corrigido.** Ligação em falta feita e documentada |
+| Piso 0 construído | `V08_CAD_P0_*` é idêntico em XY à pegada v03: desvio máximo 0,00 mm, 100 % dentro de 10 mm | Conclusões de 24-11 para o piso 0 **mantêm-se** |
+| Corredor piso 0 | Remedido diretamente nas paredes construídas `V08_CAD_P0_*`: **1,1100 m** | **Confirmado no modelo construído**, não só na referência |
+| Piso 1 construído | `V08_CAD_P1_*` é a pegada v03 transladada em (+11,907, +1,245) m, para assentar sobre o piso 0. Mediana 0,00 mm, 95,2 % dentro de 10 mm, **máximo 110,7 mm** | Os números de 24-11 para o piso 1 descrevem a referência, não a parede construída |
+| Cotas do terraço | Quatro cotas CAD contra as 85 extraídas do modelo: 3,880→3,880 (0,00 mm), 2,800→2,800 (0,00), 2,795→2,796 (+1,00), 2,497→2,497 (+0,45) | **Concordam abaixo de 1 mm** |
+| Contorno da laje | Cotas CAD abrangem x 1,604…7,980 e y −7,934…−2,339; laje do modelo x 1,603…7,980 e y −7,934…−2,338. Somas 3,880+2,497=6,3766 vs 6,3770 e 2,800+2,795=5,5950 vs 5,5955 | Cantos dentro de 0,51 mm. **O contorno do terraço está certo**; as divergências do LEIA_ME são da piscina e do bloco |
+| Faixa «Circulação 13.91 m²» | O terraço do piso 1 assenta exatamente sobre ela. Varridas 12 679 instâncias: 5553 na faixa, **todas a z ≥ 3 m**, zero abaixo de z = 2,60 m | **Pendente reforçado.** O terraço está modelado sobre um espaço que o modelo não tem |
+| Ficheiros | Nenhum DXF, DWG ou master alterado | Ver `docs/TERRACE_CROSSCHECK_2026-11-25.md` |
+

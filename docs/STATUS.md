@@ -1,3 +1,12 @@
+# Estado atual — Cruzamento do terraço / 25 novembro 2026
+
+[Cotas do terraço cruzadas nos dois sentidos](TERRACE_CROSSCHECK_2026-11-25.md). As quatro cotas CAD do terraço e as 85 cotas extraídas do modelo concordam abaixo de 1 mm; o contorno da laje bate nos quatro cantos dentro de 0,51 mm. O contorno do terraço está certo: as divergências de `model/terrace-plan/LEIA_ME.md` são da piscina e do bloco, não da laje.
+
+Correção à nota de 24-11: as paredes comparadas eram a pegada CAD de referência `V03_CAD_*`, não a arquitetura construída. A ligação em falta foi feita — no piso 0 as paredes construídas `V08_CAD_*` são idênticas em XY à referência (0,00 mm) e o corredor de 1,1100 m foi remedido nelas; no piso 1 a geração construída é a referência transladada em (+11,907, +1,245) m, com diferenças até 110,7 mm. Ver [CAD_VALIDATION_2026-11-24.md](CAD_VALIDATION_2026-11-24.md).
+
+O terraço assenta sobre a faixa «Circulação 13.91 m²» do piso 0, que o modelo não tem: 5553 instâncias nessa faixa, todas a z ≥ 3 m, nenhuma ao nível do piso 0. Pendente reforçado, não resolvido.
+
+---
 # Estado atual — Validação CAD / 24 novembro 2026
 
 [Cotas e geometria por piso verificadas](CAD_VALIDATION_2026-11-24.md). Escala do DXF **medida** em 1 unidade = 1 metro contra os rótulos de área do próprio desenho; o `$INSUNITS=4` do cabeçalho está errado. As 35 cotas foram localizadas e classificadas: 12 no piso 0, 23 no piso 1. Registo CAD→master por um único ajuste comum aos dois pisos. Paredes do modelo e do CAD coincidem com desvio mediano de 0,2 mm. Corredor do piso 0 confirmado a 1,1100 m contra a cota CAD de 1,11001 m. Fica por esclarecer uma faixa de ~9 × 4,2 m rotulada «Circulação 13.91 m²» presente no CAD do piso 0 e ausente do modelo, provavelmente área comum do edifício. Nenhum ficheiro de desenho ou o master foram alterados.

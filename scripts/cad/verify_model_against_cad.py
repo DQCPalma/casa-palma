@@ -34,7 +34,10 @@ MODEL_TRANSLATION = (-29468.160, -17840.376)
 PLAN_SPLIT_X = 20239.87
 FRACTION_L_BBOX = (20227.0, 27863.0, 20250.0, 27884.0)
 WALL_LAYER = "_PAREDES"
+# Pegadas CAD importadas na v03 (referência) e paredes construídas V08 (as que
+# as cenas de render usam). Ver scripts/blender_export_walls.py.
 COLLECTION_OF = {"P0": "P0_architecture_wall", "P1": "P1_architecture_wall"}
+BUILT_COLLECTION_OF = {"P0": "P0_V07_wall", "P1": "P1_V07_wall"}
 SAMPLE_STEP_M = 0.10
 UNMATCHED_THRESHOLD_M = 0.30
 # Cota CAD 1.11001 m, já em coordenadas do modelo.
@@ -119,6 +122,34 @@ def corridor_check(model_lines):
     }
 
 
+def built_check(built_lines, ref_lines):
+    """Comparar as paredes construídas V08 com a pegada de referência v03.
+
+    No piso 1 a geração construída está transladada para assentar sobre o piso 0,
+    por isso procura-se a translação que melhor a sobrepõe.
+    """
+    ub = unary_union(built_lines)
+    ur = unary_union(ref_lines)
+    pts = sample(built_lines, 0.20)
+    bb, rb = ub.bounds, ur.bounds
+    best = None
+    base = (bb[0] - rb[0], bb[1] - rb[1])
+    for step, rng in ((0.5, 12), (0.1, 10), (0.01, 10)):
+        bx, by = (best[1], best[2]) if best else base
+        for i in range(-rng, rng + 1):
+            for j in range(-rng, rng + 1):
+                dx, dy = bx + i * step, by + j * step
+                med = statistics.median(translate(ur, dx, dy).distance(p) for p in pts)
+                if best is None or med < best[0]:
+                    best = (med, dx, dy)
+    _, dx, dy = best
+    moved = translate(ur, dx, dy)
+    d = residuals(sample(built_lines, SAMPLE_STEP_M), moved)
+    out = stats(d)
+    out["stacking_translation_m"] = [round(dx, 3), round(dy, 3)]
+    return out
+
+
 def main() -> None:
     if len(sys.argv) < 3:
         raise SystemExit(
@@ -176,8 +207,13 @@ def main() -> None:
             entry["cad_points_without_model_wall"]["bbox_model_m"] = [
                 round(min(xs), 3), round(min(ys), 3), round(max(xs), 3), round(max(ys), 3)
             ]
+        built = [LineString(sg) for sg in model.get(BUILT_COLLECTION_OF[floor], []) if sg[0] != sg[1]]
+        if built:
+            entry["built_vs_reference"] = built_check(built, mod_lines)
+            if floor == "P0":
+                entry["corridor_1_11_built"] = corridor_check(built)
         if floor == "P0":
-            entry["corridor_1_11"] = corridor_check(mod_lines)
+            entry["corridor_1_11_reference"] = corridor_check(mod_lines)
         report["floors"][floor] = entry
 
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -192,7 +228,7 @@ def main() -> None:
             f"{e['model_to_cad']['within_50mm_pct']}% dentro de 50 mm | "
             f"CAD sem parede no modelo: {e['cad_points_without_model_wall']['count']} pontos"
         )
-    c = report["floors"].get("P0", {}).get("corridor_1_11")
+    c = report["floors"].get("P0", {}).get("corridor_1_11_built") or report["floors"].get("P0", {}).get("corridor_1_11_reference")
     if c and c["closest_gap"]:
         print(
             f"Corredor P0: vão livre {c['closest_gap']['width_m']} m "

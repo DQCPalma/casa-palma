@@ -1,4 +1,17 @@
-"""Exportar as arestas das paredes CAD do master para JSON, em coordenadas do modelo.
+"""Exportar as arestas das paredes do master para JSON, em coordenadas do modelo.
+
+Exporta duas gerações, que NÃO são a mesma coisa:
+
+- `P0_architecture_wall` / `P1_architecture_wall` contêm os objetos `V03_CAD_*`:
+  as pegadas CAD importadas na reconstrução v03, com SOLIDIFY de altura zero.
+  São referência, não a arquitetura construída.
+- `P0_V07_wall` / `P1_V07_wall` contêm os objetos `V08_CAD_*`: as paredes
+  efetivamente construídas e usadas pelas cenas de render CP_V08_P0 e CP_V08_P1,
+  com altura e aberturas boolianas.
+
+No piso 0 as duas gerações partilham a mesma pegada XY; no piso 1 a geração
+construída está transladada para assentar sobre o piso 0. Ver
+docs/CAD_VALIDATION_2026-11-24.md.
 
 Executar dentro do Blender com o master aberto:
 
@@ -13,7 +26,12 @@ from pathlib import Path
 
 import bpy
 
-COLLECTIONS = ("P0_architecture_wall", "P1_architecture_wall")
+COLLECTIONS = (
+    "P0_architecture_wall",
+    "P1_architecture_wall",
+    "P0_V07_wall",
+    "P1_V07_wall",
+)
 
 argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
 out = Path(argv[0]) if argv else Path("data/cad/model-walls.json")

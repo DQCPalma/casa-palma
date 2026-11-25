@@ -1,0 +1,103 @@
+{
+  "cad_dimensions_file": "data/cad/2026-10-15-dimensions.json",
+  "model_plan_dxf": "model/terrace-plan/Casa_Palma_Terraco_Cotado.dxf",
+  "stacking_translation_m": [
+    11.907,
+    1.245
+  ],
+  "cad_dimension_count": 4,
+  "matched_within_mm": 5.0,
+  "matched_count": 4,
+  "max_abs_delta_mm": 1.0,
+  "dimensions": [
+    {
+      "cad_m": 3.88,
+      "model_m": 3.88,
+      "delta_mm": 0.0,
+      "matched": true,
+      "built_defpoint2": [
+        5.4837,
+        -5.1337
+      ],
+      "built_defpoint3": [
+        1.6037,
+        -5.3392
+      ]
+    },
+    {
+      "cad_m": 2.8,
+      "model_m": 2.8,
+      "delta_mm": 0.0,
+      "matched": true,
+      "built_defpoint2": [
+        5.4837,
+        -7.9337
+      ],
+      "built_defpoint3": [
+        5.4837,
+        -5.1337
+      ]
+    },
+    {
+      "cad_m": 2.795,
+      "model_m": 2.796,
+      "delta_mm": 1.0,
+      "matched": true,
+      "built_defpoint2": [
+        7.9802,
+        -5.1337
+      ],
+      "built_defpoint3": [
+        7.9802,
+        -2.3387
+      ]
+    },
+    {
+      "cad_m": 2.49655,
+      "model_m": 2.497,
+      "delta_mm": 0.45,
+      "matched": true,
+      "built_defpoint2": [
+        7.9802,
+        -5.0985
+      ],
+      "built_defpoint3": [
+        5.4837,
+        -5.3641
+      ]
+    }
+  ],
+  "cad_dimension_extent_built_frame": {
+    "x": [
+      1.6037,
+      7.9802
+    ],
+    "y": [
+      -7.9337,
+      -2.3387
+    ]
+  },
+  "model_slab_outline": {
+    "x": [
+      1.6032,
+      7.9802
+    ],
+    "y": [
+      -7.9338,
+      -2.3384
+    ],
+    "width_m": 6.377,
+    "depth_m": 5.5955
+  },
+  "corner_delta_mm": {
+    "x_min": 0.51,
+    "x_max": 0.01,
+    "y_min": 0.11,
+    "y_max": -0.34
+  },
+  "limits": [
+    "Compara valores de cota e o contorno da laje em planta.",
+    "Não valida alturas, estrutura, drenagem, guardas nem profundidade de plantação.",
+    "Não é levantamento da obra nem certificação de execução."
+  ]
+}

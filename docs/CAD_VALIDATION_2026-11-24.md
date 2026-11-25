@@ -7,6 +7,30 @@ desenho ou o master foram alterados.
 Fonte: `assets/architecture/cad/2026.10.15 - RCC - Medidas Duplex Alterado.dxf`.
 Modelo: `model/blender/Casa_Palma_Master_v34.blend` (sha256 `68bdd9ef…`, o mesmo que gerou a v35).
 
+## Correção de 25-11-2026
+
+A versão original desta nota dizia que as paredes comparadas eram as do modelo construído.
+**Não eram.** `P0_architecture_wall` e `P1_architecture_wall` contêm os objetos `V03_CAD_*`:
+as pegadas CAD importadas na reconstrução v03, com `SOLIDIFY` de altura zero. São referência,
+não arquitetura construída. As paredes que as cenas de render `CP_V08_P0` e `CP_V08_P1` usam
+são `V08_CAD_*`, em `P0_V07_wall` e `P1_V07_wall`, com altura e aberturas boolianas.
+
+A ligação em falta foi feita e as conclusões aguentam, com uma ressalva:
+
+- **Piso 0**: as paredes construídas `V08_CAD_P0_*` são **idênticas em XY** à pegada v03 —
+  desvio máximo 0,00 mm, 100 % dentro de 10 mm. Tudo o que se concluiu para o piso 0,
+  incluindo o corredor, vale para o modelo construído. O corredor foi medido de novo
+  diretamente nas paredes construídas: **1,1100 m**.
+- **Piso 1**: as paredes construídas são a pegada v03 **transladada em (+11,907, +1,245) m**
+  para assentar sobre o piso 0, como num duplex real. A sobreposição é de 0,00 mm de mediana e
+  95,2 % dentro de 10 mm, mas com **diferenças até 110,7 mm** em pontos isolados. Os números da
+  secção 4 para o piso 1 descrevem a pegada de referência, não a parede construída.
+
+As secções seguintes mantêm-se como foram escritas; leia-se «pegada de referência v03» onde
+dizem «paredes do modelo», exceto onde a correção acima diz o contrário.
+
+---
+
 ## 1. Escala: 1 unidade de desenho = 1 metro, medido
 
 O cabeçalho do DXF declara `$INSUNITS=4`, ou seja milímetros. Está **errado**.

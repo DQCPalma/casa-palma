@@ -154,10 +154,10 @@
     {
       "id": "F17",
       "item": "Faixa «Circulação 13.91 m²» do piso 0",
-      "value": "Cerca de 9 × 4,2 m com paredes no CAD e sem arquitetura correspondente no master v34",
+      "value": "Cerca de 9 × 4,2 m com paredes no CAD e sem arquitetura correspondente no master v34. O terraço do piso 1 assenta exatamente sobre esta faixa: 5553 instâncias ali, todas a z ≥ 3 m, nenhuma ao nível do piso 0.",
       "status": "pending_validation",
       "source": "data/cad/2026-10-15-model-validation.json",
-      "validation": "Leitura provável: circulação comum do edifício, fora da Fração L. Se pertencer à fração, falta no modelo. Confirmar antes de entregar"
+      "validation": "Leitura provável: circulação comum do edifício, fora da Fração L. Se pertencer à fração, falta no modelo, incluindo a laje sob o terraço. Confirmar antes de entregar"
     }
   ],
   "pending": [
@@ -878,7 +878,9 @@
       "cad": 1.11001,
       "model": 1.11,
       "delta_mm": 0.01,
-      "status": "verified"
+      "status": "verified",
+      "model_built": 1.11,
+      "measured_on": "V08_CAD_P0_* (paredes construídas)"
     },
     "unmatched_cad_band_p0": {
       "label": "Circulação 13.91 m²",
@@ -899,6 +901,56 @@
       "Compara traçados de parede em planta; não valida espessuras, vãos, soleiras nem pé-direito.",
       "Não é levantamento da obra nem certificação de execução.",
       "Nenhum DXF, DWG ou master foi alterado."
-    ]
+    ],
+    "correction_2026_11_25": "As coleções P*_architecture_wall contêm V03_CAD_*: pegadas CAD importadas na v03, com SOLIDIFY de altura zero, não a arquitetura construída. As cenas de render usam V08_CAD_* em P*_V07_wall. No piso 0 as duas gerações são idênticas em XY (0,00 mm) e o corredor foi remedido nas paredes construídas. No piso 1 a construída é a referência transladada em (+11,907, +1,245) m, com diferenças até 110,7 mm.",
+    "built_walls": {
+      "collections": [
+        "P0_V07_wall",
+        "P1_V07_wall"
+      ],
+      "objects": "V08_CAD_*",
+      "used_by_scenes": [
+        "CP_V08_P0",
+        "CP_V08_P1"
+      ],
+      "P0_vs_reference_max_mm": 0.0,
+      "P1_vs_reference": {
+        "stacking_translation_m": [
+          11.907,
+          1.245
+        ],
+        "median_mm": 0.0,
+        "within_10mm_pct": 95.2,
+        "max_mm": 110.69
+      }
+    }
+  },
+  "terrace_crosscheck_2026_11_25": {
+    "report": "docs/TERRACE_CROSSCHECK_2026-11-25.md",
+    "data": "data/cad/2026-11-25-terrace-crosscheck.json",
+    "script": "scripts/cad/crosscheck_terrace.py",
+    "sources": [
+      "model/terrace-plan/Casa_Palma_Terraco_Cotado.dxf",
+      "data/cad/2026-10-15-dimensions.json"
+    ],
+    "master_sha256": "68bdd9efe25d6c51e7450697f75f97ae3736a689dba3770c709a16b4e7235a95",
+    "stacking_translation_m": [
+      11.907,
+      1.245
+    ],
+    "dimensions_compared": 4,
+    "max_abs_delta_mm": 1.0,
+    "slab_corner_delta_mm": {
+      "x_min": 0.51,
+      "x_max": 0.01,
+      "y_min": 0.11,
+      "y_max": -0.34
+    },
+    "slab_model_m": [
+      6.377,
+      5.5955
+    ],
+    "conclusion": "O contorno do terraço no modelo corresponde ao CAD abaixo de 1 mm. As divergencias de model/terrace-plan/LEIA_ME.md sao da piscina e do bloco, nao da laje.",
+    "status": "verified_against_cad"
   }
 }
