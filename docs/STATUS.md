@@ -1,3 +1,8 @@
+# Estado atual — Landing page de scroll, checkpoint 1 / 25 novembro 2026
+
+[Proposta e decisões](duplex-scroll/PROPOSTA.md) · [Gravação do checkpoint 1](duplex-scroll/checkpoint-1/duplex-checkpoint-1.mp4) · código em `apps/duplex-scroll/`. Direção A escolhida pelo utilizador: os dois pisos na folha, lado a lado, como no DXF. A folha é o master v34 exportado do Blender (paredes V08, mobiliário, luzes), cortado a 1,20 m e visto de topo com lente de 1,6°, com as 35 cotas reais do DXF. Checkpoint 1 feito e gravado: folha, paredes a subir, descida até à porta de entrada (vão de 0,90 m) e hall, onde os materiais varrem o desenho a partir da soleira. Estudo de visualização, não aprovação técnica; texturas CC0 em vez das Poliigon; folhagem ainda excluída; luz em tempo real sem sombras de contacto.
+
+---
 # Estado atual — Cruzamento do terraço / 25 novembro 2026
 
 [Cotas do terraço cruzadas nos dois sentidos](TERRACE_CROSSCHECK_2026-11-25.md). As quatro cotas CAD do terraço e as 85 cotas extraídas do modelo concordam abaixo de 1 mm; o contorno da laje bate nos quatro cantos dentro de 0,51 mm. O contorno do terraço está certo: as divergências de `model/terrace-plan/LEIA_ME.md` são da piscina e do bloco, não da laje.

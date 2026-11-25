@@ -1,0 +1,273 @@
+"""Exportar o master v34 para a landing page apps/duplex-scroll (GLB por piso + metadados).
+
+Executar em background, com a cena de render ativa:
+
+    blender -b model/blender/Casa_Palma_Master_v34.blend -S CP_V08_P0 -noaudio \
+        --python scripts/blender_export_duplex_scroll.py -- apps/duplex-scroll/assets/model [tex_dir]
+
+Não grava o master. Cria objetos temporários só nesta sessão.
+
+O que faz:
+- avalia a cena CP_V08_P0 (que contém V08_P0, V08_P1 e a cobertura), com modificadores;
+- separa por piso pelo centro Z de cada objeto (P0 < 2,50 m);
+- classifica `arch` (paredes V08_CAD_*_W*, lajes, cobertura) e `furn` (o resto);
+- junta por (piso, tipo, material principal) para poucos draw calls;
+- simplifica só os grupos não-arquitetónicos acima do orçamento;
+- exclui folhagem (folhas, flores, caules, ramos), ~10 M triângulos, neste checkpoint;
+- copia a laje do piso 1 para o grupo do piso 0 como teto, porque na direção A o piso 1
+  começa ao lado na folha;
+- NÃO embebe imagens: as texturas Poliigon não são CC0. Guarda a cor média de cada uma.
+
+Saídas: p0.glb, p1.glb, materials.json, lights.json, export-report.json.
+"""
+import bpy
+import json
+import math
+import os
+import sys
+import time
+from collections import defaultdict
+from pathlib import Path
+
+from mathutils import Vector
+
+argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
+OUT = Path(argv[0] if argv else "apps/duplex-scroll/assets/model")
+# Pastas onde procurar texturas em falta (só para medir a cor média). No PC do projeto os
+# caminhos do master já resolvem e não é preciso passar nenhuma.
+TEX_DIRS = argv[1:]
+OUT.mkdir(parents=True, exist_ok=True)
+
+P0_TOP = 2.50
+NONARCH_BUDGET = 1_150_000
+SMALL_BUCKET = 15_000
+MIN_RATIO = 0.03
+VEGETATION = ("olive_leaf", "flower", "stem", "branch", "leaf_", "foliage", "_leaf", "bark")
+
+t0 = time.time()
+scene = bpy.context.scene
+print(f"[export] cena ativa: {scene.name}")
+assert scene.name == "CP_V08_P0", "Correr com -S CP_V08_P0"
+
+# Recuperar caminhos das texturas para poder medir a cor média (não são exportadas).
+for d in TEX_DIRS:
+    try:
+        bpy.ops.file.find_missing_files(directory=d, find_all=False)
+    except Exception as exc:  # pragma: no cover - diagnóstico
+        print("[export] find_missing_files falhou", d, exc)
+
+dg = bpy.context.evaluated_depsgraph_get()
+
+
+def is_vegetation(mats):
+    names = [m.name.lower() for m in mats if m]
+    return bool(names) and all(any(k in n for k in VEGETATION) for n in names)
+
+
+def kind_of(ob):
+    n = ob.name
+    cols = " ".join(c.name for c in ob.users_collection)
+    if n.startswith(("V08_CAD_P0_W", "V08_CAD_P1_W")) or "SLAB" in n.upper() or "ROOF" in cols.upper():
+        return "arch"
+    return "furn"
+
+
+buckets = defaultdict(list)
+skipped_veg = 0
+skipped_tris = 0
+count = 0
+lights = []
+collected = []  # (mesh, floor, kind, primary, tris, ceiling?)
+
+# Fase 1: só ler o depsgraph. Nada é ligado à cena enquanto se itera, para não o invalidar.
+for inst in dg.object_instances:
+    ob = inst.object
+    if ob is None:
+        continue
+    if ob.type == "LIGHT":
+        L = ob.data
+        mw = inst.matrix_world
+        t = mw.translation
+        d = (mw.to_3x3() @ Vector((0, 0, -1))).normalized()
+        rec = {"name": ob.name, "type": L.type, "energy": L.energy, "color": list(L.color),
+               "pos": [round(t.x, 4), round(t.y, 4), round(t.z, 4)],
+               "dir": [round(d.x, 4), round(d.y, 4), round(d.z, 4)]}
+        if L.type == "AREA":
+            rec.update({"shape": L.shape, "size": L.size, "size_y": getattr(L, "size_y", L.size)})
+            rec["right"] = [round(v, 4) for v in (mw.to_3x3() @ Vector((1, 0, 0))).normalized()]
+        if L.type == "SPOT":
+            rec.update({"spot_size": L.spot_size, "spot_blend": L.spot_blend})
+        lights.append(rec)
+        continue
+    if ob.type != "MESH":
+        continue
+    orig = ob.original
+    mats = [s.material for s in orig.material_slots]
+    me_eval = ob.data
+    tris = sum(len(p.vertices) - 2 for p in me_eval.polygons)
+    if tris == 0:
+        continue
+    if is_vegetation(mats):
+        skipped_veg += 1
+        skipped_tris += tris
+        continue
+    mw = inst.matrix_world.copy()
+    zs = [(mw @ Vector(c)).z for c in ob.bound_box]
+    zc = (min(zs) + max(zs)) / 2
+    floor = "P0" if zc < P0_TOP else "P1"
+    kind = kind_of(orig)
+    mesh = bpy.data.meshes.new_from_object(ob, preserve_all_data_layers=False, depsgraph=dg)
+    mesh.transform(mw)
+    # materiais ligados ao objeto não vêm com a malha: repor os efetivos, slot a slot
+    mesh.materials.clear()
+    for m in mats:
+        mesh.materials.append(m)
+    primary = next((m.name for m in mats if m), "none")
+    is_ceiling = floor == "P1" and kind == "arch" and "SLAB" in orig.name.upper() and zc < 3.0
+    collected.append((mesh, floor, kind, primary, tris, is_ceiling))
+    count += 1
+    if count % 1000 == 0:
+        print(f"[export] {count} malhas avaliadas ({time.time()-t0:.0f}s)", flush=True)
+
+print(f"[export] recolhidos {count}; folhagem excluída {skipped_veg} obj / {skipped_tris/1e6:.2f} M tris; "
+      f"{len(lights)} luzes", flush=True)
+
+# Fase 2: criar objetos temporários, já fora da iteração.
+tmp_col = bpy.data.collections.new("CP_EXPORT_TMP")
+scene.collection.children.link(tmp_col)
+for i, (mesh, floor, kind, primary, tris, is_ceiling) in enumerate(collected):
+    new = bpy.data.objects.new(f"cp_{floor}_{kind}_{i}", mesh)
+    tmp_col.objects.link(new)
+    buckets[(floor, kind, primary)].append((new, tris))
+    if is_ceiling:
+        ceil = bpy.data.objects.new(f"cp_P0_ceiling_{i}", mesh.copy())
+        tmp_col.objects.link(ceil)
+        buckets[("P0", "ceiling", primary)].append((ceil, tris))
+
+# Juntar por grupo.
+joined = []
+for key, items in buckets.items():
+    objs = [o for o, _ in items]
+    tris = sum(t for _, t in items)
+    target = objs[0]
+    if len(objs) > 1:
+        with bpy.context.temp_override(active_object=target, object=target,
+                                       selected_objects=objs, selected_editable_objects=objs):
+            bpy.ops.object.join()
+    target.name = f"{key[0]}__{key[1]}__{key[2]}"
+    target["cp_floor"] = key[0]
+    target["cp_kind"] = key[1]
+    target["cp_material"] = key[2]
+    joined.append((key, target, tris))
+print(f"[export] {len(joined)} grupos após junção ({time.time()-t0:.0f}s)")
+
+# Orçamento: simplificar só grupos não-arquitetónicos grandes.
+big = [(k, o, t) for k, o, t in joined if k[1] == "furn" and t > SMALL_BUCKET]
+small_tris = sum(t for k, o, t in joined if not (k[1] == "furn" and t > SMALL_BUCKET) and k[1] != "arch")
+big_tris = sum(t for _, _, t in big)
+ratio_all = min(1.0, max(MIN_RATIO, (NONARCH_BUDGET - small_tris) / max(1, big_tris)))
+report_groups = []
+for key, ob, tris in joined:
+    r = 1.0
+    if key[1] == "furn" and tris > SMALL_BUCKET and ratio_all < 1.0:
+        r = max(MIN_RATIO, ratio_all)
+        mod = ob.modifiers.new("cp_decimate", "DECIMATE")
+        mod.ratio = r
+        mod.use_collapse_triangulate = True
+        with bpy.context.temp_override(active_object=ob, object=ob):
+            bpy.ops.object.modifier_apply(modifier=mod.name)
+    out_tris = sum(len(p.vertices) - 2 for p in ob.data.polygons)
+    report_groups.append({"floor": key[0], "kind": key[1], "material": key[2],
+                          "tris_in": tris, "tris_out": out_tris, "ratio": round(r, 4)})
+print(f"[export] simplificação: rácio {ratio_all:.3f} nos grupos grandes ({time.time()-t0:.0f}s)")
+
+
+# Metadados de materiais.
+def mean_image_color(img):
+    try:
+        c = img.copy()
+        c.scale(4, 4)
+        px = list(c.pixels)
+        bpy.data.images.remove(c)
+        n = len(px) // 4
+        return [round(sum(px[i * 4 + k] for i in range(n)) / n, 4) for k in range(3)]
+    except Exception:
+        return None
+
+
+materials = {}
+for key, ob, _ in joined:
+    for slot in ob.material_slots:
+        m = slot.material
+        if not m or m.name in materials:
+            continue
+        info = {"name": m.name, "base_color": list(m.diffuse_color)[:3], "roughness": 0.5,
+                "metallic": 0.0, "alpha": 1.0, "transmission": 0.0, "emission": 0.0, "images": []}
+        bc = None
+        if m.use_nodes and m.node_tree:
+            bsdf = next((n for n in m.node_tree.nodes if n.type == "BSDF_PRINCIPLED"), None)
+            if bsdf:
+                def val(name, default):
+                    s = bsdf.inputs.get(name)
+                    return s.default_value if s is not None and not s.is_linked else default
+                bc = bsdf.inputs.get("Base Color")
+                if bc is not None and not bc.is_linked:
+                    info["base_color"] = [round(x, 4) for x in list(bc.default_value)[:3]]
+                info["roughness"] = round(float(val("Roughness", 0.5)), 3)
+                info["metallic"] = round(float(val("Metallic", 0.0)), 3)
+                info["alpha"] = round(float(val("Alpha", 1.0)), 3)
+                info["transmission"] = round(float(val("Transmission Weight", 0.0)), 3)
+                es = bsdf.inputs.get("Emission Strength")
+                info["emission"] = round(float(es.default_value), 3) if es is not None else 0.0
+            for n in m.node_tree.nodes:
+                if n.type == "TEX_IMAGE" and n.image:
+                    info["images"].append(os.path.basename(n.image.filepath))
+            # cor média só da imagem que chega de facto à Base Color (pode passar por Mix/Hue)
+            if bc is not None and bc.is_linked:
+                stack, seen = [bc.links[0].from_node], set()
+                while stack:
+                    node = stack.pop()
+                    if node.name in seen:
+                        continue
+                    seen.add(node.name)
+                    if node.type == "TEX_IMAGE" and node.image:
+                        info["image_mean"] = mean_image_color(node.image)
+                        info["base_image"] = os.path.basename(node.image.filepath)
+                        break
+                    for sock in node.inputs:
+                        for link in sock.links:
+                            stack.append(link.from_node)
+        materials[m.name] = info
+
+# As luzes do modelo foram lidas na fase 1 (as AREA não passam em glTF; recriam-se em three.js).
+
+# Exportar um GLB por piso.
+for floor in ("P0", "P1"):
+    for o in bpy.context.view_layer.objects:
+        o.select_set(False)
+    objs = [o for k, o, _ in joined if k[0] == floor]
+    for o in objs:
+        o.select_set(True)
+    bpy.context.view_layer.objects.active = objs[0]
+    path = OUT / f"{floor.lower()}.glb"
+    bpy.ops.export_scene.gltf(
+        filepath=str(path), export_format="GLB", use_selection=True, export_apply=True,
+        export_yup=True, export_materials="EXPORT", export_image_format="NONE",
+        export_draco_mesh_compression_enable=True, export_draco_mesh_compression_level=6,
+        export_extras=True, export_lights=False, export_cameras=False,
+        export_normals=True, export_texcoords=True, export_tangents=False,
+    )
+    print(f"[export] {path} {path.stat().st_size/1e6:.1f} MB ({time.time()-t0:.0f}s)")
+
+(OUT / "materials.json").write_text(json.dumps(materials, indent=1, ensure_ascii=False), encoding="utf-8")
+(OUT / "lights.json").write_text(json.dumps(lights, indent=1), encoding="utf-8")
+report = {
+    "source_blend": bpy.data.filepath, "scene": scene.name, "objects_collected": count,
+    "vegetation_skipped": {"objects": skipped_veg, "tris": skipped_tris},
+    "decimate_ratio_big_groups": round(ratio_all, 4),
+    "tris_total_out": sum(g["tris_out"] for g in report_groups),
+    "groups": sorted(report_groups, key=lambda g: -g["tris_out"]),
+    "seconds": round(time.time() - t0, 1),
+}
+(OUT / "export-report.json").write_text(json.dumps(report, indent=1, ensure_ascii=False), encoding="utf-8")
+print(f"[export] FIM: {report['tris_total_out']/1e6:.2f} M tris em {report['seconds']} s")

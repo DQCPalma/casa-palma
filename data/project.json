@@ -952,5 +952,32 @@
     ],
     "conclusion": "O contorno do terraço no modelo corresponde ao CAD abaixo de 1 mm. As divergencias de model/terrace-plan/LEIA_ME.md sao da piscina e do bloco, nao da laje.",
     "status": "verified_against_cad"
+  },
+  "duplex_scroll_2026_11_25": {
+    "app": "apps/duplex-scroll",
+    "proposal": "docs/duplex-scroll/PROPOSTA.md",
+    "direction": "A — folha do arquiteto, pisos lado a lado como no DXF",
+    "p1_order": [
+      "sala",
+      "cozinha",
+      "escritório",
+      "terraço"
+    ],
+    "checkpoint": 1,
+    "checkpoint_scope": "folha, paredes a subir, entrada pela porta (vão 0,90 m) e hall",
+    "recording": "docs/duplex-scroll/checkpoint-1/duplex-checkpoint-1.mp4",
+    "recording_sha256": "3B1243B1FF3833A0397522E6FDB6154112A35DEBD5447F9B07A9D1653A668ED1",
+    "source_blend": "model/blender/Casa_Palma_Master_v34.blend (cena CP_V08_P0)",
+    "export_script": "scripts/blender_export_duplex_scroll.py",
+    "plan_script": "scripts/cad/duplex_scroll_plan.py",
+    "tris_exported": 1172913,
+    "textures": "CC0 Poly Haven; Poliigon do master não exportadas",
+    "status": "visual_study_awaiting_user_review",
+    "limits": [
+      "Estudo de visualização; não é aprovação técnica nem execução.",
+      "Folhagem excluída e mobiliário simplificado neste checkpoint.",
+      "Luz em tempo real sem sombras de contacto; decisão de realismo pendente.",
+      "Página privada; não publicar sem decisão expressa."
+    ]
   }
 }

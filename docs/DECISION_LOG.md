@@ -425,3 +425,20 @@ Criada planta_terraco_todas_medidas.png (6600 × 5500 px) e SVG, a partir da ext
 | Faixa «Circulação 13.91 m²» | O terraço do piso 1 assenta exatamente sobre ela. Varridas 12 679 instâncias: 5553 na faixa, **todas a z ≥ 3 m**, zero abaixo de z = 2,60 m | **Pendente reforçado.** O terraço está modelado sobre um espaço que o modelo não tem |
 | Ficheiros | Nenhum DXF, DWG ou master alterado | Ver `docs/TERRACE_CROSSCHECK_2026-11-25.md` |
 
+
+## 2026-11-25 — Landing page de scroll: direção e checkpoint 1
+
+| Tema | Decisão / fundamento | Estado |
+|---|---|---|
+| Direção | **A — a folha do arquiteto**: os dois pisos lado a lado na folha, como no DXF; o piso 1 assenta sobre o piso 0 ao subir a escada, pela translação de registo do modelo (+11,907 / +1,245 / +2,80 m) | Escolha do utilizador. O registo P1/P0 continua hipótese de estudo |
+| Ordem do piso 1 | Sala → cozinha → escritório → terraço | Escolha do utilizador; a alternativa em linha ficou registada em `docs/duplex-scroll/PROPOSTA.md` |
+| Legenda da folha | Carimbo A2 · 1:50 com projeto, fração, desenho, plano de corte a 1,20 m, escala e «estudo, não para execução» | Escolha do agente, por delegação do utilizador |
+| Fonte da geometria | Master v34, cena `CP_V08_P0` (coleções V08_P0, V08_P1, cobertura), exportado por `scripts/blender_export_duplex_scroll.py` sem gravar o master | 4893 malhas → 120 grupos; 1,17 M triângulos; GLB por piso, 2,3 + 4,8 MB |
+| Simplificação | Mobiliário acima de 15 k triângulos reduzido para 26,7 %; arquitetura intacta; folhagem excluída (7786 objetos, 10,9 M triângulos) | Necessário para o browser; folhagem volta num checkpoint seguinte |
+| Texturas | As Poliigon do master não são CC0: substituídas por scans CC0 do Poly Haven em projeção triplanar; tecidos com cor por material, tirada das renders v35 | Aparência próxima, não idêntica, à v35 |
+| Cotas da folha | As 35 cotas DIMENSION reais do DXF, com a linha de cota onde o arquiteto a pôs | Sem áreas, para não mostrar valores derivados como certificados |
+| Exterior da porta | A faixa «Circulação 13.91 m²» não existe no modelo e não foi inventada: a câmara pousa na soleira sobre o papel | Coerente com o pendente F17 |
+| Checkpoint 1 | Folha → paredes a subir (corte 1,20 → 2,40 m) → descida em dolly-zoom até à porta (vão de 0,90 m) → hall, com varrimento de materiais a partir da soleira. Gravado: `docs/duplex-scroll/checkpoint-1/duplex-checkpoint-1.mp4`, 585 frames, 1920 × 1080, 30 fps, sha256 `3B1243B1…8ED1` | **Feito; aguarda revisão do utilizador antes de avançar** |
+| Limites | Luz em tempo real (sem sombras de contacto nem luz de Cycles cozida); escada e lanço seguem as hipóteses do modelo | Decisão de realismo pendente, prevista para depois deste checkpoint |
+| Privacidade | Página só no repositório privado e em servidor local; sem GitHub Pages | Mantém-se |
+

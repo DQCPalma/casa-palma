@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Casa Palma — Duplex</title>
+  <link rel="stylesheet" href="vendor/lenis/lenis.css">
+  <link rel="stylesheet" href="styles.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./vendor/three/three.module.js",
+        "three/addons/": "./vendor/three/addons/",
+        "lenis": "./vendor/lenis/lenis.mjs"
+      }
+    }
+  </script>
+  <script src="vendor/gsap/gsap.min.js"></script>
+  <script src="vendor/gsap/ScrollTrigger.min.js"></script>
+</head>
+<body>
+  <canvas id="gl" aria-label="Planta e modelo 3D do duplex"></canvas>
+  <svg id="sheet" aria-hidden="true"></svg>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="brand">
+    <span class="brand__name">Casa Palma</span>
+    <span class="brand__sub">Duplex · Fração L</span>
+  </header>
+
+  <div class="hint" id="hint">Role para entrar</div>
+  <div class="caption" id="caption" aria-live="polite"></div>
+
+  <div class="loader" id="loader">
+    <div class="loader__line"><span id="loader-bar"></span></div>
+    <p id="loader-text">A preparar a folha…</p>
+  </div>
+
+  <main id="scroll" class="scroll"></main>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

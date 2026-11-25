@@ -1,0 +1,40 @@
+{
+ "laminate_floor_02": {
+  "name": "Laminate Floor 02",
+  "authors": [
+   "Dario Barresi",
+   "Charlotte Baglioni"
+  ],
+  "license": "CC0",
+  "url": "https://polyhaven.com/a/laminate_floor_02",
+  "res": "2k"
+ },
+ "oak_veneer_01": {
+  "name": "Oak Veneer 01",
+  "authors": [
+   "Jenelle van Heerden"
+  ],
+  "license": "CC0",
+  "url": "https://polyhaven.com/a/oak_veneer_01",
+  "res": "2k"
+ },
+ "painted_plaster_wall": {
+  "name": "Painted Plaster Wall",
+  "authors": [
+   "Amal Kumar"
+  ],
+  "license": "CC0",
+  "url": "https://polyhaven.com/a/painted_plaster_wall",
+  "res": "2k"
+ },
+ "brushed_concrete": {
+  "name": "Brushed Concrete ",
+  "authors": [
+   "Dario Barresi",
+   "Dimitrios Savva"
+  ],
+  "license": "CC0",
+  "url": "https://polyhaven.com/a/brushed_concrete",
+  "res": "1k"
+ }
+}

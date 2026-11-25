@@ -1,0 +1,1286 @@
+{
+ "V08_V05_A_Estuque_pintado": {
+  "name": "V08_V05_A_Estuque_pintado",
+  "base_color": [
+   0.79,
+   0.77,
+   0.71
+  ],
+  "roughness": 0.8,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V08_V05_A_MDF_hidrofugo_lacado": {
+  "name": "V08_V05_A_MDF_hidrofugo_lacado",
+  "base_color": [
+   0.72,
+   0.69,
+   0.61
+  ],
+  "roughness": 0.27,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V08_V05_A_Riga_estratificada": {
+  "name": "V08_V05_A_Riga_estratificada",
+  "base_color": [
+   0.800000011920929,
+   0.800000011920929,
+   0.800000011920929
+  ],
+  "roughness": 0.4,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V08_WEB_wood_fdb0a40b": {
+  "name": "V08_WEB_wood_fdb0a40b",
+  "base_color": [
+   0.5583403706550598,
+   0.37123769521713257,
+   0.18782077729701996
+  ],
+  "roughness": 0.65,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": [
+   "texture-0.png"
+  ],
+  "image_mean": [
+   0.6441,
+   0.5059,
+   0.3556
+  ],
+  "base_image": "texture-0.png"
+ },
+ "V08_WEB_ivory_c4700921": {
+  "name": "V08_WEB_ivory_c4700921",
+  "base_color": [
+   0.8714,
+   0.8148,
+   0.7084
+  ],
+  "roughness": 0.9,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V08_WEB_stone_45005c74": {
+  "name": "V08_WEB_stone_45005c74",
+  "base_color": [
+   0.7304607629776001,
+   0.637596845626831,
+   0.4910208582878113
+  ],
+  "roughness": 0.65,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": [
+   "texture-2.png"
+  ],
+  "image_mean": [
+   0.8471,
+   0.7882,
+   0.6824
+  ],
+  "base_image": "texture-2.png"
+ },
+ "V08_WEB_dark_90e2329d": {
+  "name": "V08_WEB_dark_90e2329d",
+  "base_color": [
+   0.0343,
+   0.0437,
+   0.0369
+  ],
+  "roughness": 0.75,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V08_WEB_chrome_27fd151c": {
+  "name": "V08_WEB_chrome_27fd151c",
+  "base_color": [
+   0.3864,
+   0.4179,
+   0.3916
+  ],
+  "roughness": 0.2,
+  "metallic": 0.8,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V08_A_sanitary_porcelain": {
+  "name": "V08_A_sanitary_porcelain",
+  "base_color": [
+   0.86,
+   0.86,
+   0.82
+  ],
+  "roughness": 0.18,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V08_A_chrome_fittings": {
+  "name": "V08_A_chrome_fittings",
+  "base_color": [
+   0.7,
+   0.72,
+   0.74
+  ],
+  "roughness": 0.15,
+  "metallic": 1.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V08_WEB_glass_16d054e7": {
+  "name": "V08_WEB_glass_16d054e7",
+  "base_color": [
+   0.5711,
+   0.7529,
+   0.7305
+  ],
+  "roughness": 0.12,
+  "metallic": 0.05,
+  "alpha": 0.2,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V08_V04_ivory": {
+  "name": "V08_V04_ivory",
+  "base_color": [
+   0.78,
+   0.75,
+   0.68
+  ],
+  "roughness": 0.65,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V08_V05_A_Aluminio_antracite": {
+  "name": "V08_V05_A_Aluminio_antracite",
+  "base_color": [
+   0.025,
+   0.03,
+   0.035
+  ],
+  "roughness": 0.3,
+  "metallic": 0.75,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V08_V05_A_Vidro_duplo": {
+  "name": "V08_V05_A_Vidro_duplo",
+  "base_color": [
+   0.98,
+   0.99,
+   1.0
+  ],
+  "roughness": 0.025,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 1.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V08_V04_sill_stone": {
+  "name": "V08_V04_sill_stone",
+  "base_color": [
+   0.58,
+   0.53,
+   0.44
+  ],
+  "roughness": 0.65,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "Poliigon_BoucleFabricBubbly_7827_4K": {
+  "name": "Poliigon_BoucleFabricBubbly_7827_4K",
+  "base_color": [
+   0.800000011920929,
+   0.800000011920929,
+   0.800000011920929
+  ],
+  "roughness": 0.5,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": [
+   "Poliigon_BoucleFabricBubbly_7827_AmbientOcclusion.jpg",
+   "Poliigon_BoucleFabricBubbly_7827_BaseColor.jpg",
+   "Poliigon_BoucleFabricBubbly_7827_Displacement.tiff",
+   "Poliigon_BoucleFabricBubbly_7827_Metallic.jpg",
+   "Poliigon_BoucleFabricBubbly_7827_Normal.png",
+   "Poliigon_BoucleFabricBubbly_7827_Roughness.jpg"
+  ],
+  "image_mean": [
+   0.9569,
+   0.9569,
+   0.9569
+  ],
+  "base_image": "Poliigon_BoucleFabricBubbly_7827_AmbientOcclusion.jpg"
+ },
+ "V17_ivory_cotton": {
+  "name": "V17_ivory_cotton",
+  "base_color": [
+   0.74,
+   0.69,
+   0.59
+  ],
+  "roughness": 0.82,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V17_Poliigon_chenille_taupe": {
+  "name": "V17_Poliigon_chenille_taupe",
+  "base_color": [
+   0.800000011920929,
+   0.800000011920929,
+   0.800000011920929
+  ],
+  "roughness": 0.5,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": [
+   "FabricPlainGreyChenille019_COL_4K.png",
+   "FabricPlainGreyChenille019_DISP_4K.png",
+   "FabricPlainGreyChenille019_GLOSS_4K.png",
+   "FabricPlainGreyChenille019_NRM_4K.png",
+   "FabricPlainGreyChenille019_REFL_4K.png"
+  ],
+  "image_mean": [
+   0.5569,
+   0.5591,
+   0.5453
+  ],
+  "base_image": "FabricPlainGreyChenille019_COL_4K.png"
+ },
+ "Poliigon_WoodVeneerOak_7760_4K": {
+  "name": "Poliigon_WoodVeneerOak_7760_4K",
+  "base_color": [
+   0.800000011920929,
+   0.800000011920929,
+   0.800000011920929
+  ],
+  "roughness": 0.5,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": [
+   "Poliigon_WoodVeneerOak_7760_AmbientOcclusion.jpg",
+   "Poliigon_WoodVeneerOak_7760_BaseColor.jpg",
+   "Poliigon_WoodVeneerOak_7760_Displacement.tiff",
+   "Poliigon_WoodVeneerOak_7760_Metallic.jpg",
+   "Poliigon_WoodVeneerOak_7760_Normal.png",
+   "Poliigon_WoodVeneerOak_7760_Roughness.jpg"
+  ],
+  "image_mean": [
+   0.9882,
+   0.9882,
+   0.9882
+  ],
+  "base_image": "Poliigon_WoodVeneerOak_7760_AmbientOcclusion.jpg"
+ },
+ "V18_warm_paper": {
+  "name": "V18_warm_paper",
+  "base_color": [
+   0.72,
+   0.62,
+   0.43
+  ],
+  "roughness": 0.86,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V18_dark_thread": {
+  "name": "V18_dark_thread",
+  "base_color": [
+   0.035,
+   0.025,
+   0.015
+  ],
+  "roughness": 0.7,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V18_natural_rattan": {
+  "name": "V18_natural_rattan",
+  "base_color": [
+   0.43,
+   0.28,
+   0.12
+  ],
+  "roughness": 0.8,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V27_cotton_cream": {
+  "name": "V27_cotton_cream",
+  "base_color": [
+   0.800000011920929,
+   0.800000011920929,
+   0.800000011920929
+  ],
+  "roughness": 0.5,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": [
+   "FabricPlainGreyChenille019_COL_4K.png",
+   "FabricPlainGreyChenille019_DISP_4K.png",
+   "FabricPlainGreyChenille019_GLOSS_4K.png",
+   "FabricPlainGreyChenille019_NRM_4K.png",
+   "FabricPlainGreyChenille019_REFL_4K.png"
+  ],
+  "image_mean": [
+   0.5569,
+   0.5591,
+   0.5453
+  ],
+  "base_image": "FabricPlainGreyChenille019_COL_4K.png"
+ },
+ "V27_woven_fibre": {
+  "name": "V27_woven_fibre",
+  "base_color": [
+   0.36,
+   0.23,
+   0.11
+  ],
+  "roughness": 0.8,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V08_A_mirror": {
+  "name": "V08_A_mirror",
+  "base_color": [
+   0.95,
+   0.95,
+   0.95
+  ],
+  "roughness": 0.025,
+  "metallic": 1.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V27_warm_ceramic": {
+  "name": "V27_warm_ceramic",
+  "base_color": [
+   0.54,
+   0.44,
+   0.31
+  ],
+  "roughness": 0.38,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V27_shower_glass": {
+  "name": "V27_shower_glass",
+  "base_color": [
+   0.95,
+   0.98,
+   1.0
+  ],
+  "roughness": 0.025,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 1.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V08_V05_A_Pedra_sinterizada_tipo_Neolith": {
+  "name": "V08_V05_A_Pedra_sinterizada_tipo_Neolith",
+  "base_color": [
+   0.800000011920929,
+   0.800000011920929,
+   0.800000011920929
+  ],
+  "roughness": 0.3,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V27_sintered_stone_visual_sand": {
+  "name": "V27_sintered_stone_visual_sand",
+  "base_color": [
+   0.800000011920929,
+   0.800000011920929,
+   0.800000011920929
+  ],
+  "roughness": 0.47,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V21_outdoor_cream_chenille": {
+  "name": "V21_outdoor_cream_chenille",
+  "base_color": [
+   0.800000011920929,
+   0.800000011920929,
+   0.800000011920929
+  ],
+  "roughness": 0.5,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": [
+   "FabricPlainGreyChenille019_COL_4K.png",
+   "FabricPlainGreyChenille019_DISP_4K.png",
+   "FabricPlainGreyChenille019_GLOSS_4K.png",
+   "FabricPlainGreyChenille019_NRM_4K.png",
+   "FabricPlainGreyChenille019_REFL_4K.png"
+  ],
+  "image_mean": [
+   0.5569,
+   0.5591,
+   0.5453
+  ],
+  "base_image": "FabricPlainGreyChenille019_COL_4K.png"
+ },
+ "V29_warm_LED": {
+  "name": "V29_warm_LED",
+  "base_color": [
+   1.0,
+   0.75,
+   0.43
+  ],
+  "roughness": 0.4,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 3.0,
+  "images": []
+ },
+ "V29_TV_glass": {
+  "name": "V29_TV_glass",
+  "base_color": [
+   0.008,
+   0.009,
+   0.011
+  ],
+  "roughness": 0.12,
+  "metallic": 0.25,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V30_muted_caramel_textile": {
+  "name": "V30_muted_caramel_textile",
+  "base_color": [
+   0.4,
+   0.245,
+   0.155
+  ],
+  "roughness": 0.5,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": [
+   "FabricPlainGreyChenille019_COL_4K.png",
+   "FabricPlainGreyChenille019_DISP_4K.png",
+   "FabricPlainGreyChenille019_GLOSS_4K.png",
+   "FabricPlainGreyChenille019_NRM_4K.png",
+   "FabricPlainGreyChenille019_REFL_4K.png"
+  ]
+ },
+ "V30_opal_globe": {
+  "name": "V30_opal_globe",
+  "base_color": [
+   1.0,
+   0.85,
+   0.65
+  ],
+  "roughness": 0.4,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 2.0,
+  "images": []
+ },
+ "V30_opal_globe.001": {
+  "name": "V30_opal_globe.001",
+  "base_color": [
+   1.0,
+   0.85,
+   0.65
+  ],
+  "roughness": 0.4,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 2.0,
+  "images": []
+ },
+ "V30_brushed_brass": {
+  "name": "V30_brushed_brass",
+  "base_color": [
+   0.34,
+   0.23,
+   0.11
+  ],
+  "roughness": 0.3,
+  "metallic": 0.72,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V31_black_handles": {
+  "name": "V31_black_handles",
+  "base_color": [
+   0.012,
+   0.012,
+   0.012
+  ],
+  "roughness": 0.35,
+  "metallic": 0.3,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V33_satin_black": {
+  "name": "V33_satin_black",
+  "base_color": [
+   0.015,
+   0.017,
+   0.018
+  ],
+  "roughness": 0.28,
+  "metallic": 0.65,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V22_greige_limestone": {
+  "name": "V22_greige_limestone",
+  "base_color": [
+   0.800000011920929,
+   0.800000011920929,
+   0.800000011920929
+  ],
+  "roughness": 0.73,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V19_black_metal": {
+  "name": "V19_black_metal",
+  "base_color": [
+   0.015,
+   0.018,
+   0.017
+  ],
+  "roughness": 0.3,
+  "metallic": 0.7,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V19_warm_ceramic": {
+  "name": "V19_warm_ceramic",
+  "base_color": [
+   0.4,
+   0.31,
+   0.19
+  ],
+  "roughness": 0.42,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V34_soil": {
+  "name": "V34_soil",
+  "base_color": [
+   0.035,
+   0.025,
+   0.015
+  ],
+  "roughness": 0.95,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V08_V05_A_Gesso_cartonado": {
+  "name": "V08_V05_A_Gesso_cartonado",
+  "base_color": [
+   0.83,
+   0.81,
+   0.76
+  ],
+  "roughness": 0.85,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V08_V05_C_Linho_areia": {
+  "name": "V08_V05_C_Linho_areia",
+  "base_color": [
+   0.800000011920929,
+   0.800000011920929,
+   0.800000011920929
+  ],
+  "roughness": 0.8,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V08_PILOT_limestone": {
+  "name": "V08_PILOT_limestone",
+  "base_color": [
+   0.800000011920929,
+   0.800000011920929,
+   0.800000011920929
+  ],
+  "roughness": 0.42,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V08_amber_glaze": {
+  "name": "V08_amber_glaze",
+  "base_color": [
+   0.15,
+   0.065,
+   0.026
+  ],
+  "roughness": 0.18,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V08_woven_lampshade": {
+  "name": "V08_woven_lampshade",
+  "base_color": [
+   0.72,
+   0.66,
+   0.53
+  ],
+  "roughness": 0.85,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V08_C_taupe_textile": {
+  "name": "V08_C_taupe_textile",
+  "base_color": [
+   0.3,
+   0.23,
+   0.17
+  ],
+  "roughness": 0.8,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V08_sheer_linen": {
+  "name": "V08_sheer_linen",
+  "base_color": [
+   0.8,
+   0.77,
+   0.68
+  ],
+  "roughness": 0.9,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V08_V05_A_Riga_deck": {
+  "name": "V08_V05_A_Riga_deck",
+  "base_color": [
+   0.800000011920929,
+   0.800000011920929,
+   0.800000011920929
+  ],
+  "roughness": 0.56,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V08_PILOT_oak": {
+  "name": "V08_PILOT_oak",
+  "base_color": [
+   0.800000011920929,
+   0.800000011920929,
+   0.800000011920929
+  ],
+  "roughness": 0.36,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V08_WEB_custom_8cb51cf0": {
+  "name": "V08_WEB_custom_8cb51cf0",
+  "base_color": [
+   0.0091,
+   0.0222,
+   0.0203
+  ],
+  "roughness": 0.3,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V08_V05_C_Black_equipment": {
+  "name": "V08_V05_C_Black_equipment",
+  "base_color": [
+   0.012,
+   0.015,
+   0.018
+  ],
+  "roughness": 0.28,
+  "metallic": 0.5,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V08_PILOT_linen": {
+  "name": "V08_PILOT_linen",
+  "base_color": [
+   0.800000011920929,
+   0.800000011920929,
+   0.800000011920929
+  ],
+  "roughness": 0.8,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V22_lantern_glass": {
+  "name": "V22_lantern_glass",
+  "base_color": [
+   0.95,
+   0.97,
+   1.0
+  ],
+  "roughness": 0.025,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 1.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V22_candle_wax": {
+  "name": "V22_candle_wax",
+  "base_color": [
+   0.8,
+   0.69,
+   0.48
+  ],
+  "roughness": 0.65,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V21_LED2700K": {
+  "name": "V21_LED2700K",
+  "base_color": [
+   1.0,
+   0.62,
+   0.25
+  ],
+  "roughness": 0.4,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 5.0,
+  "images": []
+ },
+ "V26_olive_bronze": {
+  "name": "V26_olive_bronze",
+  "base_color": [
+   0.16,
+   0.17,
+   0.085
+  ],
+  "roughness": 0.3,
+  "metallic": 0.65,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V26_sand_chenille": {
+  "name": "V26_sand_chenille",
+  "base_color": [
+   0.800000011920929,
+   0.800000011920929,
+   0.800000011920929
+  ],
+  "roughness": 0.5,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": [
+   "FabricPlainGreyChenille019_COL_4K.png",
+   "FabricPlainGreyChenille019_DISP_4K.png",
+   "FabricPlainGreyChenille019_GLOSS_4K.png",
+   "FabricPlainGreyChenille019_NRM_4K.png",
+   "FabricPlainGreyChenille019_REFL_4K.png"
+  ],
+  "image_mean": [
+   0.5569,
+   0.5591,
+   0.5453
+  ],
+  "base_image": "FabricPlainGreyChenille019_COL_4K.png"
+ },
+ "V26_sage_chenille": {
+  "name": "V26_sage_chenille",
+  "base_color": [
+   0.800000011920929,
+   0.800000011920929,
+   0.800000011920929
+  ],
+  "roughness": 0.5,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": [
+   "FabricPlainGreyChenille019_COL_4K.png",
+   "FabricPlainGreyChenille019_DISP_4K.png",
+   "FabricPlainGreyChenille019_GLOSS_4K.png",
+   "FabricPlainGreyChenille019_NRM_4K.png",
+   "FabricPlainGreyChenille019_REFL_4K.png"
+  ],
+  "image_mean": [
+   0.5569,
+   0.5591,
+   0.5453
+  ],
+  "base_image": "FabricPlainGreyChenille019_COL_4K.png"
+ },
+ "V08_V05_B_Porcelanico_limestone_areia": {
+  "name": "V08_V05_B_Porcelanico_limestone_areia",
+  "base_color": [
+   0.800000011920929,
+   0.800000011920929,
+   0.800000011920929
+  ],
+  "roughness": 0.48,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V08_pool_water_clear": {
+  "name": "V08_pool_water_clear",
+  "base_color": [
+   0.94,
+   0.99,
+   1.0
+  ],
+  "roughness": 0.035,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 1.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V08_pool_water_interfaces": {
+  "name": "V08_pool_water_interfaces",
+  "base_color": [
+   0.91,
+   0.98,
+   0.98
+  ],
+  "roughness": 0.035,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 1.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V08_pool_clear_panel": {
+  "name": "V08_pool_clear_panel",
+  "base_color": [
+   0.98,
+   0.99,
+   1.0
+  ],
+  "roughness": 0.035,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 1.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V08_pool_brushed_bronze": {
+  "name": "V08_pool_brushed_bronze",
+  "base_color": [
+   0.18,
+   0.14,
+   0.09
+  ],
+  "roughness": 0.28,
+  "metallic": 0.85,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V09_skimmer_shadow": {
+  "name": "V09_skimmer_shadow",
+  "base_color": [
+   0.025,
+   0.028,
+   0.025
+  ],
+  "roughness": 0.5,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V08_C_sage_textile": {
+  "name": "V08_C_sage_textile",
+  "base_color": [
+   0.24,
+   0.3,
+   0.2
+  ],
+  "roughness": 0.8,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V09_soil": {
+  "name": "V09_soil",
+  "base_color": [
+   0.035,
+   0.025,
+   0.013
+  ],
+  "roughness": 0.95,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V19_decorative_limestone": {
+  "name": "V19_decorative_limestone",
+  "base_color": [
+   0.52,
+   0.43,
+   0.31
+  ],
+  "roughness": 0.48,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V19_bronze_bowl": {
+  "name": "V19_bronze_bowl",
+  "base_color": [
+   0.1,
+   0.065,
+   0.027
+  ],
+  "roughness": 0.32,
+  "metallic": 0.65,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V19_warm_LED": {
+  "name": "V19_warm_LED",
+  "base_color": [
+   1.0,
+   0.76,
+   0.42
+  ],
+  "roughness": 0.4,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 4.0,
+  "images": []
+ },
+ "V19_pear_skin": {
+  "name": "V19_pear_skin",
+  "base_color": [
+   0.32,
+   0.35,
+   0.045
+  ],
+  "roughness": 0.46,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V20_ceiling_white": {
+  "name": "V20_ceiling_white",
+  "base_color": [
+   0.82,
+   0.82,
+   0.82
+  ],
+  "roughness": 0.85,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V20_kitchen_stone_floor": {
+  "name": "V20_kitchen_stone_floor",
+  "base_color": [
+   0.800000011920929,
+   0.800000011920929,
+   0.800000011920929
+  ],
+  "roughness": 0.3,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V21_grill_enamel": {
+  "name": "V21_grill_enamel",
+  "base_color": [
+   0.025,
+   0.028,
+   0.027
+  ],
+  "roughness": 0.22,
+  "metallic": 0.7,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V21_brushed_steel": {
+  "name": "V21_brushed_steel",
+  "base_color": [
+   0.31,
+   0.33,
+   0.34
+  ],
+  "roughness": 0.23,
+  "metallic": 0.85,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V21_fridge_glass": {
+  "name": "V21_fridge_glass",
+  "base_color": [
+   0.8,
+   0.9,
+   0.9
+  ],
+  "roughness": 0.08,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.95,
+  "emission": 0.0,
+  "images": []
+ },
+ "V32_clear_guard": {
+  "name": "V32_clear_guard",
+  "base_color": [
+   0.96,
+   0.985,
+   1.0
+  ],
+  "roughness": 0.025,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 1.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V32_brushed_base": {
+  "name": "V32_brushed_base",
+  "base_color": [
+   0.12,
+   0.13,
+   0.12
+  ],
+  "roughness": 0.3,
+  "metallic": 0.8,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V08_V05_B_Guarda_vidro_estudo": {
+  "name": "V08_V05_B_Guarda_vidro_estudo",
+  "base_color": [
+   0.98,
+   0.99,
+   1.0
+  ],
+  "roughness": 0.025,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 1.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V08_porcelain_tableware": {
+  "name": "V08_porcelain_tableware",
+  "base_color": [
+   0.7,
+   0.67,
+   0.59
+  ],
+  "roughness": 0.24,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V08_table_glass": {
+  "name": "V08_table_glass",
+  "base_color": [
+   0.98,
+   0.98,
+   0.98
+  ],
+  "roughness": 0.06,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 1.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V08_C_walnut_furniture": {
+  "name": "V08_C_walnut_furniture",
+  "base_color": [
+   0.800000011920929,
+   0.800000011920929,
+   0.800000011920929
+  ],
+  "roughness": 0.36,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ },
+ "V08_clay": {
+  "name": "V08_clay",
+  "base_color": [
+   0.29,
+   0.18,
+   0.115
+  ],
+  "roughness": 0.65,
+  "metallic": 0.0,
+  "alpha": 1.0,
+  "transmission": 0.0,
+  "emission": 0.0,
+  "images": []
+ }
+}
