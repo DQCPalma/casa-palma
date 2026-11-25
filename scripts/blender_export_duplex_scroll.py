@@ -9,11 +9,13 @@ Não grava o master. Cria objetos temporários só nesta sessão.
 
 O que faz:
 - avalia a cena CP_V08_P0 (que contém V08_P0, V08_P1 e a cobertura), com modificadores;
-- separa por piso pelo centro Z de cada objeto (P0 < 2,50 m);
-- classifica `arch` (paredes V08_CAD_*_W*, lajes, cobertura) e `furn` (o resto);
+- separa por piso pelo nome quando o master o diz (`_P0_`/`_P1_`, p.ex. os degraus de topo
+  da escada do piso 0), senão pelo centro Z de cada objeto (P0 < 2,50 m);
+- classifica `arch` (paredes V08_CAD_*_W*, lajes, cobertura), `veg` (folhagem) e `furn`;
 - junta por (piso, tipo, material principal) para poucos draw calls;
-- simplifica só os grupos não-arquitetónicos acima do orçamento;
-- exclui folhagem (folhas, flores, caules, ramos), ~10 M triângulos, neste checkpoint;
+- simplifica o mobiliário acima de 15 k triângulos até ~1,15 M no total;
+- folhagem (~10,9 M triângulos): mantém 40 % dos ramos, escolhidos por hash do nome
+  (determinístico), e simplifica-os até ~1 M triângulos;
 - copia a laje do piso 1 para o grupo do piso 0 como teto, porque na direção A o piso 1
   começa ao lado na folha;
 - NÃO embebe imagens: as texturas Poliigon não são CC0. Guarda a cor média de cada uma.
@@ -43,6 +45,17 @@ NONARCH_BUDGET = 1_150_000
 SMALL_BUCKET = 15_000
 MIN_RATIO = 0.03
 VEGETATION = ("olive_leaf", "flower", "stem", "branch", "leaf_", "foliage", "_leaf", "bark")
+# Vegetação: ~10,9 M triângulos no master. Mantém-se uma fração determinística dos ramos
+# (por nome) e simplifica-se o resto até ao orçamento próprio.
+VEG_KEEP = 0.40
+VEG_BUDGET = 1_000_000
+
+
+def keep_vegetation(name, index):
+    h = 2166136261
+    for ch in f"{name}#{index}":
+        h = ((h ^ ord(ch)) * 16777619) & 0xFFFFFFFF
+    return (h % 1000) / 1000.0 < VEG_KEEP
 
 t0 = time.time()
 scene = bpy.context.scene
@@ -107,15 +120,23 @@ for inst in dg.object_instances:
     tris = sum(len(p.vertices) - 2 for p in me_eval.polygons)
     if tris == 0:
         continue
-    if is_vegetation(mats):
+    veg = is_vegetation(mats)
+    if veg and not keep_vegetation(orig.name, count + skipped_veg):
         skipped_veg += 1
         skipped_tris += tris
         continue
     mw = inst.matrix_world.copy()
     zs = [(mw @ Vector(c)).z for c in ob.bound_box]
     zc = (min(zs) + max(zs)) / 2
-    floor = "P0" if zc < P0_TOP else "P1"
-    kind = kind_of(orig)
+    # o piso vem do nome quando o master o diz (degraus de topo da escada do piso 0 ficam
+    # acima de 2,50 m); senão, da altura
+    if "_P0_" in orig.name or orig.name.startswith("P0_"):
+        floor = "P0"
+    elif "_P1_" in orig.name or orig.name.startswith("P1_"):
+        floor = "P1"
+    else:
+        floor = "P0" if zc < P0_TOP else "P1"
+    kind = "veg" if veg else kind_of(orig)
     mesh = bpy.data.meshes.new_from_object(ob, preserve_all_data_layers=False, depsgraph=dg)
     mesh.transform(mw)
     # materiais ligados ao objeto não vêm com a malha: repor os efetivos, slot a slot
@@ -163,14 +184,20 @@ print(f"[export] {len(joined)} grupos após junção ({time.time()-t0:.0f}s)")
 
 # Orçamento: simplificar só grupos não-arquitetónicos grandes.
 big = [(k, o, t) for k, o, t in joined if k[1] == "furn" and t > SMALL_BUCKET]
-small_tris = sum(t for k, o, t in joined if not (k[1] == "furn" and t > SMALL_BUCKET) and k[1] != "arch")
+small_tris = sum(t for k, o, t in joined if not (k[1] == "furn" and t > SMALL_BUCKET) and k[1] in ("furn", "ceiling"))
 big_tris = sum(t for _, _, t in big)
 ratio_all = min(1.0, max(MIN_RATIO, (NONARCH_BUDGET - small_tris) / max(1, big_tris)))
+veg_tris = sum(t for k, o, t in joined if k[1] == "veg")
+ratio_veg = min(1.0, max(MIN_RATIO, VEG_BUDGET / max(1, veg_tris)))
+print(f"[export] vegetação mantida: {veg_tris/1e6:.2f} M tris -> rácio {ratio_veg:.3f}", flush=True)
 report_groups = []
 for key, ob, tris in joined:
     r = 1.0
     if key[1] == "furn" and tris > SMALL_BUCKET and ratio_all < 1.0:
         r = max(MIN_RATIO, ratio_all)
+    elif key[1] == "veg" and ratio_veg < 1.0:
+        r = ratio_veg
+    if r < 1.0:
         mod = ob.modifiers.new("cp_decimate", "DECIMATE")
         mod.ratio = r
         mod.use_collapse_triangulate = True
@@ -265,6 +292,8 @@ report = {
     "source_blend": bpy.data.filepath, "scene": scene.name, "objects_collected": count,
     "vegetation_skipped": {"objects": skipped_veg, "tris": skipped_tris},
     "decimate_ratio_big_groups": round(ratio_all, 4),
+    "vegetation_kept_fraction": VEG_KEEP,
+    "vegetation_decimate_ratio": round(ratio_veg, 4),
     "tris_total_out": sum(g["tris_out"] for g in report_groups),
     "groups": sorted(report_groups, key=lambda g: -g["tris_out"]),
     "seconds": round(time.time() - t0, 1),

@@ -1,8 +1,9 @@
-// Casa Palma — Duplex. Checkpoint 1: a folha, as paredes a subir e a entrada no hall.
+// Casa Palma — Duplex. Landing page de scroll: da folha do arquiteto à casa, divisão a divisão.
 //
 // A planta não é uma imagem: é o master v34 exportado do Blender, cortado a 1,20 m e visto
-// de muito alto com uma lente muito longa. Direção A: os dois pisos começam lado a lado
-// na folha, como no DXF; o piso 1 só sobe para cima do piso 0 num checkpoint seguinte.
+// de muito alto com uma lente muito longa. Direção A: os dois pisos começam lado a lado na
+// folha, como no DXF; ao subir a escada, o piso 1 levanta-se da folha e assenta sobre o piso 0.
+// O percurso está em src/journey.js; a tinta e o varrimento de materiais em src/ink.js.
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
@@ -11,6 +12,7 @@ import { RectAreaLightUniformsLib } from 'three/addons/lights/RectAreaLightUnifo
 import Lenis from 'lenis';
 import { makeFloorUniforms, buildRoomMask, inkify, inkLines, PAPER } from './ink.js';
 import { SheetOverlay } from './overlay.js';
+import { buildJourney, stateAt } from './journey.js';
 
 const CAPTURE = new URLSearchParams(location.search).has('capture');
 if (CAPTURE) document.body.classList.add('capture');
@@ -96,7 +98,8 @@ function materialRecipe(name, info) {
       : info ? new THREE.Color().setRGB(...info.base_color, THREE.LinearSRGBColorSpace) : srgb('#d8d2c8');
     return c;
   };
-  if (/vidro|glass|guard|guarda/.test(n)) return { color: srgb('#eef2f1'), roughness: 0.03, metalness: 0, opacity: 0.07 };
+  if (/water|agua/.test(n)) return { color: srgb('#3e7b82'), roughness: 0.03, metalness: 0.05, envI: 1.8 };
+  if (/vidro|glass|guard|guarda|clear_panel/.test(n)) return { color: srgb('#eef2f1'), roughness: 0.03, metalness: 0, opacity: 0.07 };
   if (/mirror|espelho/.test(n)) return { color: srgb('#cfd4d6'), roughness: 0.02, metalness: 1 };
   if (/estuque|gesso|plaster|ceiling_white|ivory_wall/.test(n)) return { color: srgb('#f4f1ec'), roughness: 0.92, tri: { set: 'plaster', scale: 2.4, tint: srgb('#ffffff'), roughMul: 1.0, strength: 0.18 } };
   if (/pilot_oak|web_wood|riga|floor|soalho|pavimento/.test(n)) return { color: srgb('#ffffff'), roughness: 0.55, tri: { set: 'floorOak', scale: 2.4, tint: srgb('#f3e3cf'), roughMul: 0.9 } };
@@ -119,11 +122,15 @@ function buildMaterial(srcMat, U, kind, floorKey, infoByName) {
   // o teto do piso 0 é a face de baixo da laje do piso 1, que traz o material do soalho
   const r = kind === 'ceiling'
     ? { color: srgb('#f6f3ee'), roughness: 0.95, tri: { set: 'plaster', scale: 2.6, tint: srgb('#ffffff'), roughMul: 1.0, strength: 0.12 } }
-    : materialRecipe(srcMat.name, info);
+    : kind === 'veg'
+      // folhagem do master: geometria real, cor de base do próprio material (linear)
+      ? { color: info ? new THREE.Color().setRGB(...info.base_color, THREE.LinearSRGBColorSpace).multiplyScalar(1.25) : srgb('#6f7a50'), roughness: 0.62 }
+      : materialRecipe(srcMat.name, info);
   const params = {
     color: r.color, roughness: r.roughness, metalness: r.metalness ?? 0,
     emissive: r.emissive ?? new THREE.Color(0), emissiveIntensity: r.emissiveIntensity ?? 0,
     transparent: r.opacity !== undefined, opacity: r.opacity ?? 1, depthWrite: r.opacity === undefined,
+    envMapIntensity: r.envI ?? 1,
   };
   // tecidos: brilho de veludo rasante (sheen), como o Principled BSDF do Blender
   const m = r.sheen
@@ -131,7 +138,8 @@ function buildMaterial(srcMat, U, kind, floorKey, infoByName) {
     : new THREE.MeshStandardMaterial(params);
   m.name = srcMat.name;
   const tri = r.tri ? { map: SETS[r.tri.set].map, rough: SETS[r.tri.set].rough, scale: r.tri.scale, tint: r.tri.tint, roughMul: r.tri.roughMul, strength: r.tri.strength ?? 1 } : null;
-  inkify(m, U, { kind, tri, fill: kind === 'furn' && ORGANIC.test(srcMat.name) ? '#e0d8cb' : null });
+  const soft = kind === 'veg' || (kind === 'furn' && ORGANIC.test(srcMat.name));
+  inkify(m, U, { kind, tri, fill: soft ? '#e0d8cb' : null });
   matCache.set(key, m);
   return m;
 }
@@ -157,13 +165,17 @@ async function loadFloor(url, U, floorKey, infoByName, onProgress) {
   const group = gltf.scene;
   const lineMat = inkLines(U, floorKey === 'P0' ? 0.9 : 0.75);
   const meshes = [];
+  const ceilings = [];
   group.traverse((o) => { if (o.isMesh) meshes.push(o); });
   for (const mesh of meshes) {
     const kind = kindOf(mesh);
     const srcName = mesh.material.name;
     mesh.material = buildMaterial(mesh.material, U, kind, floorKey, infoByName);
     mesh.frustumCulled = true;
-    if (kind === 'ceiling') continue;
+    mesh.receiveShadow = true;
+    mesh.castShadow = !mesh.material.transparent;
+    if (kind === 'ceiling') { ceilings.push(mesh); continue; }
+    if (kind === 'veg') continue; // folhagem: sem traço; na planta fica o preenchimento suave
     const organic = ORGANIC.test(srcName);
     const edges = new THREE.EdgesGeometry(mesh.geometry, kind === 'arch' ? 20 : organic ? 78 : 33);
     const tris = mesh.geometry.index ? mesh.geometry.index.count / 3 : mesh.geometry.attributes.position.count / 3;
@@ -173,18 +185,19 @@ async function loadFloor(url, U, floorKey, infoByName, onProgress) {
     lines.renderOrder = 2;
     mesh.add(lines);
   }
-  return { group, meshes };
+  return { group, meshes, ceilings };
 }
 
-// ---------------------------------------------------------------- luzes do modelo (só piso 0 neste checkpoint)
-function addModelLights(lights) {
+// ---------------------------------------------------------------- luzes do modelo
+// As luzes de área do Blender não passam em glTF: recriam-se aqui, nas posições do master.
+function makeModelLights(lights, test) {
   const grp = new THREE.Group();
   for (const L of lights) {
-    if (L.pos[2] > 2.6) continue; // piso 1 e terraço: noutro checkpoint
+    if (L.type === 'SUN' || !test(L)) continue;
     const color = new THREE.Color().setRGB(...L.color, THREE.LinearSRGBColorSpace);
     if (L.type === 'AREA') {
       const w = L.size, h = L.shape === 'RECTANGLE' || L.shape === 'ELLIPSE' ? L.size_y : L.size;
-      const light = new THREE.RectAreaLight(color, L.energy * 0.55 / Math.max(0.05, w * h), w, h);
+      const light = new THREE.RectAreaLight(color, (L.energy * 0.55) / Math.max(0.05, w * h), w, h);
       const p = b2t(...L.pos);
       light.position.copy(p);
       light.lookAt(p.clone().add(b2t(...L.dir)));
@@ -198,82 +211,64 @@ function addModelLights(lights) {
   return grp;
 }
 
-// ---------------------------------------------------------------- percurso
-const P1_SHEET = new THREE.Vector3(); // definido a partir do plan.json
-const tmp = { pos: new THREE.Vector3(), target: new THREE.Vector3(), up: new THREE.Vector3() };
+// ---------------------------------------------------------------- sol, sombra no papel e céu
+// Sol do master (de manhã, vindo de nordeste) nos quartos; pôr do sol de oés-sudoeste no piso 1.
+const SUN_MORNING = new THREE.Vector3(0.333, 0.667, 0.667).normalize();   // Blender, para o sol
+const SUN_SUNSET = new THREE.Vector3(-0.88, -0.42, 0.2).normalize();
+const SUN_COL_A = new THREE.Color('#fff1dd'), SUN_COL_B = new THREE.Color('#ffb06c');
+const SUN_TARGET = new THREE.Vector3(2.0, -2.0, 0.0);
+const sun = new THREE.DirectionalLight(0xffffff, 2.0);
+sun.castShadow = true;
+sun.shadow.mapSize.set(4096, 4096);
+Object.assign(sun.shadow.camera, { left: -17, right: 17, top: 17, bottom: -17, near: 1, far: 90 });
+sun.shadow.bias = -0.0004;
+sun.shadow.normalBias = 0.03;
+sun.shadow.radius = 3;
+scene.add(sun, sun.target);
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFShadowMap;
 
-function sheetFraming(plan, aspect) {
-  const [x0, y0, x1, y1] = plan.sheet.bounds;
-  const vh = Math.max((y1 - y0) * 1.07, ((x1 - x0) * 1.07) / aspect);
-  return { cx: (x0 + x1) / 2, cy: (y0 + y1) / 2, vh };
-}
-function p0Framing(aspect) {
-  // piso 0 (9,77 × 5,91 m) com folga para as cotas
-  return { cx: 6.25, cy: 0.55, vh: Math.max(9.4, 13.6 / aspect) };
-}
+// a casa projeta sombra na própria folha, só enquanto é vista de fora (interlúdio do piso 1)
+const catcher = new THREE.Mesh(new THREE.PlaneGeometry(160, 160), new THREE.ShadowMaterial({ color: 0x3b3025, opacity: 0 }));
+catcher.rotation.x = -Math.PI / 2;
+catcher.position.y = -0.002;
+catcher.receiveShadow = true;
+scene.add(catcher);
 
-const DOOR = { x: 9.21, y: -2.27 };
-const TOP_FOV = 1.6;
+// céu: triângulo de ecrã inteiro no plano mais distante; papel liso até ao piso 1
+const skyMat = new THREE.ShaderMaterial({
+  depthWrite: false, depthTest: false, toneMapped: false, fog: false,
+  uniforms: {
+    uInvProj: { value: new THREE.Matrix4() }, uCamWorld: { value: new THREE.Matrix4() },
+    uSky: { value: 0 }, uSunDir: { value: new THREE.Vector3(0, 1, 0) },
+    uPaper: { value: new THREE.Vector3(0xf1 / 255, 0xec / 255, 0xe2 / 255) },
+  },
+  vertexShader: /* glsl */ `varying vec2 vNdc; void main() { vNdc = position.xy; gl_Position = vec4(position.xy, 1.0, 1.0); }`,
+  fragmentShader: /* glsl */ `
+    uniform mat4 uInvProj; uniform mat4 uCamWorld; uniform float uSky; uniform vec3 uSunDir; uniform vec3 uPaper;
+    varying vec2 vNdc;
+    void main() {
+      vec4 v = uInvProj * vec4(vNdc, 1.0, 1.0); v /= v.w;
+      vec3 d = normalize((uCamWorld * vec4(v.xyz, 0.0)).xyz);
+      vec3 zen = vec3(0.55, 0.63, 0.73), hor = vec3(0.98, 0.79, 0.60), low = vec3(0.94, 0.87, 0.79);
+      vec3 col = mix(hor, zen, smoothstep(0.0, 0.6, d.y));
+      col = mix(low, col, smoothstep(-0.12, 0.02, d.y));
+      float s = max(dot(d, uSunDir), 0.0);
+      col += vec3(1.0, 0.78, 0.52) * (pow(s, 1400.0) * 0.9 + pow(s, 80.0) * 0.22 + pow(s, 6.0) * 0.12);
+      gl_FragColor = vec4(mix(uPaper, min(col, 1.0), uSky), 1.0);
+    }`,
+});
+const skyQuad = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), skyMat);
+skyQuad.frustumCulled = false;
+skyQuad.renderOrder = -1000;
+scene.add(skyQuad);
+scene.background = null;
+const HORIZON = new THREE.Color().setRGB(0.98, 0.79, 0.60, THREE.SRGBColorSpace);
 
-/** Estado da cena em função do progresso de scroll p (0..1). Puro e determinístico. */
-function stateAt(p, plan, aspect) {
-  const S = sheetFraming(plan, aspect);
-  const F0 = p0Framing(aspect);
-  const out = { fov: TOP_FOV, cut0: 1.2, cut1: 1.2, overlay: 1, hall: 0, caption: 0, fogNear: 1e5, fogFar: 2e5, hint: 1 - seg(p, 0, 0.04) };
-
-  // 1) folha -> aproximação ao piso 0, enquanto as paredes sobem
-  const a = easeInOut(seg(p, 0.08, 0.34));
-  let cx = lerp(S.cx, F0.cx, a), cy = lerp(S.cy, F0.cy, a);
-  let vh = loglerp(S.vh, F0.vh, a);
-  out.cut0 = lerp(1.2, 2.4, easeInOut(seg(p, 0.12, 0.34)));
-  out.overlay = 1 - smooth(0.36, 0.47, p);
-
-  // 2) descida em dolly-zoom até à porta de entrada
-  const s = seg(p, 0.34, 0.72);
-  const sTarget = smooth(0.0, 0.8, s);
-  const sFrame = smooth(0.0, 0.78, s);
-  const sFov = smooth(0.05, 0.86, s);
-  const sPitch = smooth(0.42, 1.0, s);
-  const T = new THREE.Vector3(lerp(cx, DOOR.x, sTarget), lerp(cy, DOOR.y, sTarget), lerp(0, 1.4, sTarget));
-  vh = loglerp(vh, 3.2, sFrame);
-  out.fov = loglerp(TOP_FOV, 58, sFov);
-  const pitch = lerp(-89.9, -4, sPitch) * DEG;
-  const dist = vh / (2 * Math.tan((out.fov * DEG) / 2));
-  // direção de vista em coordenadas Blender: norte = +y
-  let dir = new THREE.Vector3(0, Math.cos(pitch), Math.sin(pitch));
-  let pos = T.clone().sub(dir.clone().multiplyScalar(dist));
-
-  // 3) atravessar a porta (0,90 m) e 4) parar no hall, a olhar a escada
-  const w = easeInOut(seg(p, 0.72, 0.84));
-  const h = easeInOut(seg(p, 0.82, 1.0));
-  if (p > 0.72) {
-    const start = pos.clone();
-    const doorIn = new THREE.Vector3(DOOR.x, -1.98, 1.55);
-    pos = start.lerp(doorIn, w);
-    const hallStop = new THREE.Vector3(9.12, -1.72, 1.55);
-    pos.lerp(hallStop, h);
-    const look0 = new THREE.Vector3(0, 0.9976, -0.07).normalize();
-    const look1 = new THREE.Vector3(0.43, 0.9, -0.09).normalize();
-    dir = look0.lerp(look1, h).normalize();
-  }
-  out.pos = pos;
-  out.dir = dir;
-  // up: de "norte para cima no ecrã" (vista de topo) para vertical
-  out.up = new THREE.Vector3(0, 1, 0).lerp(new THREE.Vector3(0, 0, 1), smooth(0.2, 0.9, sPitch)).normalize();
-
-  // o corte desaparece quando a câmara desce abaixo do topo das paredes, já fora do edifício
-  if (pos.z < 2.33 && s > 0.5) out.cut0 = 1e4;
-
-  // nevoeiro de papel só ao nível dos olhos
-  const eye = smooth(0.55, 0.95, s);
-  out.fogNear = lerp(1e5, 7, eye);
-  out.fogFar = lerp(2e5, 48, eye);
-
-  // varrimento de materiais no hall, a partir da soleira
-  out.hall = smooth(0.80, 0.97, p);
-  out.caption = smooth(0.9, 0.97, p);
-  return out;
-}
+// ---------------------------------------------------------------- estado → cena
+const floors = { P0: null, P1: null };
+let journey;
+const tmpV = new THREE.Vector3();
 
 function applyState(st) {
   // Blender -> three
@@ -284,20 +279,42 @@ function applyState(st) {
   camera.lookAt(tgt.x, tgt.z, -tgt.y);
   // plano próximo dinâmico: a vista de topo está a centenas de metros
   const hgt = Math.max(0, st.pos.z);
-  camera.near = Math.max(0.05, (hgt - 14) * 0.9);
+  camera.near = hgt > 7 ? Math.max(0.05, (hgt - 7) * 0.5) : 0.05;
   camera.far = hgt + 400;
   camera.updateProjectionMatrix();
+  camera.updateMatrixWorld();
+
   U0.cutPlane.constant = st.cut0;
   U1.cutPlane.constant = st.cut1;
-  U0.uReveal.value[1] = st.hall;
+  for (let i = 1; i < 8; i++) { U0.uReveal.value[i] = st.reveal.P0[i]; U1.uReveal.value[i] = st.reveal.P1[i]; }
+  floors.P1.group.position.copy(b2t(st.p1Offset.x, st.p1Offset.y, st.p1Offset.z));
+  for (const m of floors.P0.ceilings) m.visible = st.ceiling0;
+
+  // sol
+  const toSun = SUN_MORNING.clone().lerp(SUN_SUNSET, st.sunset).normalize();
+  sun.target.position.copy(b2t(SUN_TARGET.x, SUN_TARGET.y, SUN_TARGET.z));
+  sun.position.copy(sun.target.position).add(b2t(toSun.x, toSun.y, toSun.z).multiplyScalar(40));
+  sun.color.copy(SUN_COL_A).lerp(SUN_COL_B, st.sunset);
+  sun.intensity = lerp(2.0, 2.7, st.sunset);
+  catcher.material.opacity = st.shadowCatcher;
+
+  // céu e nevoeiro
+  skyMat.uniforms.uSky.value = st.sky;
+  skyMat.uniforms.uInvProj.value.copy(camera.projectionMatrixInverse);
+  skyMat.uniforms.uCamWorld.value.copy(camera.matrixWorld);
+  skyMat.uniforms.uSunDir.value.copy(b2t(toSun.x, toSun.y, toSun.z)).normalize();
+  scene.fog.color.copy(PAPER).lerp(HORIZON, st.sky);
   scene.fog.near = st.fogNear;
   scene.fog.far = st.fogFar;
 }
 
 // ---------------------------------------------------------------- arranque
 let plan, overlay, ready = false;
-const ui = { hint: document.getElementById('hint'), caption: document.getElementById('caption'), grain: document.querySelector('.grain'), brand: document.querySelector('.brand') };
-ui.caption.innerHTML = 'Hall<small>Entrada · piso 0</small>';
+const ui = {
+  hint: document.getElementById('hint'), caption: document.getElementById('caption'),
+  grain: document.querySelector('.grain'), brand: document.querySelector('.brand'),
+};
+let captionKey = '';
 
 const TITLE_BLOCK = {
   rows: [
@@ -315,22 +332,25 @@ async function boot() {
     json('assets/plan.json'), json('assets/model/materials.json'), json('assets/model/lights.json'),
   ]);
   plan = planJ;
-  const off = plan.p1_sheet_offset; // [dx, dy, dz] Blender
+  journey = buildJourney();
+  document.getElementById('scroll').style.height = `${Math.round(journey.total * 85)}vh`;
 
   buildRoomMask(plan.rooms, U0);
-  buildRoomMask([], U1);
+  buildRoomMask(plan.rooms_p1, U1);
 
   const pr = [0, 0];
-  const upd = () => setProgress(0.08 + 0.8 * (pr[0] * 0.6 + pr[1] * 0.4), 'A desenhar a folha…');
+  const upd = () => setProgress(0.08 + 0.8 * (pr[0] * 0.3 + pr[1] * 0.7), 'A desenhar a folha…');
   const [f0, f1] = await Promise.all([
     loadFloor('assets/model/p0.glb', U0, 'P0', mats, (v) => { pr[0] = v; upd(); }),
     loadFloor('assets/model/p1.glb', U1, 'P1', mats, (v) => { pr[1] = v; upd(); }),
   ]);
+  floors.P0 = f0;
+  floors.P1 = f1;
   scene.add(f0.group);
-  P1_SHEET.copy(b2t(off[0], off[1], off[2]));
-  f1.group.position.copy(P1_SHEET);
+  f1.group.position.copy(b2t(...plan.p1_sheet_offset));
   scene.add(f1.group);
-  scene.add(addModelLights(lights));
+  scene.add(makeModelLights(lights, (L) => L.pos[2] < 2.6));
+  f1.group.add(makeModelLights(lights, (L) => L.pos[2] >= 2.6)); // viajam com o piso 1
   scene.add(new THREE.HemisphereLight(0xfff0dc, 0xcdb89c, 0.45));
 
   setProgress(0.9, 'A preparar a luz…');
@@ -341,6 +361,7 @@ async function boot() {
   hdr.dispose();
 
   overlay = new SheetOverlay(document.getElementById('sheet'), plan, TITLE_BLOCK);
+  applyState(stateAt(journey, 0, plan, window.innerWidth / window.innerHeight));
   await renderer.compileAsync(scene, camera);
   setProgress(1, '');
   ready = true;
@@ -355,15 +376,29 @@ function frame() {
   const w = window.innerWidth, h = window.innerHeight;
   const aspect = w / h;
   camera.aspect = aspect;
-  const st = stateAt(state.p, plan, aspect);
+  const st = stateAt(journey, state.p, plan, aspect);
   applyState(st);
   renderer.render(scene, camera);
-  const pxPerMeter = h / Math.max(1e-3, 2 * Math.tan((st.fov * DEG) / 2) * Math.max(0.5, camera.position.y));
-  overlay.update(camera, w, h, st.overlay, pxPerMeter, { P1: { x: 0, y: 0, z: 0 } });
+
+  const tanHalf = 2 * Math.tan((st.fov * DEG) / 2);
+  const ppm0 = h / Math.max(1e-3, tanHalf * Math.max(0.5, camera.position.y));
+  const p1Centre = floors.P1.group.position.clone().add(new THREE.Vector3(6.2, 2.8, -1.0));
+  const ppm1 = h / Math.max(1e-3, tanHalf * camera.position.distanceTo(p1Centre));
+  const sheetOff = plan.p1_sheet_offset;
+  overlay.update(camera, w, h, {
+    o0: st.overlay, o1: st.overlayP1, ppm0, ppm1,
+    offsets: { P1: { x: st.p1Offset.x - sheetOff[0], y: st.p1Offset.y - sheetOff[1], z: st.p1Offset.z - sheetOff[2] } },
+  });
+
   ui.hint.style.opacity = st.hint.toFixed(3);
-  ui.caption.style.opacity = st.caption.toFixed(3);
+  const key = st.caption ? st.caption.join('|') : '';
+  if (key !== captionKey) {
+    captionKey = key;
+    ui.caption.innerHTML = st.caption ? `${st.caption[0]}<small>${st.caption[1]}</small>` : '';
+  }
+  ui.caption.style.opacity = st.captionOpacity.toFixed(3);
   // na folha, quem identifica o projeto é o carimbo; o cabeçalho só aparece dentro da casa
-  ui.brand.style.opacity = (1 - st.overlay).toFixed(3);
+  ui.brand.style.opacity = (1 - Math.max(st.overlay, st.overlayP1)).toFixed(3);
   ui.grain.style.opacity = (0.32 - 0.22 * (1 - st.overlay)).toFixed(3);
 }
 
@@ -379,7 +414,8 @@ window.__cp = {
   resolveReady: () => resolveReady(),
   render(p) { state.p = p; frame(); return true; },
   get scene() { return scene; },
-  info() { return { renderer: renderer.getContext().getParameter(renderer.getContext().VERSION), calls: renderer.info.render.calls, tris: renderer.info.render.triangles }; },
+  get journey() { return journey && { total: journey.total, segs: journey.segs.map((s) => ({ kind: s.kind, to: s.to, at: s.at, u0: s.u0, u1: s.u1 })) }; },
+  info() { return { calls: renderer.info.render.calls, tris: renderer.info.render.triangles }; },
 };
 
 if (!CAPTURE) {

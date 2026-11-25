@@ -963,21 +963,25 @@
       "escritório",
       "terraço"
     ],
-    "checkpoint": 1,
-    "checkpoint_scope": "folha, paredes a subir, entrada pela porta (vão 0,90 m) e hall",
-    "recording": "docs/duplex-scroll/checkpoint-1/duplex-checkpoint-1.mp4",
-    "recording_sha256": "3B1243B1FF3833A0397522E6FDB6154112A35DEBD5447F9B07A9D1653A668ED1",
+    "checkpoint": "percurso completo",
+    "checkpoint_scope": "folha, paredes, entrada, hall, quarto, WC, suite, WC da suite, escada, interlúdio da direção A (piso 1 assenta sobre o piso 0), sala, cozinha, escritório, terraço ao pôr do sol",
+    "recording": "docs/duplex-scroll/percurso-completo/duplex-percurso-completo.mp4",
+    "recording_sha256": "F4C09DDCA6A6C6DA7A6E43AFE2A22F8A50C5204FCBAAC5C01710E75871307D3D",
     "source_blend": "model/blender/Casa_Palma_Master_v34.blend (cena CP_V08_P0)",
     "export_script": "scripts/blender_export_duplex_scroll.py",
     "plan_script": "scripts/cad/duplex_scroll_plan.py",
-    "tris_exported": 1172913,
+    "tris_exported": 2170000,
     "textures": "CC0 Poly Haven; Poliigon do master não exportadas",
-    "status": "visual_study_awaiting_user_review",
+    "status": "visual_study_full_journey_awaiting_user_review",
     "limits": [
       "Estudo de visualização; não é aprovação técnica nem execução.",
-      "Folhagem excluída e mobiliário simplificado neste checkpoint.",
-      "Luz em tempo real sem sombras de contacto; decisão de realismo pendente.",
+      "Mobiliário simplificado e plantas mais ralas do que no master.",
+      "Luz em tempo real (sol com sombras, luzes de área); não é Cycles.",
+      "A altura livre da escada antes do vazio da laje é inferior a 1,55 m; reforça a pendência da escada.",
       "Página privada; não publicar sem decisão expressa."
-    ]
+    ],
+    "checkpoint_1_recording": "docs/duplex-scroll/checkpoint-1/duplex-checkpoint-1.mp4",
+    "journey": "apps/duplex-scroll/src/journey.js",
+    "vegetation": "40 % dos ramos, simplificados até ~1 M triângulos"
   }
 }

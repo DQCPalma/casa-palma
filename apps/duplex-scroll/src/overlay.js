@@ -18,6 +18,9 @@ export class SheetOverlay {
     this.v = new THREE.Vector3();
     this.items = [];
     this.root = el('g', {}, svg);
+    // g0: folha, piso 0, carimbo; g1: cotas e rótulos do piso 1, que voam com a planta
+    this.g0 = el('g', {}, this.root);
+    this.g1 = el('g', {}, this.root);
     this.build(titleBlock);
   }
 
@@ -26,7 +29,8 @@ export class SheetOverlay {
 
   build(tb) {
     const { plan } = this;
-    const g = this.root;
+    const g = this.g0;
+    const gOf = (floor) => (floor === 'P1' ? this.g1 : this.g0);
     const s = plan.sheet;
 
     // moldura da folha (margem de 10 mm à escala = 0,5 m)
@@ -40,7 +44,7 @@ export class SheetOverlay {
 
     // cotas
     for (const d of plan.dims) {
-      const grp = el('g', { class: 'dim' }, g);
+      const grp = el('g', { class: 'dim' }, gOf(d.floor));
       const ext1 = el('line', { class: 'ext' }, grp);
       const ext2 = el('line', { class: 'ext' }, grp);
       const ln = el('line', {}, grp);
@@ -53,7 +57,7 @@ export class SheetOverlay {
 
     // nomes das divisões
     for (const l of plan.labels) {
-      const t = el('text', { class: 'room', 'text-anchor': 'middle', 'dominant-baseline': 'middle' }, g);
+      const t = el('text', { class: 'room', 'text-anchor': 'middle', 'dominant-baseline': 'middle' }, gOf(l.floor));
       t.textContent = l.text;
       this.items.push({ kind: 'label', node: t, pos: l.pos, size: 0.24, floor: l.floor });
     }
@@ -102,16 +106,24 @@ export class SheetOverlay {
     });
   }
 
-  /** Atualiza as posições. `floorOffset` desloca as anotações do piso 1 com o grupo. */
-  update(camera, width, height, opacity, pxPerMeter, floorOffsets) {
-    this.root.setAttribute('opacity', opacity.toFixed(3));
-    if (opacity <= 0.001) return;
+  /**
+   * Atualiza as posições. o0: opacidade da folha inteira; o1: só do piso 1 (quando voa);
+   * ppm0/ppm1: píxeis por metro para o tamanho do texto; offsets.P1 desloca o piso 1.
+   */
+  update(camera, width, height, { o0, o1 = 0, ppm0, ppm1 = ppm0, offsets = {} }) {
+    const a1 = Math.max(o0, o1);
+    this.g0.setAttribute('opacity', o0.toFixed(3));
+    this.g1.setAttribute('opacity', a1.toFixed(3));
+    if (a1 <= 0.001) return;
+    const flying = o1 > o0;
     const P = (x, y, floor) => {
-      const o = floor && floorOffsets[floor];
+      const o = floor && offsets[floor];
       const v = this.v.set(x + (o ? o.x : 0), (o ? o.z : 0) + 0.004, -(y + (o ? o.y : 0))).project(camera);
       return [(v.x * 0.5 + 0.5) * width, (-v.y * 0.5 + 0.5) * height, v.z];
     };
     for (const it of this.items) {
+      if (it.floor !== 'P1' && o0 <= 0.001) continue;
+      const pxPerMeter = it.floor === 'P1' && flying ? ppm1 : ppm0;
       if (it.kind === 'poly') {
         it.node.setAttribute('points', it.pts.map(([x, y]) => P(x, y).slice(0, 2).map((n) => n.toFixed(1)).join(',')).join(' '));
       } else if (it.kind === 'label') {

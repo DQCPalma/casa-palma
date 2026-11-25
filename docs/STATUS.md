@@ -1,3 +1,8 @@
+# Estado atual — Landing page de scroll, percurso completo / 25 novembro 2026
+
+[Gravação do percurso completo](duplex-scroll/percurso-completo/duplex-percurso-completo.mp4) · [proposta e ajustes](duplex-scroll/PROPOSTA.md) · código em `apps/duplex-scroll/`. Primeira versão integral, a pedido do utilizador depois de aprovar o checkpoint 1: hall, quarto das crianças, WC, suite, WC da suite, escada; a câmara sobe pelo vazio, o piso 1 levanta-se da folha e assenta sobre o piso 0 (direção A); sala, cozinha, escritório e terraço ao pôr do sol. Cada divisão é desenho até a câmara entrar. Sol com sombras, céu no piso 1, vegetação incluída (simplificada). Aguarda a revisão do utilizador. A subida mostrou que a altura livre da escada antes do vazio da laje é inferior a 1,55 m: reforça a pendência registada.
+
+---
 # Estado atual — Landing page de scroll, checkpoint 1 / 25 novembro 2026
 
 [Proposta e decisões](duplex-scroll/PROPOSTA.md) · [Gravação do checkpoint 1](duplex-scroll/checkpoint-1/duplex-checkpoint-1.mp4) · código em `apps/duplex-scroll/`. Direção A escolhida pelo utilizador: os dois pisos na folha, lado a lado, como no DXF. A folha é o master v34 exportado do Blender (paredes V08, mobiliário, luzes), cortado a 1,20 m e visto de topo com lente de 1,6°, com as 35 cotas reais do DXF. Checkpoint 1 feito e gravado: folha, paredes a subir, descida até à porta de entrada (vão de 0,90 m) e hall, onde os materiais varrem o desenho a partir da soleira. Estudo de visualização, não aprovação técnica; texturas CC0 em vez das Poliigon; folhagem ainda excluída; luz em tempo real sem sombras de contacto.

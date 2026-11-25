@@ -42,15 +42,29 @@ def fmt(v):
     return f"{v:.2f}".replace(".", ",")
 
 
-# Zonas por divisão, medidas nas paredes V08 (ver docs/duplex-scroll/PROPOSTA.md).
-# Piso 0 em coordenadas do modelo construído; piso 1 na posição da folha (v03).
+# Zonas por divisão para o varrimento de materiais, medidas nas paredes construídas V08
+# (data/cad/model-walls-v34.json). Coordenadas do modelo construído, em ambos os pisos: são as
+# do espaço do objeto de cada GLB, por isso valem também com o piso 1 deslocado na folha.
+# Cada zona pode ter vários retângulos; a origem é a porta por onde a câmara entra.
 ROOMS_P0 = [
-    {"id": 1, "key": "hall", "name": "Hall", "rect": [8.75, -2.19, 10.97, 1.18], "origin": [9.21, -2.19]},
-    {"id": 2, "key": "corredor", "name": "Corredor", "rect": [3.92, -2.19, 8.75, -1.08], "origin": [8.75, -1.63]},
-    {"id": 3, "key": "quarto", "name": "Quarto crianças", "rect": [5.18, -0.95, 8.01, 3.57], "origin": [7.55, -0.95]},
-    {"id": 4, "key": "wc_quarto", "name": "WC crianças", "rect": [8.16, 1.33, 10.97, 3.57], "origin": [8.16, 2.61]},
-    {"id": 5, "key": "suite", "name": "Suite principal", "rect": [1.63, -0.47, 5.05, 3.57], "origin": [4.55, -0.47]},
-    {"id": 6, "key": "wc_suite", "name": "WC suite", "rect": [1.63, -2.19, 3.92, -0.62], "origin": [3.92, -1.63]},
+    {"id": 1, "key": "hall", "name": "Hall", "origin": [9.21, -2.19],
+     "rects": [[8.75, -2.19, 10.97, 1.18], [9.85, -2.0, 10.97, 1.65]]},  # + lanço da escada
+    {"id": 2, "key": "corredor", "name": "Corredor", "rects": [[3.92, -2.19, 8.75, -1.08]], "origin": [8.75, -1.63]},
+    {"id": 3, "key": "quarto", "name": "Quarto crianças", "rects": [[5.18, -0.95, 8.01, 3.57]], "origin": [7.55, -0.95]},
+    {"id": 4, "key": "wc_quarto", "name": "WC crianças", "rects": [[8.16, 1.33, 10.97, 3.57]], "origin": [8.16, 2.61]},
+    {"id": 5, "key": "suite", "name": "Suite principal", "rects": [[1.63, -0.47, 5.05, 3.57]], "origin": [4.55, -0.47]},
+    {"id": 6, "key": "wc_suite", "name": "WC suite", "rects": [[1.63, -2.19, 3.92, -0.62]], "origin": [3.92, -1.63]},
+    {"id": 7, "key": "varandas", "name": "Varandas", "rects": [[1.36, 3.57, 11.12, 5.0]], "origin": [6.2, 3.57]},
+]
+# Piso 1: open space. As fronteiras entre sala, cozinha e escritório são convenção visual.
+ROOMS_P1 = [
+    {"id": 1, "key": "sala", "name": "Sala · jantar", "origin": [10.35, 1.5],
+     "rects": [[4.5, -1.56, 11.12, 4.9], [9.85, -0.4, 11.12, 4.2]]},
+    {"id": 2, "key": "cozinha", "name": "Cozinha", "rects": [[1.41, -0.5, 4.5, 4.9]], "origin": [4.5, 1.6]},
+    {"id": 3, "key": "escritorio", "name": "Escritório", "rects": [[8.2, -2.34, 11.12, 0.3]], "origin": [8.6, 0.3]},
+    {"id": 4, "key": "wc_social", "name": "WC social", "rects": [[1.41, -2.34, 4.15, -0.65]], "origin": [4.15, -1.0]},
+    {"id": 5, "key": "terraco", "name": "Terraço", "origin": [6.05, -1.6],
+     "rects": [[1.4, -8.35, 8.1, -2.34], [4.15, -2.34, 7.93, -1.56]]},
 ]
 # Rótulos (posição de leitura, não o centro geométrico).
 LABELS_P0 = [
@@ -120,6 +134,7 @@ def main():
         "dims": dims,
         "labels": labels,
         "rooms": ROOMS_P0,
+        "rooms_p1": ROOMS_P1,
         "front_door": {"gap": [8.76, 9.66], "y": -2.34, "center": [9.21, -2.265], "width": 0.90},
         "sheet": sheet,
         "sources": {

@@ -1,14 +1,24 @@
 {
  "source_blend": "E:\\OneDrive\\GD1\\Casa Alvalade\\DUPLEX\\casa-palma\\model\\blender\\Casa_Palma_Master_v34.blend",
  "scene": "CP_V08_P0",
- "objects_collected": 4893,
+ "objects_collected": 8024,
  "vegetation_skipped": {
-  "objects": 7786,
-  "tris": 10938898
+  "objects": 4655,
+  "tris": 6589204
  },
  "decimate_ratio_big_groups": 0.2674,
- "tris_total_out": 1172913,
+ "vegetation_kept_fraction": 0.4,
+ "vegetation_decimate_ratio": 0.2299,
+ "tris_total_out": 2173438,
  "groups": [
+  {
+   "floor": "P1",
+   "kind": "veg",
+   "material": "V19_olive_leaf",
+   "tris_in": 4300920,
+   "tris_out": 988786,
+   "ratio": 0.2299
+  },
   {
    "floor": "P1",
    "kind": "furn",
@@ -168,6 +178,14 @@
    "tris_in": 9472,
    "tris_out": 9472,
    "ratio": 1.0
+  },
+  {
+   "floor": "P0",
+   "kind": "veg",
+   "material": "V18_leaf_sage",
+   "tris_in": 40896,
+   "tris_out": 9402,
+   "ratio": 0.2299
   },
   {
    "floor": "P1",
@@ -491,6 +509,14 @@
   },
   {
    "floor": "P1",
+   "kind": "veg",
+   "material": "V10_stem",
+   "tris_in": 3680,
+   "tris_out": 1182,
+   "ratio": 0.2299
+  },
+  {
+   "floor": "P1",
    "kind": "furn",
    "material": "V08_V04_sill_stone",
    "tris_in": 976,
@@ -651,6 +677,14 @@
   },
   {
    "floor": "P1",
+   "kind": "veg",
+   "material": "V22_branch_bark",
+   "tris_in": 1376,
+   "tris_out": 510,
+   "ratio": 0.2299
+  },
+  {
+   "floor": "P1",
    "kind": "furn",
    "material": "V08_A_mirror",
    "tris_in": 388,
@@ -691,6 +725,22 @@
   },
   {
    "floor": "P0",
+   "kind": "veg",
+   "material": "V19_olive_leaf",
+   "tris_in": 1124,
+   "tris_out": 258,
+   "ratio": 0.2299
+  },
+  {
+   "floor": "P0",
+   "kind": "furn",
+   "material": "V08_WEB_wood_fdb0a40b",
+   "tris_in": 252,
+   "tris_out": 252,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P0",
    "kind": "furn",
    "material": "V08_V05_A_Vidro_duplo",
    "tris_in": 240,
@@ -703,14 +753,6 @@
    "material": "V22_lantern_glass",
    "tris_in": 240,
    "tris_out": 240,
-   "ratio": 1.0
-  },
-  {
-   "floor": "P0",
-   "kind": "furn",
-   "material": "V08_WEB_wood_fdb0a40b",
-   "tris_in": 228,
-   "tris_out": 228,
    "ratio": 1.0
   },
   {
@@ -762,6 +804,14 @@
    "ratio": 1.0
   },
   {
+   "floor": "P1",
+   "kind": "veg",
+   "material": "V08_V05_C_Foliage",
+   "tris_in": 576,
+   "tris_out": 132,
+   "ratio": 0.2299
+  },
+  {
    "floor": "P0",
    "kind": "furn",
    "material": "V08_V04_ivory",
@@ -786,12 +836,20 @@
    "ratio": 1.0
   },
   {
-   "floor": "P0",
+   "floor": "P1",
    "kind": "furn",
    "material": "V08_PILOT_limestone",
    "tris_in": 96,
    "tris_out": 96,
    "ratio": 1.0
+  },
+  {
+   "floor": "P1",
+   "kind": "veg",
+   "material": "V34_flower_cream",
+   "tris_in": 364,
+   "tris_out": 83,
+   "ratio": 0.2299
   },
   {
    "floor": "P0",
@@ -819,6 +877,22 @@
   },
   {
    "floor": "P1",
+   "kind": "veg",
+   "material": "V08_V05_C_Branches",
+   "tris_in": 240,
+   "tris_out": 55,
+   "ratio": 0.2299
+  },
+  {
+   "floor": "P0",
+   "kind": "veg",
+   "material": "V27_olive_leaf",
+   "tris_in": 216,
+   "tris_out": 49,
+   "ratio": 0.2299
+  },
+  {
+   "floor": "P1",
    "kind": "furn",
    "material": "V08_PILOT_oak",
    "tris_in": 48,
@@ -832,6 +906,14 @@
    "tris_in": 48,
    "tris_out": 48,
    "ratio": 1.0
+  },
+  {
+   "floor": "P0",
+   "kind": "veg",
+   "material": "V34_flower_cream",
+   "tris_in": 194,
+   "tris_out": 44,
+   "ratio": 0.2299
   },
   {
    "floor": "P1",
@@ -850,14 +932,6 @@
    "ratio": 1.0
   },
   {
-   "floor": "P1",
-   "kind": "furn",
-   "material": "V08_WEB_wood_fdb0a40b",
-   "tris_in": 24,
-   "tris_out": 24,
-   "ratio": 1.0
-  },
-  {
    "floor": "P0",
    "kind": "furn",
    "material": "V27_shower_glass",
@@ -866,7 +940,7 @@
    "ratio": 1.0
   },
   {
-   "floor": "P1",
+   "floor": "P0",
    "kind": "furn",
    "material": "V08_V05_A_Gesso_cartonado",
    "tris_in": 24,
@@ -888,6 +962,14 @@
    "tris_in": 24,
    "tris_out": 24,
    "ratio": 1.0
+  },
+  {
+   "floor": "P1",
+   "kind": "veg",
+   "material": "V27_olive_leaf",
+   "tris_in": 96,
+   "tris_out": 22,
+   "ratio": 0.2299
   },
   {
    "floor": "P1",
@@ -968,7 +1050,15 @@
    "tris_in": 12,
    "tris_out": 12,
    "ratio": 1.0
+  },
+  {
+   "floor": "P1",
+   "kind": "veg",
+   "material": "V08_R02_door_leaf",
+   "tris_in": 12,
+   "tris_out": 2,
+   "ratio": 0.2299
   }
  ],
- "seconds": 185.5
+ "seconds": 310.1
 }

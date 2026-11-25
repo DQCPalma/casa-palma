@@ -442,3 +442,19 @@ Criada planta_terraco_todas_medidas.png (6600 × 5500 px) e SVG, a partir da ext
 | Limites | Luz em tempo real (sem sombras de contacto nem luz de Cycles cozida); escada e lanço seguem as hipóteses do modelo | Decisão de realismo pendente, prevista para depois deste checkpoint |
 | Privacidade | Página só no repositório privado e em servidor local; sem GitHub Pages | Mantém-se |
 
+
+## 2026-11-25 — Landing page de scroll: percurso completo
+
+| Tema | Decisão / fundamento | Estado |
+|---|---|---|
+| Âmbito | O utilizador aprovou o checkpoint 1 e pediu o projeto inteiro de uma vez, com ajustes após a revisão global | Checkpoints 2–4 feitos juntos |
+| Percurso | Hall → quarto das crianças → WC → suite → WC da suite → escada → interlúdio da direção A → sala → cozinha → escritório → terraço; 25 segmentos em `apps/duplex-scroll/src/journey.js`, com passagem pelas portas medidas nas paredes V08 | Feito; aguarda revisão |
+| Direção A | A câmara sobe pelo vazio da escada; vê o piso 0 aberto e com materiais; o piso 1 levanta-se da folha, desliza e assenta a +2,80 m, com as suas cotas a viajar com ele; a casa projeta sombra na folha | Feito |
+| Escada | A laje do piso 1 só abre o vazio a partir de y = −0,30 m; antes disso a altura livre sobre os degraus é inferior a 1,55 m. A câmara sobe sob a laje e só se eleva dentro do vazio | **Reforça a pendência da escada** (altura livre, vazio da laje); o modelo não foi alterado |
+| Teto do piso 1 | Inclinado, desce a 4,70 m absolutos (1,90 m acima do pavimento). Paredes do piso 1 crescem só até 1,85 m enquanto a câmara vem de cima; o teto fecha-se à chegada | Opção de visualização |
+| Vegetação | Incluída: 40 % dos ramos (escolha determinística) simplificados até ~1 M triângulos; total exportado 2,17 M | Plantas mais ralas do que no master |
+| Luz | Luzes de área do master recriadas; sol com sombras (manhã de nordeste no piso 0, pôr do sol de oés-sudoeste no piso 1); céu que só surge no piso 1 | Tempo real; luz de Cycles cozida fica como opção |
+| Materiais novos | Água da piscina e painel de vidro da piscina com receitas próprias | Estudo visual |
+| Desempenho | RTX 4090, 1920 × 1080: 0,8–8,2 ms por frame (122–1300 fps); pior caso na vista de cima com sombras | Portáteis serão bastante mais lentos; não medido |
+| Gravação | `docs/duplex-scroll/percurso-completo/duplex-percurso-completo.mp4`: 2370 frames, 79 s, 1920 × 1080, 30 fps, sha256 `F4C09DDC…7D3D`; verificada por descodificação | **Feito; aguarda revisão do utilizador** |
+

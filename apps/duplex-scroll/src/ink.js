@@ -43,22 +43,24 @@ export function buildRoomMask(rooms, U, size = 512) {
     U.uMaskRect.value.set(0, 0, 1, 1);
     return tex;
   }
+  // cada divisão tem um ou mais retângulos ("rects"); "rect" isolado ainda é aceite
+  const entries = rooms.flatMap((r) => (r.rects || [r.rect]).map((rect) => ({ id: r.id, rect })));
   let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
-  for (const r of rooms) {
-    minX = Math.min(minX, r.rect[0]); minY = Math.min(minY, r.rect[1]);
-    maxX = Math.max(maxX, r.rect[2]); maxY = Math.max(maxY, r.rect[3]);
+  for (const { rect } of entries) {
+    minX = Math.min(minX, rect[0]); minY = Math.min(minY, rect[1]);
+    maxX = Math.max(maxX, rect[2]); maxY = Math.max(maxY, rect[3]);
   }
   minX -= 0.5; minY -= 0.5; maxX += 0.5; maxY += 0.5;
   const w = maxX - minX, h = maxY - minY;
   const data = new Uint8Array(size * size);
-  // ordem: as zonas mais pequenas por cima (WC dentro de quarto, etc.)
-  const ordered = [...rooms].sort((a, b) => area(b.rect) - area(a.rect));
-  for (const r of ordered) {
-    const x0 = Math.floor(((r.rect[0] - minX) / w) * size);
-    const x1 = Math.ceil(((r.rect[2] - minX) / w) * size);
-    const y0 = Math.floor(((r.rect[1] - minY) / h) * size);
-    const y1 = Math.ceil(((r.rect[3] - minY) / h) * size);
-    for (let y = y0; y < y1; y++) for (let x = x0; x < x1; x++) data[y * size + x] = r.id;
+  // ordem: os retângulos mais pequenos por cima (WC dentro de quarto, escada dentro do hall)
+  const ordered = [...entries].sort((a, b) => area(b.rect) - area(a.rect));
+  for (const { id, rect } of ordered) {
+    const x0 = Math.max(0, Math.floor(((rect[0] - minX) / w) * size));
+    const x1 = Math.min(size, Math.ceil(((rect[2] - minX) / w) * size));
+    const y0 = Math.max(0, Math.floor(((rect[1] - minY) / h) * size));
+    const y1 = Math.min(size, Math.ceil(((rect[3] - minY) / h) * size));
+    for (let y = y0; y < y1; y++) for (let x = x0; x < x1; x++) data[y * size + x] = id;
   }
   const tex = new THREE.DataTexture(data, size, size, THREE.RedFormat, THREE.UnsignedByteType);
   tex.magFilter = THREE.NearestFilter;
@@ -68,8 +70,12 @@ export function buildRoomMask(rooms, U, size = 512) {
   U.uMaskRect.value.set(minX, minY, w, h);
   for (const r of rooms) {
     U.uOrigin.value[r.id].set(r.origin[0], r.origin[1]);
-    const corners = [[r.rect[0], r.rect[1]], [r.rect[2], r.rect[1]], [r.rect[0], r.rect[3]], [r.rect[2], r.rect[3]]];
-    U.uRadius.value[r.id] = Math.max(...corners.map(([x, y]) => Math.hypot(x - r.origin[0], y - r.origin[1]))) + 0.9;
+    let radius = 0;
+    for (const rect of r.rects || [r.rect]) {
+      const corners = [[rect[0], rect[1]], [rect[2], rect[1]], [rect[0], rect[3]], [rect[2], rect[3]]];
+      radius = Math.max(radius, ...corners.map(([x, y]) => Math.hypot(x - r.origin[0], y - r.origin[1])));
+    }
+    U.uRadius.value[r.id] = radius + 0.9;
   }
   return tex;
 }

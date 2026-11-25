@@ -61,6 +61,21 @@ do hall, x 8,76…9,66 (medido nas paredes V08). Olhos da câmara a 1,55 m.
 3. Piso 1 assenta; sala, cozinha, escritório.
 4. Terraço e fecho; decisão de realismo (tempo real ou luz de Cycles cozida na RTX 4090).
 
+*25-11-2026:* o utilizador aprovou o checkpoint 1 e pediu o projeto inteiro de uma vez, com
+ajustes depois da revisão global. Os checkpoints 2–4 foram feitos juntos:
+[gravação do percurso completo](percurso-completo/duplex-percurso-completo.mp4),
+[folha de contacto](percurso-completo/contact.png).
+
+Ajustes ao plano feitos durante a construção, por razões do modelo:
+
+- **Escada.** A laje do piso 1 só abre o vazio a partir de y = −0,30 m; antes disso a altura
+  livre sobre os degraus é inferior a 1,55 m. A câmara sobe sob a laje e só se eleva dentro do
+  vazio. Fica registado como reforço da pendência da escada no `DECISION_LOG.md`.
+- **Teto inclinado do piso 1.** Desce a 1,90 m nas fachadas (4,70 m absolutos). Enquanto a câmara
+  vem de cima, as paredes do piso 1 crescem só até 1,85 m; o teto fecha-se por cima à chegada.
+- **Realismo.** Ficou em tempo real melhorado (sol com sombras, céu, luzes de área do master);
+  a luz de Cycles cozida fica como opção para a revisão.
+
 Método do vídeo de referência a adotar a partir do checkpoint 2: opções de efeito gravadas em
 vídeo em vez de descritas, e nota 0–10 por divisão dada por um avaliador independente (thread
 filha noutro modelo), iterando até ≥ 8.
