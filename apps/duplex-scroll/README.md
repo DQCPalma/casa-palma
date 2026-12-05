@@ -138,7 +138,7 @@ exportadas; usa-se o albedo calculado no Cycles como cor de base.
 
 ## Privacidade e publicação
 
-A página mostra uma casa privada. O código fica no repositório privado (sem GitHub Pages).
+A página mostra uma casa privada. Desde 05-12-2026 o repositório GitHub é público, por decisão do utilizador (sem GitHub Pages).
 
 Por decisão do utilizador (26-11-2026), para a mostrar à arquiteta de interiores, está publicada em
 https://casa-palma.duplex-scroll.workers.dev. Desde 05-12-2026, por decisão do utilizador, o acesso é livre (sem palavra-passe); o Worker (`deploy/worker.js`)

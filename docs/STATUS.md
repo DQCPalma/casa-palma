@@ -1,6 +1,6 @@
 # Estado atual — Revisão 7 publicada / 5 dezembro 2026
 
-A revisão 7 está publicada em https://casa-palma.duplex-scroll.workers.dev (acesso livre desde 05-12, com noindex) e a app local em `apps/duplex-scroll` serve exatamente a revisão 7 (`python apps/duplex-scroll/tools/serve.py 8731` → http://127.0.0.1:8731/). O GitHub privado tem o código, os documentos e, via Git LFS, os fotogramas e o MP4 da revisão 7; num clone ou worktree novo corre `git lfs pull`. [Nota](../history/summaries/2026-12-05-revisao-7-publicada.md).
+A revisão 7 está publicada em https://casa-palma.duplex-scroll.workers.dev (acesso livre desde 05-12, com noindex) e a app local em `apps/duplex-scroll` serve exatamente a revisão 7 (`python apps/duplex-scroll/tools/serve.py 8731` → http://127.0.0.1:8731/). O GitHub (público desde 05-12) tem o código, os documentos e, via Git LFS, os fotogramas e o MP4 da revisão 7; num clone ou worktree novo corre `git lfs pull`. [Nota](../history/summaries/2026-12-05-revisao-7-publicada.md).
 
 ---
 # Estado atual — Landing page de scroll · revisão 7 entregue / 27 novembro 2026
