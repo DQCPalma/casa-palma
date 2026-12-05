@@ -141,9 +141,8 @@ exportadas; usa-se o albedo calculado no Cycles como cor de base.
 A página mostra uma casa privada. O código fica no repositório privado (sem GitHub Pages).
 
 Por decisão do utilizador (26-11-2026), para a mostrar à arquiteta de interiores, está publicada em
-https://casa-palma.duplex-scroll.workers.dev, atrás de nome e palavra-passe. Um Worker da Cloudflare (`deploy/worker.js`)
-recusa qualquer ficheiro sem credenciais, e marca tudo como `noindex`. As credenciais são segredos
-do Worker (`SITE_USER`, `SITE_PASSWORD`) e não estão no repositório.
+https://casa-palma.duplex-scroll.workers.dev. Desde 05-12-2026, por decisão do utilizador, o acesso é livre (sem palavra-passe); o Worker (`deploy/worker.js`)
+serve os ficheiros e marca tudo como `noindex`. Os segredos antigos `SITE_USER`/`SITE_PASSWORD` já não são usados.
 
 ```bash
 python apps/duplex-scroll/tools/deploy.py                        # publicar a versão atual
