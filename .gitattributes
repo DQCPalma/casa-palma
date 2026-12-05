@@ -19,3 +19,5 @@
 # Preserve recovered source bytes exactly, including original line endings.
 apps/legacy-site/** -text
 *.csv text eol=lf
+apps/duplex-scroll/assets/cycles/** filter=lfs diff=lfs merge=lfs -text
+docs/duplex-scroll/revisao-7/*.mp4 filter=lfs diff=lfs merge=lfs -text

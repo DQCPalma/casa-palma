@@ -52,3 +52,10 @@ model/visual-v19/originals/
 model/visual-v20/originals/
 model/visual-v21/originals/
 model/visual-v22/originals/
+
+# Ambiente local do Cloudroom (não versionar)
+.cloudroom/
+
+# Vídeos das revisões: só a revisão atual vai para o Git LFS; os anteriores ficam locais
+docs/duplex-scroll/**/*.mp4
+!docs/duplex-scroll/revisao-7/*.mp4

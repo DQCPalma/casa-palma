@@ -972,7 +972,8 @@
     "plan_script": "scripts/cad/duplex_scroll_plan.py",
     "tris_exported": 2170000,
     "textures": "CC0 Poly Haven; Poliigon do master não exportadas",
-    "status": "visual_study_full_journey_awaiting_user_review",
+    "status": "visual_study_full_journey_reviewed_and_revised",
+    "review_score": 6,
     "limits": [
       "Estudo de visualização; não é aprovação técnica nem execução.",
       "Mobiliário simplificado e plantas mais ralas do que no master.",
@@ -982,6 +983,271 @@
     ],
     "checkpoint_1_recording": "docs/duplex-scroll/checkpoint-1/duplex-checkpoint-1.mp4",
     "journey": "apps/duplex-scroll/src/journey.js",
-    "vegetation": "40 % dos ramos, simplificados até ~1 M triângulos"
+    "vegetation": "40 % dos ramos, simplificados até ~1 M triângulos",
+    "revision_2": {
+      "status": "visual_study_revision_2_reviewed",
+      "review_score": 7.5,
+      "segments": 35,
+      "journey_units": 110.1,
+      "p0_view_order": {
+        "wc_criancas": [
+          "janela",
+          "duche e lavatório"
+        ],
+        "suite": [
+          "parede em frente à cama",
+          "cama e cabeceira"
+        ]
+      },
+      "p1_order": [
+        "último degrau à direita",
+        "sala e cozinha com varrimento de materiais conjunto",
+        "cozinha",
+        "WC social",
+        "escritório",
+        "terraço"
+      ],
+      "terrace_order": [
+        "banco em L",
+        "bancada do grelhador",
+        "piscina",
+        "piscina, terraço e interior do piso 1"
+      ],
+      "tris_exported": 4300405,
+      "materials": "Texturas CC0 do Poly Haven com relevo triplanar; oclusão ambiente calculada no Cycles por vértice e aplicada no three.js.",
+      "vegetation": "50 % dos ramos, simplificados até cerca de 1,3 M de triângulos.",
+      "recording": "docs/duplex-scroll/revisao-2/duplex-revisao-2.mp4",
+      "recording_sha256": "DDE2ADF82C9DB00F5D54C40324A4FA9F35AC157C4B0CE9EAD61EA58756EEAD70",
+      "recording_frames": 4365,
+      "recording_fps": 30,
+      "recording_resolution": [1920, 1080],
+      "recording_duration_s": 145.5,
+      "contact_sheet": "docs/duplex-scroll/revisao-2/contact.png",
+      "limits": [
+        "Estudo visual com luz em tempo real e sombras de contacto pré-calculadas.",
+        "Os tecidos simulados em algodão foram simplificados a 45 % dos triângulos.",
+        "As hipóteses geométricas e as pendências do master v34 continuam em aberto."
+      ]
+    },
+    "revision_3": {
+      "status": "visual_study_revision_3_awaiting_user_review",
+      "previous_revision_review_score": 7.5,
+      "segments": 33,
+      "journey_units": 110.1,
+      "tris_exported": 4191967,
+      "hidden_render_meshes_skipped": 7,
+      "materials": "Albedo calculado pelo Cycles a partir do Master v34; texturas CC0 do Poly Haven usadas como detalhe de veio, trama e relevo; reflexos locais para superfícies polidas.",
+      "flicker_fixes": [
+        "Cobertura subpixel e separação em profundidade reforçadas nas linhas das plantas.",
+        "Poché contínuo nas paredes cortadas e máscaras das divisões dilatadas para evitar frestas.",
+        "Volumes auxiliares ocultos no render excluídos da exportação.",
+        "Movimento das folhas da entrada e do WC das crianças controlado pelo percurso."
+      ],
+      "terrace_stops": [
+        "banco em L",
+        "bancada do grelhador",
+        "plano geral com piscina, terraço e sala do piso 1"
+      ],
+      "recording": "docs/duplex-scroll/revisao-3/duplex-revisao-3.mp4",
+      "recording_sha256": "2F4E39637B050DD0F30AF57FB39B1C4D80A6334CBE833E3373F6B499A445C6DA",
+      "recording_frames": 4365,
+      "recording_fps": 30,
+      "recording_resolution": [1920, 1080],
+      "recording_duration_s": 145.5,
+      "contact_sheet": "docs/duplex-scroll/revisao-3/contact.png",
+      "verification": "O MP4 foi relido no sequenciador do Blender, que confirmou 4365 frames a 30 fps; dez frames distribuídos pelo ficheiro foram extraídos para QA.",
+      "limits": [
+        "Estudo visual em tempo real; não é aprovação técnica nem projeto de execução.",
+        "As hipóteses geométricas e as pendências do Master v34 continuam em aberto.",
+        "Página privada; não publicar sem decisão expressa."
+      ]
+    },
+    "revision_4": {
+      "status": "visual_study_revision_4_awaiting_user_review",
+      "previous_revision_review_score": 7.5,
+      "target_review_score": 9,
+      "segments": 30,
+      "journey_units": 109.3,
+      "lighting": {
+        "solar": "Sol baixo e quente nos dois pisos, com preenchimento nos vãos.",
+        "artificial": "Emissores das luminárias existentes e calha de cozinha contínua. Luz de teto do WC social abaixo da cobertura.",
+        "ambient_occlusion": "Oclusão por vértice só na iluminação indireta, atenuada por material."
+      },
+      "stairs": {
+        "camera": "Curva contínua parametrizada por distância, do corredor ao vazio da laje.",
+        "samples_verified": 15001,
+        "clearance_status": "pending_validation"
+      },
+      "comparison": "docs/duplex-scroll/revisao-4/comparativo.jpg",
+      "recording": {
+        "path": "docs/duplex-scroll/revisao-4/duplex-revisao-4.mp4",
+        "sha256": "93C17FD03E946D2A5F59F085378E10FC88BE3C838C26E8310BA584CF34D96DC9",
+        "frames": 4365,
+        "fps": 30,
+        "resolution": [1920, 1080],
+        "duration_s": 145.5,
+        "decoded_samples": 21
+      },
+      "verification": "Chrome com RTX 4090, percurso amostrado em 15 001 posições, gestos nos dois sentidos em emulação tátil do ecrã interior do Fold e descodificação do MP4 no Blender.",
+      "preview": "private_cloudroom_connect",
+      "higgsfield": "Workspace inacessível no CLI. Render em Three.js na RTX 4090."
+    },
+    "performance_2026_11_25": {
+      "status": "optimized_awaiting_user_review",
+      "request": "A página abria e fazia scroll muito devagar; pedido de navegação o mais fluida possível.",
+      "machine": "RTX 4090, ecrã 3840 × 2160 a 150 %, 240 Hz",
+      "before": {
+        "ready_s": [
+          37,
+          53
+        ],
+        "shader_compile_s": 44,
+        "frame_ms_avg": 31.5,
+        "frame_ms_max": 45.9
+      },
+      "after": {
+        "ready_s": 7.5,
+        "scroll_frames": 13157,
+        "scroll_p99_ms": 12.5,
+        "frames_over_16_7_ms": 13,
+        "pixel_ratio_4k": [
+          1.4,
+          1.45
+        ]
+      },
+      "changes": [
+        "Conjunto fixo de 8 luzes de área + 3 de ponto alimentado pelas luzes do master mais importantes junto aos olhos; ?capture usa as 38.",
+        "Desenho só quando o scroll muda; sombra do sol refeita só quando muda o que a projeta.",
+        "Piso 0 não é desenhado quando a câmara está no piso 1 (verificado píxel a píxel).",
+        "Resolução calibrada no arranque e ajustada durante o scroll.",
+        "Arestas do traço com chaves numéricas, resultado idêntico ao three.js e 2,7× mais rápido.",
+        "Correção do NaN do percurso em três posições do scroll."
+      ],
+      "fidelity": "Luminância média a 0,3–3,1 % da versão com as 38 luzes nas 15 paragens.",
+      "calibration_fix": "Calibração sem bloquear o browser (um frame de cada vez, máximo 4 s); servidor local tools/serve.py sem cache.",
+      "unchanged": [
+        "Master v34",
+        "percurso e paragens",
+        "geometria exportada",
+        "gravação da revisão 3"
+      ]
+    },
+    "publication_2026_11_26": {
+      "status": "published_password_protected",
+      "decision": "Decisão expressa do utilizador: publicar para mostrar à arquiteta de interiores.",
+      "url": "https://casa-palma.duplex-scroll.workers.dev",
+      "host": "Cloudflare Workers com ficheiros estáticos (deploy/worker.js, deploy/wrangler.jsonc)",
+      "protection": "HTTP Basic em todos os ficheiros; noindex; credenciais como segredos do Worker, fora do repositório",
+      "deploy": "apps/duplex-scroll/tools/deploy.py",
+      "files_published": 76,
+      "verified": "401 sem credenciais e com palavra-passe errada; 200 com credenciais; tools/ e README 404; Chrome real pronto em 9,4 s",
+      "mobile_profile": "Perfil leve automático em ecrãs táteis: 4 + 2 luzes, sombra 2048, texturas até 1024 px, resolução mínima 0,5×, 60 fps; ?diag para diagnóstico",
+      "mobile_confirmed_by_user": "A visita publicada abriu no Samsung Fold."
+    },
+    "revision_5": {
+      "status": "visual_study_revision_5_awaiting_user_review",
+      "source": "23 renders do Vizmaker (Nano Banana 2.1) sobre 20 enquadramentos da revisão 4; usadas só como referência de aparência",
+      "geometry_changed": false,
+      "method": "Passe de identificação de materiais e cor média Lab por material; grade global ajustada e resíduo corrigido por material",
+      "color_distance_mean": {
+        "revision_4": 12.5,
+        "revision_5": 8.0
+      },
+      "new_texture": "apps/duplex-scroll/assets/tex/travertine_009 (ambientCG Travertine009, CC0)",
+      "ignored_from_renders": [
+        "mar",
+        "guarda de vidro",
+        "roupa de cama",
+        "livros e objetos soltos"
+      ],
+      "frames_for_vizmaker": "docs/duplex-scroll/vizmaker/enquadramentos",
+      "comparison": "docs/duplex-scroll/revisao-5/comparativo.jpg",
+      "recording": {
+        "path": "docs/duplex-scroll/revisao-5/duplex-revisao-5.mp4",
+        "sha256": "4143E19C9DE31BAE78311CC443202B3C808A5EF8ACD970085C54ADA84F783B8D",
+        "frames": 4365,
+        "fps": 30,
+        "resolution": [
+          1920,
+          1080
+        ],
+        "duration_s": 145.5
+      },
+      "limits": [
+        "Estudo visual em tempo real, sem iluminação global de render fotográfica.",
+        "As hipóteses geométricas e as pendências do Master v34 continuam em aberto.",
+        "Página privada; não publicar sem decisão expressa."
+      ]
+    },
+    "revision_6": {
+      "status": "visual_study_revision_6_awaiting_user_review",
+      "reference_views": 20,
+      "geometry_changed": false,
+      "source_blend_sha256": "68bdd9efe25d6c51e7450697f75f97ae3736a689dba3770c709a16b4e7235a95",
+      "method": "Master v34 com a câmara da visita. Materiais, luz e cor calibrados com as referências Vizmaker. Posição aberta das folhas da entrada e do WC infantil na cena de render.",
+      "cycles": {
+        "engine": "Cycles/OptiX",
+        "samples": 64,
+        "frames": 3118,
+        "movement_frame_ranges": [[486, 1794], [2421, 4229]],
+        "crossfade_frames": [18, 18, 30]
+      },
+      "comparison": "docs/duplex-scroll/revisao-6/comparativo.jpg",
+      "recording": {
+        "path": "docs/duplex-scroll/revisao-6/duplex-revisao-6.mp4",
+        "sha256": "1666c69840336d340f783fd451f373dce1b0a866732627420bfafd007f5f1bee",
+        "codec": "H.264",
+        "frames": 4365,
+        "fps": 30,
+        "resolution": [1920, 1080],
+        "duration_s": 145.5,
+        "decoded_samples": 22
+      },
+      "web_frames_resolution": [1600, 900],
+      "preview": "private_cloudroom_connect",
+      "preview_url": "https://ecesndc6hp--8734.cloudroom.run/",
+      "verification": "Chrome com rato e emulação tátil Fold. 14 posições da câmara coincidem com a exportação. MP4 com avanço direto para o final testado no Chrome. Prévia devolve 401 sem sessão.",
+      "limits": [
+        "A planta inicial, a subida pelo vazio e a montagem do piso 1 usam Three.js.",
+        "O estudo visual mantém as pendências técnicas do Master v34."
+      ]
+    },
+    "revision_7": {
+      "status": "visual_study_revision_7_awaiting_user_review",
+      "previous_revision_review_score": 8,
+      "geometry_changed": false,
+      "camera_source": "Exportação da revisão 6, fotogramas de movimento 0–4229",
+      "appearance": "Mapas extraídos de amostras Vizmaker para pavimento, travertino, tecidos e carvalho. Ondulação, refração e luz na piscina. Paleta das folhas amostrada do Vizmaker.",
+      "pilot_comparison": "docs/duplex-scroll/revisao-7/comparativo-piloto.jpg",
+      "cycles_completed_at": "2026-11-27T05:49:28+00:00",
+      "recording": {
+        "path": "docs/duplex-scroll/revisao-7/duplex-revisao-7.mp4",
+        "sha256": "7de83f9dc71fbc2d7736e50d2db572e1c3e16b8c5bd188f7653107b23064c0d2",
+        "codec": "H.264",
+        "frames": 4365,
+        "fps": 30,
+        "resolution": [2560, 1440],
+        "duration_s": 145.5,
+        "decoded_samples": 22
+      },
+      "render_target": {
+        "resolution": [2560, 1440],
+        "fps": 30,
+        "cycles_frames": 3118,
+        "samples": 96,
+        "shutter_frames": 0.28,
+        "denoiser": "Open Image Denoise com albedo e normais",
+        "intermediate_format": "PNG"
+      },
+      "web": {
+        "frames": 3118,
+        "resolution": [1920, 1080],
+        "preview_groups": 197,
+        "frames_per_group": 16
+      },
+      "preview": "private_cloudroom_connect",
+      "preview_url": "https://ecesndc6hp--8735.cloudroom.run/",
+      "verification": "Scroll nos dois sentidos no Chrome e perfil leve em emulação tátil Fold. 14 posições da câmara coincidem com a exportação. Três transições e avanço direto para 140 s confirmados. Página e ficheiros devolvem 401 sem sessão."
+    }
   }
 }

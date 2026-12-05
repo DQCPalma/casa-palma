@@ -24,6 +24,16 @@ html, body {
   display: block;
 }
 
+/* frames Cycles do mesmo percurso, por cima do 3D (src/photo.js) */
+#photo {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  opacity: 0;
+}
+
 #sheet {
   position: fixed;
   inset: 0;
@@ -143,6 +153,38 @@ html, body {
 }
 
 .scroll { height: 1000vh; }
+
+.gpu-off {
+  position: fixed;
+  top: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(620px, calc(100vw - 48px));
+  padding: 16px 20px;
+  background: var(--paper);
+  border: 1px solid var(--ink);
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--ink);
+  z-index: 20;
+}
+.gpu-off strong { display: block; margin-bottom: 4px; font-family: var(--serif); font-size: 17px; font-weight: normal; }
+.gpu-off code { font-size: 12px; }
+
+.diag {
+  position: fixed;
+  right: 8px;
+  bottom: 8px;
+  max-width: calc(100vw - 16px);
+  margin: 0;
+  padding: 6px 8px;
+  background: rgba(23, 22, 20, 0.78);
+  color: #f1ece2;
+  font: 11px/1.4 ui-monospace, Consolas, monospace;
+  white-space: pre-wrap;
+  pointer-events: none;
+  z-index: 30;
+}
 
 body.capture .hint,
 body.capture .loader { display: none; }

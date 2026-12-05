@@ -13,15 +13,20 @@ O que faz:
   da escada do piso 0), senão pelo centro Z de cada objeto (P0 < 2,50 m);
 - classifica `arch` (paredes V08_CAD_*_W*, lajes, cobertura), `veg` (folhagem) e `furn`;
 - junta por (piso, tipo, material principal) para poucos draw calls;
-- simplifica o mobiliário acima de 15 k triângulos até ~1,15 M no total;
-- folhagem (~10,9 M triângulos): mantém 40 % dos ramos, escolhidos por hash do nome
-  (determinístico), e simplifica-os até ~1 M triângulos;
+- conserva as pregas e os debruns do mobiliário e refina os arredondamentos de peças estofadas;
+- folhagem (~10,9 M triângulos): mantém 50 % dos ramos, escolhidos por hash do nome
+  (determinístico), e simplifica-os até ~1,3 M triângulos;
+- subdivide arestas longas (paredes, lajes, painéis) e calcula no Cycles (GPU) a oclusão
+  ambiente por vértice, guardada no atributo de cor "AO" e exportada como COLOR_0;
 - copia a laje do piso 1 para o grupo do piso 0 como teto, porque na direção A o piso 1
   começa ao lado na folha;
 - NÃO embebe imagens: as texturas Poliigon não são CC0. Guarda a cor média de cada uma.
+  A cor de base que a página usa é o albedo calculado no Cycles, acrescentado depois por
+  scripts/blender_albedo_duplex_scroll.py (correr a seguir a este export).
 
 Saídas: p0.glb, p1.glb, materials.json, lights.json, export-report.json.
 """
+import bmesh
 import bpy
 import json
 import math
@@ -41,14 +46,17 @@ TEX_DIRS = argv[1:]
 OUT.mkdir(parents=True, exist_ok=True)
 
 P0_TOP = 2.50
-NONARCH_BUDGET = 1_150_000
-SMALL_BUCKET = 15_000
 MIN_RATIO = 0.03
 VEGETATION = ("olive_leaf", "flower", "stem", "branch", "leaf_", "foliage", "_leaf", "bark")
 # Vegetação: ~10,9 M triângulos no master. Mantém-se uma fração determinística dos ramos
 # (por nome) e simplifica-se o resto até ao orçamento próprio.
-VEG_KEEP = 0.40
-VEG_BUDGET = 1_000_000
+VEG_KEEP = 0.50
+VEG_BUDGET = 1_300_000
+# Oclusão ambiente calculada no Cycles e guardada por vértice (atributo de cor "AO").
+# As superfícies grandes são subdivididas antes, para a sombra de contacto ter resolução.
+AO_SAMPLES = 96
+AO_DISTANCE = 0.9
+DENSIFY = {"arch": 0.22, "furn": 0.35, "ceiling": 0.22}
 
 
 def keep_vegetation(name, index):
@@ -69,6 +77,13 @@ for d in TEX_DIRS:
     except Exception as exc:  # pragma: no cover - diagnóstico
         print("[export] find_missing_files falhou", d, exc)
 
+soft_edges = 0
+for obj in bpy.data.objects:
+    if any(name in obj.name.lower() for name in ("sofa_", "chair_", "task_", "lounge_", "chaise_", "desk_top", "dining_top")):
+        for mod in obj.modifiers:
+            if mod.type == "BEVEL" and mod.width >= 0.004 and mod.segments < 8:
+                mod.segments = 8
+                soft_edges += 1
 dg = bpy.context.evaluated_depsgraph_get()
 
 
@@ -91,6 +106,9 @@ skipped_tris = 0
 count = 0
 lights = []
 collected = []  # (mesh, floor, kind, primary, tris, ceiling?)
+hidden = []
+mirrored = 0
+piping = {}
 
 # Fase 1: só ler o depsgraph. Nada é ligado à cena enquanto se itera, para não o invalidar.
 for inst in dg.object_instances:
@@ -115,7 +133,21 @@ for inst in dg.object_instances:
     if ob.type != "MESH":
         continue
     orig = ob.original
+    if orig.hide_render:
+        hidden.append(orig.name)
+        continue
+    # A trama do tapete é representada na sua base com mapas filtrados na página.
+    if orig.name == "V19_rug_yarn":
+        continue
     mats = [s.material for s in orig.material_slots]
+    if "_welt" in orig.name or orig.name in {"V19_rug_back", "V20_office_rug"}:
+        if mats and mats[0]:
+            name = mats[0].name + ("_piping" if "_welt" in orig.name else "_rug_weave")
+            if name not in piping:
+                detail = mats[0].copy()
+                detail.name = name
+                piping[name] = detail
+            mats[0] = piping[name]
     me_eval = ob.data
     tris = sum(len(p.vertices) - 2 for p in me_eval.polygons)
     if tris == 0:
@@ -139,6 +171,9 @@ for inst in dg.object_instances:
     kind = "veg" if veg else kind_of(orig)
     mesh = bpy.data.meshes.new_from_object(ob, preserve_all_data_layers=False, depsgraph=dg)
     mesh.transform(mw)
+    if mw.to_3x3().determinant() < 0:
+        mesh.flip_normals()
+        mirrored += 1
     # materiais ligados ao objeto não vêm com a malha: repor os efetivos, slot a slot
     mesh.materials.clear()
     for m in mats:
@@ -156,14 +191,15 @@ print(f"[export] recolhidos {count}; folhagem excluída {skipped_veg} obj / {ski
 # Fase 2: criar objetos temporários, já fora da iteração.
 tmp_col = bpy.data.collections.new("CP_EXPORT_TMP")
 scene.collection.children.link(tmp_col)
+ceiling_keys = set()
 for i, (mesh, floor, kind, primary, tris, is_ceiling) in enumerate(collected):
     new = bpy.data.objects.new(f"cp_{floor}_{kind}_{i}", mesh)
     tmp_col.objects.link(new)
     buckets[(floor, kind, primary)].append((new, tris))
     if is_ceiling:
-        ceil = bpy.data.objects.new(f"cp_P0_ceiling_{i}", mesh.copy())
-        tmp_col.objects.link(ceil)
-        buckets[("P0", "ceiling", primary)].append((ceil, tris))
+        # o teto do piso 0 é copiado do grupo da laje do piso 1 só depois do cálculo da
+        # oclusão: duas superfícies coincidentes durante o cálculo ficariam negras
+        ceiling_keys.add((floor, kind, primary))
 
 # Juntar por grupo.
 joined = []
@@ -182,20 +218,15 @@ for key, items in buckets.items():
     joined.append((key, target, tris))
 print(f"[export] {len(joined)} grupos após junção ({time.time()-t0:.0f}s)")
 
-# Orçamento: simplificar só grupos não-arquitetónicos grandes.
-big = [(k, o, t) for k, o, t in joined if k[1] == "furn" and t > SMALL_BUCKET]
-small_tris = sum(t for k, o, t in joined if not (k[1] == "furn" and t > SMALL_BUCKET) and k[1] in ("furn", "ceiling"))
-big_tris = sum(t for _, _, t in big)
-ratio_all = min(1.0, max(MIN_RATIO, (NONARCH_BUDGET - small_tris) / max(1, big_tris)))
+# Simplificação da folhagem, após separar o mobiliário.
+ratio_all = 1.0
 veg_tris = sum(t for k, o, t in joined if k[1] == "veg")
 ratio_veg = min(1.0, max(MIN_RATIO, VEG_BUDGET / max(1, veg_tris)))
 print(f"[export] vegetação mantida: {veg_tris/1e6:.2f} M tris -> rácio {ratio_veg:.3f}", flush=True)
 report_groups = []
 for key, ob, tris in joined:
     r = 1.0
-    if key[1] == "furn" and tris > SMALL_BUCKET and ratio_all < 1.0:
-        r = max(MIN_RATIO, ratio_all)
-    elif key[1] == "veg" and ratio_veg < 1.0:
+    if key[1] == "veg" and ratio_veg < 1.0:
         r = ratio_veg
     if r < 1.0:
         mod = ob.modifiers.new("cp_decimate", "DECIMATE")
@@ -206,7 +237,73 @@ for key, ob, tris in joined:
     out_tris = sum(len(p.vertices) - 2 for p in ob.data.polygons)
     report_groups.append({"floor": key[0], "kind": key[1], "material": key[2],
                           "tris_in": tris, "tris_out": out_tris, "ratio": round(r, 4)})
-print(f"[export] simplificação: rácio {ratio_all:.3f} nos grupos grandes ({time.time()-t0:.0f}s)")
+print(f"[export] simplificação feita ({time.time()-t0:.0f}s)", flush=True)
+
+
+# ---------------------------------------------------------------- densificar e calcular a oclusão
+def densify(ob, max_len):
+    """Subdividir arestas mais longas do que max_len (paredes, lajes, painéis de roupeiro)."""
+    bm = bmesh.new()
+    bm.from_mesh(ob.data)
+    for _ in range(7):
+        longs = [e for e in bm.edges if e.calc_length() > max_len]
+        if not longs:
+            break
+        bmesh.ops.subdivide_edges(bm, edges=longs, cuts=1, use_grid_fill=False)
+        bmesh.ops.triangulate(bm, faces=bm.faces[:])
+    bm.to_mesh(ob.data)
+    bm.free()
+
+
+for key, ob, _ in joined:
+    if key[1] in DENSIFY:
+        densify(ob, DENSIFY[key[1]])
+print(f"[export] densificado ({time.time()-t0:.0f}s)", flush=True)
+
+# só os objetos exportados entram no cálculo; o master fica fora (excluído da camada de vista)
+for lc in bpy.context.view_layer.layer_collection.children:
+    if lc.collection is not tmp_col:
+        lc.exclude = True
+for key, ob, _ in joined:
+    me = ob.data
+    for a in list(me.color_attributes):
+        me.color_attributes.remove(a)
+    ca = me.color_attributes.new(name="AO", type="BYTE_COLOR", domain="POINT")
+    me.color_attributes.active_color = ca
+    me.color_attributes.render_color_index = me.color_attributes.active_color_index
+
+prefs = bpy.context.preferences.addons["cycles"].preferences
+try:
+    prefs.compute_device_type = "OPTIX"
+    prefs.get_devices()
+    for dv in prefs.devices:
+        dv.use = dv.type == "OPTIX"
+    scene.cycles.device = "GPU"
+except Exception as exc:  # sem GPU: CPU, mais lento
+    print("[export] sem OptiX:", exc)
+scene.render.engine = "CYCLES"
+scene.cycles.samples = AO_SAMPLES
+if scene.world is None:
+    scene.world = bpy.data.worlds.new("CP_BAKE_WORLD")
+scene.world.light_settings.distance = AO_DISTANCE
+objs = [ob for _, ob, _ in joined]
+for o in bpy.context.view_layer.objects:
+    o.select_set(o in objs)
+bpy.context.view_layer.objects.active = objs[0]
+with bpy.context.temp_override(active_object=objs[0], object=objs[0], selected_objects=objs,
+                               selected_editable_objects=objs):
+    bpy.ops.object.bake(type="AO", target="VERTEX_COLORS", use_clear=True)
+print(f"[export] oclusão calculada no Cycles em {len(objs)} grupos ({time.time()-t0:.0f}s)", flush=True)
+
+# teto do piso 0 = cópia, já com oclusão, da laje do piso 1 (face de baixo vê o piso 0)
+for key, ob, tris in list(joined):
+    if key in ceiling_keys:
+        ceil = bpy.data.objects.new(f"P0__ceiling__{key[2]}", ob.data.copy())
+        tmp_col.objects.link(ceil)
+        ceil["cp_floor"], ceil["cp_kind"], ceil["cp_material"] = "P0", "ceiling", key[2]
+        joined.append((("P0", "ceiling", key[2]), ceil, tris))
+        report_groups.append({"floor": "P0", "kind": "ceiling", "material": key[2],
+                              "tris_in": tris, "tris_out": sum(len(p.vertices) - 2 for p in ceil.data.polygons), "ratio": 1.0})
 
 
 # Metadados de materiais.
@@ -278,18 +375,24 @@ for floor in ("P0", "P1"):
     bpy.context.view_layer.objects.active = objs[0]
     path = OUT / f"{floor.lower()}.glb"
     bpy.ops.export_scene.gltf(
-        filepath=str(path), export_format="GLB", use_selection=True, export_apply=True,
+        filepath=str(path), export_format="GLB", use_selection=True, use_active_scene=True, export_apply=True,
         export_yup=True, export_materials="EXPORT", export_image_format="NONE",
         export_draco_mesh_compression_enable=True, export_draco_mesh_compression_level=6,
+        export_draco_position_quantization=18, export_draco_normal_quantization=12,
         export_extras=True, export_lights=False, export_cameras=False,
         export_normals=True, export_texcoords=True, export_tangents=False,
+        export_vertex_color="ACTIVE",
     )
     print(f"[export] {path} {path.stat().st_size/1e6:.1f} MB ({time.time()-t0:.0f}s)")
 
 (OUT / "materials.json").write_text(json.dumps(materials, indent=1, ensure_ascii=False), encoding="utf-8")
 (OUT / "lights.json").write_text(json.dumps(lights, indent=1), encoding="utf-8")
+for (key, ob, _), g in zip(joined, report_groups):  # triângulos finais, já densificados
+    g["tris_out"] = sum(len(p.vertices) - 2 for p in ob.data.polygons)
 report = {
     "source_blend": bpy.data.filepath, "scene": scene.name, "objects_collected": count,
+    "hidden_render_meshes_skipped": hidden, "mirrored_meshes_corrected": mirrored,
+    "furniture_bevels_refined": soft_edges,
     "vegetation_skipped": {"objects": skipped_veg, "tris": skipped_tris},
     "decimate_ratio_big_groups": round(ratio_all, 4),
     "vegetation_kept_fraction": VEG_KEEP,

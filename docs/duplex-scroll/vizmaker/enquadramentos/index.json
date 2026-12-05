@@ -1,0 +1,753 @@
+{
+ "size": [
+  2560,
+  1440
+ ],
+ "video": "revisao-4",
+ "items": [
+  {
+   "n": 1,
+   "file": "001_ligacao_entrada-hall_0m14.6s.jpg",
+   "kind": "ligacao",
+   "name": "entrada-hall",
+   "p": 0.09277,
+   "video_s": 14.58
+  },
+  {
+   "n": 2,
+   "file": "002_ligacao_entrada-hall_0m15.9s.jpg",
+   "kind": "ligacao",
+   "name": "entrada-hall",
+   "p": 0.10229,
+   "video_s": 15.92
+  },
+  {
+   "n": 3,
+   "file": "003_ligacao_entrada-hall_0m17.1s.jpg",
+   "kind": "ligacao",
+   "name": "entrada-hall",
+   "p": 0.11061,
+   "video_s": 17.09
+  },
+  {
+   "n": 4,
+   "file": "004_ligacao_entrada-hall_0m18.3s.jpg",
+   "kind": "ligacao",
+   "name": "entrada-hall",
+   "p": 0.11894,
+   "video_s": 18.27
+  },
+  {
+   "n": 5,
+   "file": "005_ligacao_hall--quarto-criancas_0m19.5s.jpg",
+   "kind": "ligacao",
+   "name": "hall--quarto-criancas",
+   "p": 0.12786,
+   "video_s": 19.52
+  },
+  {
+   "n": 6,
+   "file": "006_ligacao_hall--quarto-criancas_0m20.8s.jpg",
+   "kind": "ligacao",
+   "name": "hall--quarto-criancas",
+   "p": 0.13678,
+   "video_s": 20.78
+  },
+  {
+   "n": 7,
+   "file": "007_ligacao_hall--quarto-criancas_0m22.0s.jpg",
+   "kind": "ligacao",
+   "name": "hall--quarto-criancas",
+   "p": 0.1457,
+   "video_s": 22.04
+  },
+  {
+   "n": 8,
+   "file": "008_paragem_quarto-criancas-a_0m23.4s.jpg",
+   "kind": "paragem",
+   "name": "quarto-criancas-a",
+   "p": 0.15502,
+   "video_s": 23.35
+  },
+  {
+   "n": 9,
+   "file": "009_paragem_quarto-criancas-b_0m24.7s.jpg",
+   "kind": "paragem",
+   "name": "quarto-criancas-b",
+   "p": 0.16468,
+   "video_s": 24.72
+  },
+  {
+   "n": 10,
+   "file": "010_paragem_quarto-criancas-c_0m26.1s.jpg",
+   "kind": "paragem",
+   "name": "quarto-criancas-c",
+   "p": 0.17435,
+   "video_s": 26.08
+  },
+  {
+   "n": 11,
+   "file": "011_ligacao_quarto-criancas--wc-criancas_0m27.4s.jpg",
+   "kind": "ligacao",
+   "name": "quarto-criancas--wc-criancas",
+   "p": 0.1839,
+   "video_s": 27.42
+  },
+  {
+   "n": 12,
+   "file": "012_ligacao_quarto-criancas--wc-criancas_0m28.7s.jpg",
+   "kind": "ligacao",
+   "name": "quarto-criancas--wc-criancas",
+   "p": 0.19305,
+   "video_s": 28.71
+  },
+  {
+   "n": 13,
+   "file": "013_paragem_wc-criancas-a_0m30.1s.jpg",
+   "kind": "paragem",
+   "name": "wc-criancas-a",
+   "p": 0.20267,
+   "video_s": 30.07
+  },
+  {
+   "n": 14,
+   "file": "014_paragem_wc-criancas-b_0m31.7s.jpg",
+   "kind": "paragem",
+   "name": "wc-criancas-b",
+   "p": 0.21409,
+   "video_s": 31.68
+  },
+  {
+   "n": 15,
+   "file": "015_paragem_wc-criancas-c_0m33.3s.jpg",
+   "kind": "paragem",
+   "name": "wc-criancas-c",
+   "p": 0.22551,
+   "video_s": 33.29
+  },
+  {
+   "n": 16,
+   "file": "016_ligacao_wc-criancas--suite-tv_0m34.6s.jpg",
+   "kind": "ligacao",
+   "name": "wc-criancas--suite-tv",
+   "p": 0.23483,
+   "video_s": 34.6
+  },
+  {
+   "n": 17,
+   "file": "017_ligacao_wc-criancas--suite-tv_0m35.8s.jpg",
+   "kind": "ligacao",
+   "name": "wc-criancas--suite-tv",
+   "p": 0.24367,
+   "video_s": 35.85
+  },
+  {
+   "n": 18,
+   "file": "018_ligacao_wc-criancas--suite-tv_0m37.1s.jpg",
+   "kind": "ligacao",
+   "name": "wc-criancas--suite-tv",
+   "p": 0.25252,
+   "video_s": 37.1
+  },
+  {
+   "n": 19,
+   "file": "019_ligacao_wc-criancas--suite-tv_0m38.3s.jpg",
+   "kind": "ligacao",
+   "name": "wc-criancas--suite-tv",
+   "p": 0.26136,
+   "video_s": 38.34
+  },
+  {
+   "n": 20,
+   "file": "020_ligacao_wc-criancas--suite-tv_0m39.6s.jpg",
+   "kind": "ligacao",
+   "name": "wc-criancas--suite-tv",
+   "p": 0.2702,
+   "video_s": 39.59
+  },
+  {
+   "n": 21,
+   "file": "021_paragem_suite-tv-a_0m40.9s.jpg",
+   "kind": "paragem",
+   "name": "suite-tv-a",
+   "p": 0.27938,
+   "video_s": 40.88
+  },
+  {
+   "n": 22,
+   "file": "022_paragem_suite-tv-b_0m42.0s.jpg",
+   "kind": "paragem",
+   "name": "suite-tv-b",
+   "p": 0.28728,
+   "video_s": 42
+  },
+  {
+   "n": 23,
+   "file": "023_paragem_suite-tv-c_0m43.1s.jpg",
+   "kind": "paragem",
+   "name": "suite-tv-c",
+   "p": 0.29519,
+   "video_s": 43.11
+  },
+  {
+   "n": 24,
+   "file": "024_ligacao_suite-tv--suite-cama_0m44.7s.jpg",
+   "kind": "ligacao",
+   "name": "suite-tv--suite-cama",
+   "p": 0.3065,
+   "video_s": 44.71
+  },
+  {
+   "n": 25,
+   "file": "025_paragem_suite-cama-a_0m46.3s.jpg",
+   "kind": "paragem",
+   "name": "suite-cama-a",
+   "p": 0.31784,
+   "video_s": 46.3
+  },
+  {
+   "n": 26,
+   "file": "026_paragem_suite-cama-b_0m47.5s.jpg",
+   "kind": "paragem",
+   "name": "suite-cama-b",
+   "p": 0.32662,
+   "video_s": 47.54
+  },
+  {
+   "n": 27,
+   "file": "027_paragem_suite-cama-c_0m48.8s.jpg",
+   "kind": "paragem",
+   "name": "suite-cama-c",
+   "p": 0.33541,
+   "video_s": 48.78
+  },
+  {
+   "n": 28,
+   "file": "028_ligacao_suite-cama--wc-suite_0m50.2s.jpg",
+   "kind": "ligacao",
+   "name": "suite-cama--wc-suite",
+   "p": 0.34553,
+   "video_s": 50.21
+  },
+  {
+   "n": 29,
+   "file": "029_ligacao_suite-cama--wc-suite_0m51.6s.jpg",
+   "kind": "ligacao",
+   "name": "suite-cama--wc-suite",
+   "p": 0.35529,
+   "video_s": 51.58
+  },
+  {
+   "n": 30,
+   "file": "030_paragem_wc-suite-a_0m53.0s.jpg",
+   "kind": "paragem",
+   "name": "wc-suite-a",
+   "p": 0.36534,
+   "video_s": 53
+  },
+  {
+   "n": 31,
+   "file": "031_paragem_wc-suite-b_0m54.0s.jpg",
+   "kind": "paragem",
+   "name": "wc-suite-b",
+   "p": 0.37237,
+   "video_s": 53.99
+  },
+  {
+   "n": 32,
+   "file": "032_paragem_wc-suite-c_0m55.0s.jpg",
+   "kind": "paragem",
+   "name": "wc-suite-c",
+   "p": 0.3794,
+   "video_s": 54.98
+  },
+  {
+   "n": 33,
+   "file": "033_ligacao_wc-suite--escada_0m56.4s.jpg",
+   "kind": "ligacao",
+   "name": "wc-suite--escada",
+   "p": 0.38924,
+   "video_s": 56.37
+  },
+  {
+   "n": 34,
+   "file": "034_ligacao_wc-suite--escada_0m57.7s.jpg",
+   "kind": "ligacao",
+   "name": "wc-suite--escada",
+   "p": 0.3988,
+   "video_s": 57.72
+  },
+  {
+   "n": 35,
+   "file": "035_ligacao_wc-suite--escada_0m59.1s.jpg",
+   "kind": "ligacao",
+   "name": "wc-suite--escada",
+   "p": 0.40836,
+   "video_s": 59.06
+  },
+  {
+   "n": 36,
+   "file": "036_ligacao_wc-suite--escada_1m00.4s.jpg",
+   "kind": "ligacao",
+   "name": "wc-suite--escada",
+   "p": 0.41791,
+   "video_s": 60.41
+  },
+  {
+   "n": 37,
+   "file": "037_ligacao_wc-suite--escada_1m01.8s.jpg",
+   "kind": "ligacao",
+   "name": "wc-suite--escada",
+   "p": 0.42747,
+   "video_s": 61.76
+  },
+  {
+   "n": 38,
+   "file": "038_ligacao_wc-suite--escada_1m03.1s.jpg",
+   "kind": "ligacao",
+   "name": "wc-suite--escada",
+   "p": 0.43702,
+   "video_s": 63.11
+  },
+  {
+   "n": 39,
+   "file": "039_ligacao_wc-suite--escada_1m04.5s.jpg",
+   "kind": "ligacao",
+   "name": "wc-suite--escada",
+   "p": 0.44658,
+   "video_s": 64.45
+  },
+  {
+   "n": 40,
+   "file": "040_ligacao_wc-suite--escada_1m05.8s.jpg",
+   "kind": "ligacao",
+   "name": "wc-suite--escada",
+   "p": 0.45614,
+   "video_s": 65.8
+  },
+  {
+   "n": 41,
+   "file": "041_aereo_aereo-overview_1m08.8s.jpg",
+   "kind": "aereo",
+   "name": "aereo-overview",
+   "p": 0.47758,
+   "video_s": 68.82
+  },
+  {
+   "n": 42,
+   "file": "042_aereo_aereo-overview_1m10.5s.jpg",
+   "kind": "aereo",
+   "name": "aereo-overview",
+   "p": 0.48948,
+   "video_s": 70.5
+  },
+  {
+   "n": 43,
+   "file": "043_aereo_aereo-lift_1m13.2s.jpg",
+   "kind": "aereo",
+   "name": "aereo-lift",
+   "p": 0.50869,
+   "video_s": 73.21
+  },
+  {
+   "n": 44,
+   "file": "044_aereo_aereo-lift_1m15.9s.jpg",
+   "kind": "aereo",
+   "name": "aereo-lift",
+   "p": 0.5279,
+   "video_s": 75.92
+  },
+  {
+   "n": 45,
+   "file": "045_aereo_aereo-grow_1m17.2s.jpg",
+   "kind": "aereo",
+   "name": "aereo-grow",
+   "p": 0.53705,
+   "video_s": 77.21
+  },
+  {
+   "n": 46,
+   "file": "046_aereo_aereo-grow_1m18.5s.jpg",
+   "kind": "aereo",
+   "name": "aereo-grow",
+   "p": 0.5462,
+   "video_s": 78.5
+  },
+  {
+   "n": 47,
+   "file": "047_aereo_aereo-descend_1m20.6s.jpg",
+   "kind": "aereo",
+   "name": "aereo-descend",
+   "p": 0.56084,
+   "video_s": 80.56
+  },
+  {
+   "n": 48,
+   "file": "048_aereo_aereo-descend_1m22.6s.jpg",
+   "kind": "aereo",
+   "name": "aereo-descend",
+   "p": 0.57548,
+   "video_s": 82.62
+  },
+  {
+   "n": 49,
+   "file": "049_ligacao_topo-escada--sala-cozinha_1m23.9s.jpg",
+   "kind": "ligacao",
+   "name": "topo-escada--sala-cozinha",
+   "p": 0.58463,
+   "video_s": 83.91
+  },
+  {
+   "n": 50,
+   "file": "050_ligacao_topo-escada--sala-cozinha_1m25.2s.jpg",
+   "kind": "ligacao",
+   "name": "topo-escada--sala-cozinha",
+   "p": 0.59378,
+   "video_s": 85.2
+  },
+  {
+   "n": 51,
+   "file": "051_paragem_sala-cozinha-a_1m26.6s.jpg",
+   "kind": "paragem",
+   "name": "sala-cozinha-a",
+   "p": 0.6034,
+   "video_s": 86.56
+  },
+  {
+   "n": 52,
+   "file": "052_paragem_sala-cozinha-b_1m28.2s.jpg",
+   "kind": "paragem",
+   "name": "sala-cozinha-b",
+   "p": 0.61482,
+   "video_s": 88.17
+  },
+  {
+   "n": 53,
+   "file": "053_paragem_sala-cozinha-c_1m29.8s.jpg",
+   "kind": "paragem",
+   "name": "sala-cozinha-c",
+   "p": 0.62624,
+   "video_s": 89.78
+  },
+  {
+   "n": 54,
+   "file": "054_ligacao_sala-cozinha--cozinha_1m31.1s.jpg",
+   "kind": "ligacao",
+   "name": "sala-cozinha--cozinha",
+   "p": 0.63586,
+   "video_s": 91.14
+  },
+  {
+   "n": 55,
+   "file": "055_ligacao_sala-cozinha--cozinha_1m32.4s.jpg",
+   "kind": "ligacao",
+   "name": "sala-cozinha--cozinha",
+   "p": 0.64501,
+   "video_s": 92.43
+  },
+  {
+   "n": 56,
+   "file": "056_paragem_cozinha-a_1m33.8s.jpg",
+   "kind": "paragem",
+   "name": "cozinha-a",
+   "p": 0.65457,
+   "video_s": 93.77
+  },
+  {
+   "n": 57,
+   "file": "057_paragem_cozinha-b_1m35.1s.jpg",
+   "kind": "paragem",
+   "name": "cozinha-b",
+   "p": 0.66423,
+   "video_s": 95.13
+  },
+  {
+   "n": 58,
+   "file": "058_paragem_cozinha-c_1m36.5s.jpg",
+   "kind": "paragem",
+   "name": "cozinha-c",
+   "p": 0.67389,
+   "video_s": 96.5
+  },
+  {
+   "n": 59,
+   "file": "059_ligacao_cozinha--wc-social_1m37.7s.jpg",
+   "kind": "ligacao",
+   "name": "cozinha--wc-social",
+   "p": 0.68222,
+   "video_s": 97.67
+  },
+  {
+   "n": 60,
+   "file": "060_ligacao_cozinha--wc-social_1m38.8s.jpg",
+   "kind": "ligacao",
+   "name": "cozinha--wc-social",
+   "p": 0.69015,
+   "video_s": 98.79
+  },
+  {
+   "n": 61,
+   "file": "061_paragem_wc-social-a_1m39.9s.jpg",
+   "kind": "paragem",
+   "name": "wc-social-a",
+   "p": 0.69837,
+   "video_s": 99.95
+  },
+  {
+   "n": 62,
+   "file": "062_paragem_wc-social-b_1m40.9s.jpg",
+   "kind": "paragem",
+   "name": "wc-social-b",
+   "p": 0.7054,
+   "video_s": 100.94
+  },
+  {
+   "n": 63,
+   "file": "063_paragem_wc-social-c_1m41.9s.jpg",
+   "kind": "paragem",
+   "name": "wc-social-c",
+   "p": 0.71242,
+   "video_s": 101.93
+  },
+  {
+   "n": 64,
+   "file": "064_ligacao_wc-social--escritorio_1m43.3s.jpg",
+   "kind": "ligacao",
+   "name": "wc-social--escritorio",
+   "p": 0.72187,
+   "video_s": 103.26
+  },
+  {
+   "n": 65,
+   "file": "065_ligacao_wc-social--escritorio_1m44.5s.jpg",
+   "kind": "ligacao",
+   "name": "wc-social--escritorio",
+   "p": 0.73102,
+   "video_s": 104.55
+  },
+  {
+   "n": 66,
+   "file": "066_paragem_escritorio-a_1m45.9s.jpg",
+   "kind": "paragem",
+   "name": "escritorio-a",
+   "p": 0.74053,
+   "video_s": 105.89
+  },
+  {
+   "n": 67,
+   "file": "067_paragem_escritorio-b_1m47.1s.jpg",
+   "kind": "paragem",
+   "name": "escritorio-b",
+   "p": 0.74931,
+   "video_s": 107.13
+  },
+  {
+   "n": 68,
+   "file": "068_paragem_escritorio-c_1m48.4s.jpg",
+   "kind": "paragem",
+   "name": "escritorio-c",
+   "p": 0.7581,
+   "video_s": 108.37
+  },
+  {
+   "n": 69,
+   "file": "069_ligacao_escritorio--terraco-banco-l_1m49.7s.jpg",
+   "kind": "ligacao",
+   "name": "escritorio--terraco-banco-l",
+   "p": 0.76725,
+   "video_s": 109.66
+  },
+  {
+   "n": 70,
+   "file": "070_ligacao_escritorio--terraco-banco-l_1m50.9s.jpg",
+   "kind": "ligacao",
+   "name": "escritorio--terraco-banco-l",
+   "p": 0.77603,
+   "video_s": 110.89
+  },
+  {
+   "n": 71,
+   "file": "071_ligacao_escritorio--terraco-banco-l_1m52.1s.jpg",
+   "kind": "ligacao",
+   "name": "escritorio--terraco-banco-l",
+   "p": 0.78481,
+   "video_s": 112.13
+  },
+  {
+   "n": 72,
+   "file": "072_ligacao_escritorio--terraco-banco-l_1m53.4s.jpg",
+   "kind": "ligacao",
+   "name": "escritorio--terraco-banco-l",
+   "p": 0.7936,
+   "video_s": 113.37
+  },
+  {
+   "n": 73,
+   "file": "073_paragem_terraco-banco-l-a_1m54.7s.jpg",
+   "kind": "paragem",
+   "name": "terraco-banco-l-a",
+   "p": 0.80285,
+   "video_s": 114.68
+  },
+  {
+   "n": 74,
+   "file": "074_paragem_terraco-banco-l-b_1m56.3s.jpg",
+   "kind": "paragem",
+   "name": "terraco-banco-l-b",
+   "p": 0.81427,
+   "video_s": 116.29
+  },
+  {
+   "n": 75,
+   "file": "075_paragem_terraco-banco-l-c_1m57.9s.jpg",
+   "kind": "paragem",
+   "name": "terraco-banco-l-c",
+   "p": 0.82569,
+   "video_s": 117.89
+  },
+  {
+   "n": 76,
+   "file": "076_ligacao_terraco-banco-l--terraco-grelhador_1m59.2s.jpg",
+   "kind": "ligacao",
+   "name": "terraco-banco-l--terraco-grelhador",
+   "p": 0.83495,
+   "video_s": 119.2
+  },
+  {
+   "n": 77,
+   "file": "077_ligacao_terraco-banco-l--terraco-grelhador_2m00.4s.jpg",
+   "kind": "ligacao",
+   "name": "terraco-banco-l--terraco-grelhador",
+   "p": 0.84373,
+   "video_s": 120.44
+  },
+  {
+   "n": 78,
+   "file": "078_ligacao_terraco-banco-l--terraco-grelhador_2m01.7s.jpg",
+   "kind": "ligacao",
+   "name": "terraco-banco-l--terraco-grelhador",
+   "p": 0.85252,
+   "video_s": 121.68
+  },
+  {
+   "n": 79,
+   "file": "079_ligacao_terraco-banco-l--terraco-grelhador_2m02.9s.jpg",
+   "kind": "ligacao",
+   "name": "terraco-banco-l--terraco-grelhador",
+   "p": 0.8613,
+   "video_s": 122.91
+  },
+  {
+   "n": 80,
+   "file": "080_paragem_terraco-grelhador-a_2m04.2s.jpg",
+   "kind": "paragem",
+   "name": "terraco-grelhador-a",
+   "p": 0.87056,
+   "video_s": 124.22
+  },
+  {
+   "n": 81,
+   "file": "081_paragem_terraco-grelhador-b_2m05.8s.jpg",
+   "kind": "paragem",
+   "name": "terraco-grelhador-b",
+   "p": 0.88198,
+   "video_s": 125.83
+  },
+  {
+   "n": 82,
+   "file": "082_paragem_terraco-grelhador-c_2m07.4s.jpg",
+   "kind": "paragem",
+   "name": "terraco-grelhador-c",
+   "p": 0.89339,
+   "video_s": 127.44
+  },
+  {
+   "n": 83,
+   "file": "083_ligacao_terraco-grelhador--terraco-piscina_2m08.8s.jpg",
+   "kind": "ligacao",
+   "name": "terraco-grelhador--terraco-piscina",
+   "p": 0.90322,
+   "video_s": 128.82
+  },
+  {
+   "n": 84,
+   "file": "084_ligacao_terraco-grelhador--terraco-piscina_2m10.1s.jpg",
+   "kind": "ligacao",
+   "name": "terraco-grelhador--terraco-piscina",
+   "p": 0.91257,
+   "video_s": 130.14
+  },
+  {
+   "n": 85,
+   "file": "085_ligacao_terraco-grelhador--terraco-piscina_2m11.5s.jpg",
+   "kind": "ligacao",
+   "name": "terraco-grelhador--terraco-piscina",
+   "p": 0.92193,
+   "video_s": 131.46
+  },
+  {
+   "n": 86,
+   "file": "086_ligacao_terraco-grelhador--terraco-piscina_2m12.8s.jpg",
+   "kind": "ligacao",
+   "name": "terraco-grelhador--terraco-piscina",
+   "p": 0.93128,
+   "video_s": 132.78
+  },
+  {
+   "n": 87,
+   "file": "087_ligacao_terraco-grelhador--terraco-piscina_2m14.1s.jpg",
+   "kind": "ligacao",
+   "name": "terraco-grelhador--terraco-piscina",
+   "p": 0.94063,
+   "video_s": 134.1
+  },
+  {
+   "n": 88,
+   "file": "088_ligacao_terraco-grelhador--terraco-piscina_2m15.4s.jpg",
+   "kind": "ligacao",
+   "name": "terraco-grelhador--terraco-piscina",
+   "p": 0.94998,
+   "video_s": 135.42
+  },
+  {
+   "n": 89,
+   "file": "089_ligacao_terraco-grelhador--terraco-piscina_2m16.7s.jpg",
+   "kind": "ligacao",
+   "name": "terraco-grelhador--terraco-piscina",
+   "p": 0.95934,
+   "video_s": 136.73
+  },
+  {
+   "n": 90,
+   "file": "090_ligacao_terraco-grelhador--terraco-piscina_2m18.1s.jpg",
+   "kind": "ligacao",
+   "name": "terraco-grelhador--terraco-piscina",
+   "p": 0.96869,
+   "video_s": 138.05
+  },
+  {
+   "n": 91,
+   "file": "091_paragem_terraco-piscina-a_2m19.4s.jpg",
+   "kind": "paragem",
+   "name": "terraco-piscina-a",
+   "p": 0.97848,
+   "video_s": 139.43
+  },
+  {
+   "n": 92,
+   "file": "092_paragem_terraco-piscina-b_2m20.9s.jpg",
+   "kind": "paragem",
+   "name": "terraco-piscina-b",
+   "p": 0.98902,
+   "video_s": 140.92
+  },
+  {
+   "n": 93,
+   "file": "093_paragem_terraco-piscina-c_2m22.4s.jpg",
+   "kind": "paragem",
+   "name": "terraco-piscina-c",
+   "p": 0.99956,
+   "video_s": 142.4
+  }
+ ]
+}

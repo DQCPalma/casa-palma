@@ -458,3 +458,130 @@ Criada planta_terraco_todas_medidas.png (6600 × 5500 px) e SVG, a partir da ext
 | Desempenho | RTX 4090, 1920 × 1080: 0,8–8,2 ms por frame (122–1300 fps); pior caso na vista de cima com sombras | Portáteis serão bastante mais lentos; não medido |
 | Gravação | `docs/duplex-scroll/percurso-completo/duplex-percurso-completo.mp4`: 2370 frames, 79 s, 1920 × 1080, 30 fps, sha256 `F4C09DDC…7D3D`; verificada por descodificação | **Feito; aguarda revisão do utilizador** |
 
+
+## 2026-11-25 — Landing page de scroll: revisão 2 (nota 6/10 do utilizador)
+
+| Tema | Pedido do utilizador → decisão | Estado |
+|---|---|---|
+| Realismo do mobiliário | Recuperado o detalhe das peças do master v34. Os tecidos simulados em algodão ficaram a 45 % dos triângulos. Oclusão ambiente por vértice calculada no Cycles e relevo triplanar com texturas CC0 | Visualização em tempo real com sombras de contacto pré-calculadas |
+| Ritmo | Segmentos mais longos e paragens adicionais, sobretudo no terraço | 35 segmentos, 110,1 unidades de percurso |
+| WC das crianças | Primeiro o lado da janela, depois o resto → panorâmica da janela para o duche e o lavatório | Feito |
+| Suite | Primeiro a parede em frente à cama, depois rodar para a cama e a cabeceira → paragem na parede da TV e rotação para a cama | Feito |
+| Chegada ao piso 1 | Começar no último degrau, encostado à direita → a câmara chega ao último degrau junto à parede nascente e contorna o móvel da TV pelo norte (antes atravessava-o) | Feito |
+| Open space | Sala e cozinha reveladas de uma vez → zona única de varrimento a partir da saída da escada | Feito |
+| Ordem do piso 1 | Sala/cozinha → cozinha → WC social → escritório | Feito |
+| Terraço | Banco em L → bancada do grelhador → piscina → fecho com piscina, terraço e interior do piso 1 | A câmara mantém a piscina em vista enquanto contorna o bloco e abre o último plano para 63° |
+| Câmara no hall | Ao regressar do WC da suite, contorna a folha aberta da porta e aponta para a escada | Verificado em sucessão de frames na passagem da porta |
+| Scroll no Chrome | Recalcular o limite do ScrollTrigger quando a página aplica a altura do percurso de 35 segmentos | Corrige a chegada prematura ao último plano |
+| Exportação web | 4,30 M de triângulos, incluindo vegetação simplificada | Captura em 1920 × 1080 na RTX 4090 |
+| Gravação | 4 365 frames em 145,5 s a 30 fps. Foram descodificados 22 frames distribuídos pelo MP4 e selecionados 20 para a folha de contacto | [Vídeo](duplex-scroll/revisao-2/duplex-revisao-2.mp4) · [Folha de contacto](duplex-scroll/revisao-2/contact.png) |
+
+
+## 2026-11-25 — Landing page de scroll: revisão 3 (nota 7,5/10 à revisão 2)
+
+| Tema | Pedido do utilizador → decisão | Estado |
+|---|---|---|
+| Mobiliário e materiais | Mais qualidade e aparência premium → export sem redução dos grandes grupos de mobiliário; albedo calculado no Cycles; scans CC0 usados apenas para veio, trama e relevo; reflexos locais para materiais polidos | 4 191 967 triângulos exportados; Master v34 não alterado |
+| Geometria auxiliar | Sete volumes que o Blender oculta no render apareciam no GLB, incluindo cortadores de lavatórios, nichos e frigorífico → respeitar `hide_render` na exportação | Excluídos e registados em `apps/duplex-scroll/assets/model/export-report.json` |
+| Piscar nas plantas e paredes | Linhas finas mudavam de cobertura entre píxeis e concorriam em profundidade com as superfícies → largura e cobertura subpixel estabilizadas, maior bias de profundidade, poché contínuo e máscaras de divisão dilatadas | Plantas P0/P1 e canto do escritório revistos em sequência Full HD |
+| Portas e ecrãs | A câmara atravessava folhas no corredor; a TV da suite recebia transparência/reflexo errado → movimento das portas no vertex shader e receita negra própria para o ecrã | Corrigido sem editar o master |
+| Terraço | Apenas três paragens: banco em L → bancada do grelhador → fecho. Depois da bancada, voltar pela esquerda; a piscina entra durante a rotação contínua até ao plano geral | 33 segmentos. O plano final inclui piscina, terraço, bancada, banco em L e sala do piso 1 |
+| Gravação | Captura determinística com supersampling 2×; 4 230 frames de movimento, 45 de pausa inicial e 90 de pausa final | [Vídeo](duplex-scroll/revisao-3/duplex-revisao-3.mp4): 4 365 frames, 145,5 s, 1920 × 1080, 30 fps, sha256 `2F4E3963…5C6DA` |
+| Verificação | Ler o ficheiro entregue, não apenas os PNG de origem | O sequenciador do Blender confirmou 4 365 frames a 30 fps e extraiu dez amostras para a [folha de contacto](duplex-scroll/revisao-3/contact.png) |
+| Limites | Melhor qualidade web não transforma hipóteses geométricas em decisões aprovadas | Mantêm-se as pendências e limitações do Master v34; estudo visual privado, não projeto de execução |
+
+## 2026-11-25 — Landing page de scroll: desempenho (página "muito lenta")
+
+| Tema | Pedido do utilizador → decisão | Estado |
+|---|---|---|
+| Diagnóstico | Medido na RTX 4090, 3840 × 2160: 31 ms por frame em média (picos de 46 ms) e 37–53 s até abrir, 44 s dos quais a compilar shaders. As 38 luzes do master custavam ~25 ms por frame; sem elas, 6 ms | Medido, não estimado |
+| Luzes | Conjunto fixo de 8 luzes de área + 3 de ponto, alimentado a cada frame pelas luzes do master mais importantes junto aos olhos (0,5 m à frente), com transição contínua e preferência pelo piso da câmara (0,25 para o outro piso, que fazia de luz refletida na calibração). O número de luzes não muda: não há recompilações | 0,3–3,1 % de diferença de luminância média nas 15 paragens face às 38 luzes. `?capture` continua com as 38 |
+| Desenho | Só quando o scroll, o tamanho ou a resolução mudam. Sombra do sol refeita só quando mudam o sol, a posição do piso 1, o teto do piso 0 ou a visibilidade do piso 0 (o corte não entra na sombra) | Parada, a página não usa GPU |
+| Piso 0 no piso 1 | Deixa de ser desenhado a partir do fim da descida para o piso 1. Comparação píxel a píxel em todo o percurso do piso 1: só frestas de 1–2 px diferem | Poupa 2–8 ms por frame em 4K |
+| Resolução | Calibração no arranque: mede os quatro planos mais pesados a duas resoluções e escolhe a maior que cabe em ~9 ms (ecrãs ≥ 90 Hz) ou 14 ms (60 Hz), entre 0,75× e a nativa (até 2×, mínimo 1,25×). Durante o scroll desce 15 % se a mediana passar de 22 ms e sobe 0,1× quando 90 % dos frames saem à taxa do ecrã | RTX 4090 em 4K: 1,40–1,45× |
+| Arranque | Arestas do traço com chaves numéricas: resultado idêntico ao `EdgesGeometry` do three.js em 432 casos (4,09 M segmentos), 2,7× mais rápido | ~7,5 s até abrir |
+| Erro de percurso | A suavização devolvia 1,0000000000000002 perto do fim de um segmento e a curva dava NaN (frames perdidos em p 0,411, 0,579 e 0,978) → resultado limitado a [0, 1] | Corrigido; varrimento completo sem erros |
+| Página bloqueada ("page unresponsive") | O utilizador ficou em "A afinar para este ecrã": a calibração fazia ~110 desenhos seguidos sem devolver o controlo ao browser e, com a GPU ocupada por outro programa, bloqueava vários segundos → uma medição por frame, máximo de 4 s, desistência para 1× se um frame medido passar de 60 ms | Verificado em janela real do Chrome: abre em ~6,3 s (calibração 1,2 s, 1,5× com a GPU livre). Com outro processo a ocupar a GPU a 96 %: abre em 6,6 s sem bloquear, arranca a 0,8× e sobe sozinha até 1,5× durante o scroll |
+| Causa da lentidão no PC do utilizador | O Chrome do utilizador tinha a aceleração gráfica desligada (`hardware_acceleration_mode.enabled = false`, WebGL em WARP, «Microsoft Basic Render Driver»): a página era desenhada pelo processador, ~1,3 s por frame da sala em 1280 × 720. Nenhuma otimização resolve isto → a página deteta o renderizador por software, mostra um aviso com a solução e desenha a 0,5× | O utilizador tem de ligar «Usar aceleração gráfica quando disponível» e reiniciar o Chrome |
+| Cache do servidor local | `python -m http.server` não pede revalidação e o Chrome podia misturar módulos de versões diferentes → `apps/duplex-scroll/tools/serve.py` envia `Cache-Control: no-cache` | Servidor da porta 8731 substituído |
+| Verificação | Scroll completo com a roda do rato a 240 Hz, antes dos últimos ajustes finos das luzes: 13 157 frames, p99 12,5 ms, 13 frames acima de 16,7 ms, 26 programas antes e depois. Os ajustes finos (antecipação 0,5 m, transição 0,5, subida da resolução, arestas) foram verificados funcionalmente; a medição final em 4K ficou por repetir porque outro programa estava a usar a GPU | Master, percurso, geometria e gravação da revisão 3 inalterados |
+
+## 2026-11-26 — Landing page de scroll: publicação protegida para a arquiteta de interiores
+
+| Tema | Pedido do utilizador → decisão | Estado |
+|---|---|---|
+| Publicar | Mostrar a visita à arquiteta de interiores → decisão expressa do utilizador: Cloudflare com palavra-passe (alternativas apresentadas: link temporário do PC, só o vídeo) | Publicada em https://casa-palma.duplex-scroll.workers.dev |
+| Proteção | Worker à frente dos ficheiros estáticos: sem nome e palavra-passe (HTTP Basic) devolve 401 a tudo, incluindo os GLB; fechado por omissão sem os segredos; `X-Robots-Tag: noindex, nofollow` | Verificado de fora: 401 sem credenciais e com palavra-passe errada; 200 com credenciais; `tools/` e README dão 404 |
+| Conteúdo publicado | Só `index.html`, `styles.css`, `src/`, `vendor/`, `assets/` (76 ficheiros, ~50 MB), copiados para uma pasta temporária por `apps/duplex-scroll/tools/deploy.py` | Credenciais guardadas como segredos do Worker, fora do repositório |
+| Incidente | O primeiro comando (`wrangler pages project create`, versão 4.168) passou a publicar em vez de só criar o projeto: detetou a pasta da app e enviou 84 ficheiros, incluindo `tools/` e README. A publicação falhou por falta de email verificado e nada ficou visível. Os ficheiros que criou na pasta foram apagados. Esse envio também registou o subdomínio `duplex-scroll.workers.dev` | As cópias desse envio não estão ligadas a nenhum endereço; o endereço ativo só serve os 76 ficheiros da página |
+| Teste | Link público aberto num Chrome real com credenciais: pronto em 9,4 s, 49,7 MB, sem pedidos falhados, GPU em uso | Telemóvel (Galaxy Fold) não testado em aparelho real; o enquadramento foi verificado nos formatos do ecrã interior e exterior |
+| Telemóvel | Pergunta do utilizador: abre no Galaxy Fold? → perfil leve automático em ecrãs táteis: 4 + 2 luzes simultâneas, sombra a 2048, texturas até 1024 px (~390 → ~215 MB na GPU), resolução mínima 0,5×, alvo de 60 fps; `?diag` mostra GPU, resolução e fps no ecrã | Verificado com emulação tátil (perfil ativado, imagem correta); falta o teste num telemóvel real |
+
+## 2026-11-26 — Landing page de scroll · revisão 4 (nota 7,5/10 à revisão 3)
+
+| Tema | Decisão e evidência | Estado |
+|---|---|---|
+| Tetos e acabamentos | A comparação com e sem oclusão e sombra solar isolou a oclusão por vértice como causa principal das manchas. Aplicar a oclusão só à luz indireta, com pesos próprios para gesso, estuque e lacados | [Comparativo de três vistas](duplex-scroll/revisao-4/comparativo.jpg) |
+| Fim de tarde | Usar um só sol baixo e quente nos dois pisos, preenchimento difuso nos vãos e luz nos candeeiros da ilha, jantar, escritório e quarto infantil. A calha sob os armários passou a emitir ao longo da bancada. A fonte do WC social foi ajustada para baixo da cobertura | Estudo de aparência em Three.js |
+| Escada | Unir a aproximação, a subida e a passagem pelo vazio numa curva parametrizada por distância. Remover a pausa ao pé da escada e antecipar a rotação para enquadrar o piso abaixo. Conservar a vista de montagem da direção A | 30 segmentos no percurso. 15 001 amostras finitas. Avanço praticamente uniforme no troço da antiga pausa. Pendência da altura livre mantida |
+| Motor de render | O Higgsfield MCP não estava disponível e o CLI não conseguiu abrir um workspace. Usar a cena web derivada do Master v34 e gravar na RTX 4090 | Sem novas hipóteses de implantação |
+| Privacidade e Fold | Utilizador confirmou a visita publicada no Samsung Fold. Dar-lhe a revisão 4 para avaliação pela prévia autenticada do Cloudroom | Cloudflare serve a revisão 3. A prévia da revisão 4 devolve 401 a visitantes sem sessão para a página e para o GLB |
+| Gravação | 4 365 frames a 30 fps, 1920 × 1080 e 145,5 s. O Blender descodificou 21 amostras do MP4. Entre 0:58 e 1:01, a captura não repete nenhum frame consecutivo | [MP4](duplex-scroll/revisao-4/duplex-revisao-4.mp4) |
+
+## 2026-11-26 — Enquadramentos de base para renders de IA (Vizmaker)
+
+| Tema | Decisão e evidência | Estado |
+|---|---|---|
+| Uso das imagens de IA | Pergunta do utilizador: alterar a visita só com renders do Vizmaker (Nano Banana) e vídeos (Kling, Seedance), mantendo a geometria a 100 %? → sim, mas só como referência de aparência: materiais, luz, cor e decoração solta. Nada passa para a geometria, e projetar imagens sobre o modelo não serve num percurso em movimento | Aguarda os renders do utilizador |
+| Base comum | Os renders devem partir de planos da própria visita, para ficarem alinhados com o 3D e se poderem comparar zona a zona. `tools/record.mjs angles` exporta as paragens (início, meio e fim) e as ligações a cada unidade do percurso, sem legendas, com `__cp.revealAll` (todas as divisões com materiais) e a mesma câmara do vídeo da revisão 4 | [Pasta](duplex-scroll/vizmaker/LEIA-ME.md) |
+
+## 2026-11-26 — Landing page de scroll · revisão 5 (aparência calibrada pelas renders do Vizmaker)
+
+| Tema | Decisão e evidência | Estado |
+|---|---|---|
+| Fonte | 23 renders do Vizmaker (Nano Banana 2.1) feitas pelo utilizador sobre 20 dos 93 enquadramentos da revisão 4. Correspondência render ↔ plano calculada por estrutura de arestas e confirmada visualmente; duplicados em 007, 035 e 087 | Renders fora do repositório (anexo do utilizador) |
+| Geometria | Nada muda: nem malhas, nem posições, nem percurso. As renders inventam mar, guarda de vidro, roupa de cama e livros; tudo isso foi ignorado. A casa é em Lisboa e a vista continua sem mar | Restrição do projeto mantida |
+| Método | Passe de identificação de materiais (cada píxel diz que material é) sobre os 20 planos; cor média Lab de cada material na visita e na render; grade global ajustada por mínimos quadrados e o resíduo corrigido material a material | Distância média de cor por plano: 12,5 (revisão 4) → 7,8 |
+| Grade | Tone mapping AgX + grade em espaço de ecrã (`GRADE` em `ink.js`): contraste +0,25, saturação −0,05, gama +0,12, altas luzes mais quentes, sombras ligeiramente quentes | Ativo por omissão; `tune({grade})` para afinar |
+| Materiais | Estuque e tetos em tom de cal quente; lacados creme-greige mais escuros; degraus em nogueira; travertino CC0 (ambientCG Travertine009) em bancadas, WC, terraço, consola e pavimento da cozinha; cortinas de linho translúcidas; água turquesa com mais ondulação; caixilhos em grafite | Fatores em `REV5`, `main.js` |
+| Luz | Menos preenchimento difuso (mais contraste); sol mais quente; fita LED da cozinha virada para o frontal; LED das cabeceiras e da TV ×4; fita LED nova na parede da escada; luz subaquática na piscina | Luminárias, não geometria: fontes de luz sobre elementos existentes |
+| Terraço | Entardecer: céu em degradê laranja → azul, sol direto a 60 %, ambiente e exposição mais baixos, LEDs do banco e do grelhador ×6, interior acendido ao ser visto de fora | Liga-se com `outdoor` no percurso |
+| Teto sem manchas | O relevo de estuque forte nos tetos voltou a criar manchas (o defeito corrigido na revisão 4) → relevo de teto reduzido a 0,05 | Verificado nos 20 planos |
+| Reflexos | Mapas de reflexos dos espelhos, TV, piscina e grelhador recalculados com a luz nova | `assets/reflections/` |
+| Gravação | 4 365 frames a 30 fps, 1920 × 1080 e 145,5 s, sha256 `4143E19C…F783B8D`. O Blender releu o MP4 (4 365 frames, 30 fps) e 21 amostras bateram com os frames de origem | [MP4](duplex-scroll/revisao-5/duplex-revisao-5.mp4) · [Comparativo](duplex-scroll/revisao-5/comparativo.jpg) |
+| Prévia | Cópia da página na porta 8733 do PC, partilhada pelo Cloudroom Connect; 401 sem sessão. A Cloudflare continua a servir a revisão 3 | https://ecesndc6hp--8733.cloudroom.run |
+
+## 2026-11-26 — Landing page de scroll · revisão 6 (Cycles)
+
+| Tema | Decisão e evidência | Estado |
+|---|---|---|
+| Aparência | O utilizador pediu uma transposição mais próxima do fotorrealismo do Vizmaker. Renderizar a visita no Blender Cycles/OptiX com o Master v34 e a câmara exportada da página. Usar os 20 enquadramentos de referência para materiais, luz e cor | [Comparativo](duplex-scroll/revisao-6/comparativo.jpg) |
+| Base geométrica | Malhas, implantação e percurso do estudo conservados. As folhas da entrada e do WC infantil são abertas na cena temporária, como no percurso web. A guarda existente recebe vidro mais claro e a face inferior da laje recebe estuque. O SHA-256 do master coincide com o registado na v35 | Pendências técnicas da escada, guarda e acesso ao terraço conservadas |
+| Montagem | 3 118 fotogramas Cycles a 64 amostras. Planta inicial, passagem pelo vazio da laje e montagem do piso 1 em Three.js. Transições cruzadas de 18 e 30 fotogramas | MP4 com 4 365 fotogramas a 30 fps, 1920 × 1080, 145,5 s. 22 amostras descodificadas em Full HD e comparadas com a montagem |
+| Visita web | A camada de imagem segue a câmara e a posição do scroll. WebP em 1600 × 900, com miniaturas descodificadas para os troços afastados e uma janela de fotogramas de maior resolução junto da posição atual | Percurso e retorno à planta testados com rato no Chrome. Modo tátil e transições verificados em emulação Fold |
+| Prévia privada | O Cloudroom Connect partilha a cópia da porta 8734. A visita, os modelos 3D, os fotogramas, o vídeo e o comparativo devolvem 401 sem sessão | [Visita privada](https://ecesndc6hp--8734.cloudroom.run/) |
+
+## 2026-11-26 — Landing page de scroll · revisão 7 (material e estabilidade)
+
+| Tema | Decisão e evidência | Estado |
+|---|---|---|
+| Revisão do utilizador | Nota 8/10 à revisão 6. Percurso e geometria confirmados para a visualização. Corrigir oscilações, subir a resolução do vídeo e aproximar o terraço e a sala do Vizmaker | Aprovação visual do percurso e da geometria representada. Pendências técnicas do Master v34 em aberto |
+| Pedra, tecidos e madeira | Retificar cinco amostras das imagens do utilizador e retirar a iluminação de baixa frequência antes da projeção. Aplicar cor, relevo e rugosidade aos materiais das peças existentes | [Comparativo do piloto](duplex-scroll/revisao-7/comparativo-piloto.jpg) |
+| Piscina, plantas e luz | Água com ondulação em duas escalas, absorção e luz subaquática. Folhagem com tons amostrados do Vizmaker e passagem de luz pelos materiais. Emissor do WC social reposicionado abaixo da cobertura para retirar o brilho espúrio no telhado | Alterações de aparência na sessão temporária de render, sobre o Master v34 |
+| Vídeo | Cycles a 2560 × 1440 e 96 amostras, Open Image Denoise, obturador de 0,28 fotogramas e intermediários PNG. Manter os índices e as transições Three.js e testar MP4 H.264 a 30 fps | Piloto 1440p e codificação de amostra verificados. Produção integral em curso |
+| Web | Grupos de 16 fotogramas de prévia com o mesmo enquadramento de cada fotograma de detalhe. Reservar pedidos para os grupos da frente e aguardar pela continuidade do detalhe para o repor durante o scroll | Teste com atrasos e entregas fora de ordem, nos perfis desktop e leve, avançou e recuou sem saltos para trás nem flashes para o Three.js nos troços ensaiados |
+| Produção em 27 de novembro | Cycles concluiu os 3 118 PNG a 2560 × 1440 às 05:49. Conferidos os índices das três sequências de origem e descodificadas 82 amostras entre Cycles, sobreposições e captura Three.js | Montagem em curso. SHA-256 do Master v34 e da câmara conferidos novamente |
+| MP4 em 27 de novembro | Montagem e codificação H.264 concluídas. O Blender releu 22 amostras em 1440p. A maior diferença média RGB entre uma amostra descodificada e a montagem foi de 1,082/255 | [Vídeo de 145,5 s](duplex-scroll/revisao-7/duplex-revisao-7.mp4). Geração WebP em curso |
+| Entrega privada em 27 de novembro | Verificados 3 118 WebP Full HD e 197 grupos de prévia. O Chrome confirmou o scroll nos dois sentidos, os fotogramas renderizados dos dois pisos, as três transições e o avanço do vídeo para 140 s. Perfil leve testado em emulação tátil do Fold | [Visita privada](https://ecesndc6hp--8735.cloudroom.run/). A página, modelos, imagens, vídeo e comparativo devolvem 401 sem sessão |
+
+## 2026-12-05 — Cópia local de trabalho
+
+Por pedido do utilizador, copiar `casa-palma` para `D:/AI Projects/Duplex` com `.git`, ficheiros ocultos e alterações locais. Copiar fisicamente os fotogramas da ligação `apps/duplex-scroll/assets/cycles` e guardar a visita entregue da revisão 7 em `.cache/visita-revisao-7`. O repositório privado do GitHub tem a `main` em `64e343c`. [Nota da cópia local](../history/summaries/2026-12-05-copia-local-duplex.md).
+
+## 2026-12-05 — Revisão 7 publicada e repositório sincronizado
+
+| Tema | Decisão e evidência | Estado |
+|---|---|---|
+| Fotogramas da app | `apps/duplex-scroll/assets/cycles` tinha os 3 119 WebP da revisão 6 (26-11). Substituído pela cópia entregue da revisão 7 (`.cache/visita-revisao-7`), incluindo `previews/`. `diff -r` sem diferenças em `assets/`; `index.html`, `styles.css`, `src/` e `vendor/` já eram iguais | Feito |
+| Publicação | `tools/deploy.py` publicou a revisão 7 em https://casa-palma.duplex-scroll.workers.dev (versão `f6c071a5`). Sem credenciais, a página e um fotograma devolvem 401 | Publicado. Não aberto com credenciais nesta sessão |
+| Git LFS | Fotogramas `assets/cycles/**` e o MP4 da revisão 7 versionados com Git LFS, para que clones e worktrees do Orca tenham a visita completa. MP4 das revisões 2–6 e `.cloudroom/` ficam só locais (`.gitignore`) por limite de 100 MB do GitHub e quota LFS | Feito |

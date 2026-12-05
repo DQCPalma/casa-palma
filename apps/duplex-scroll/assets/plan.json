@@ -1108,11 +1108,11 @@
  "rooms_p1": [
   {
    "id": 1,
-   "key": "sala",
-   "name": "Sala · jantar",
+   "key": "sala_cozinha",
+   "name": "Sala · cozinha",
    "origin": [
     10.35,
-    1.5
+    3.3
    ],
    "rects": [
     [
@@ -1126,24 +1126,13 @@
      -0.4,
      11.12,
      4.2
-    ]
-   ]
-  },
-  {
-   "id": 2,
-   "key": "cozinha",
-   "name": "Cozinha",
-   "rects": [
+    ],
     [
      1.41,
      -0.5,
      4.5,
      4.9
     ]
-   ],
-   "origin": [
-    4.5,
-    1.6
    ]
   },
   {

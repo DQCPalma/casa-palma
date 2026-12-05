@@ -1,103 +1,338 @@
 {
  "source_blend": "E:\\OneDrive\\GD1\\Casa Alvalade\\DUPLEX\\casa-palma\\model\\blender\\Casa_Palma_Master_v34.blend",
  "scene": "CP_V08_P0",
- "objects_collected": 8024,
+ "objects_collected": 8833,
+ "hidden_render_meshes_skipped": [
+  "V33_wardrobe_opening",
+  "V08_DETAIL_SINK_CUT",
+  "V20_recess_cutter",
+  "V20_recess_cutter.001",
+  "V21_sink_cutter",
+  "V21_fridge_cutout",
+  "V27_basin_void.002"
+ ],
+ "mirrored_meshes_corrected": 33,
+ "furniture_bevels_refined": 166,
  "vegetation_skipped": {
-  "objects": 4655,
-  "tris": 6589204
+  "objects": 3838,
+  "tris": 5380728
  },
- "decimate_ratio_big_groups": 0.2674,
- "vegetation_kept_fraction": 0.4,
- "vegetation_decimate_ratio": 0.2299,
- "tris_total_out": 2173438,
+ "decimate_ratio_big_groups": 1.0,
+ "vegetation_kept_fraction": 0.5,
+ "vegetation_decimate_ratio": 0.2339,
+ "tris_total_out": 4191967,
  "groups": [
   {
    "floor": "P1",
    "kind": "veg",
    "material": "V19_olive_leaf",
-   "tris_in": 4300920,
-   "tris_out": 988786,
-   "ratio": 0.2299
-  },
-  {
-   "floor": "P1",
-   "kind": "furn",
-   "material": "V17_ivory_cotton",
-   "tris_in": 1675600,
-   "tris_out": 448067,
-   "ratio": 0.2674
+   "tris_in": 5321132,
+   "tris_out": 1244558,
+   "ratio": 0.2339
   },
   {
    "floor": "P0",
    "kind": "furn",
    "material": "V17_ivory_cotton",
-   "tris_in": 499456,
-   "tris_out": 133558,
-   "ratio": 0.2674
+   "tris_in": 476416,
+   "tris_out": 477212,
+   "ratio": 1.0
   },
   {
    "floor": "P1",
    "kind": "furn",
-   "material": "V08_V05_C_Linho_areia",
-   "tris_in": 195632,
-   "tris_out": 72994,
-   "ratio": 0.2674
+   "material": "V17_ivory_cotton",
+   "tris_in": 289304,
+   "tris_out": 289508,
+   "ratio": 1.0
   },
   {
    "floor": "P0",
    "kind": "furn",
    "material": "V18_natural_rattan",
    "tris_in": 252128,
-   "tris_out": 67420,
-   "ratio": 0.2674
+   "tris_out": 252128,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P1",
+   "kind": "furn",
+   "material": "V08_V05_C_Linho_areia",
+   "tris_in": 190512,
+   "tris_out": 190672,
+   "ratio": 1.0
   },
   {
    "floor": "P0",
    "kind": "furn",
    "material": "Poliigon_WoodVeneerOak_7760_4K",
    "tris_in": 120892,
-   "tris_out": 32327,
-   "ratio": 0.2674
+   "tris_out": 141856,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P1",
+   "kind": "furn",
+   "material": "Poliigon_WoodVeneerOak_7760_4K",
+   "tris_in": 89668,
+   "tris_out": 101280,
+   "ratio": 1.0
   },
   {
    "floor": "P1",
    "kind": "furn",
    "material": "V21_outdoor_cream_chenille",
-   "tris_in": 111360,
-   "tris_out": 29777,
-   "ratio": 0.2674
-  },
-  {
-   "floor": "P1",
-   "kind": "furn",
-   "material": "V17_Poliigon_chenille_taupe",
-   "tris_in": 84240,
-   "tris_out": 22526,
-   "ratio": 0.2674
+   "tris_in": 80640,
+   "tris_out": 80640,
+   "ratio": 1.0
   },
   {
    "floor": "P0",
    "kind": "furn",
    "material": "V21_outdoor_cream_chenille",
    "tris_in": 76244,
-   "tris_out": 20388,
-   "ratio": 0.2674
+   "tris_out": 80023,
+   "ratio": 1.0
   },
   {
    "floor": "P0",
    "kind": "furn",
    "material": "V27_woven_fibre",
    "tris_in": 73664,
-   "tris_out": 19698,
-   "ratio": 0.2674
+   "tris_out": 73664,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P0",
+   "kind": "furn",
+   "material": "V08_V05_A_MDF_hidrofugo_lacado",
+   "tris_in": 20068,
+   "tris_out": 64068,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P1",
+   "kind": "furn",
+   "material": "V17_Poliigon_chenille_taupe",
+   "tris_in": 63760,
+   "tris_out": 63760,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P0",
+   "kind": "furn",
+   "material": "Poliigon_BoucleFabricBubbly_7827_4K",
+   "tris_in": 46456,
+   "tris_out": 48432,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P1",
+   "kind": "furn",
+   "material": "Poliigon_BoucleFabricBubbly_7827_4K",
+   "tris_in": 45264,
+   "tris_out": 48028,
+   "ratio": 1.0
   },
   {
    "floor": "P0",
    "kind": "furn",
    "material": "V27_cotton_cream",
-   "tris_in": 52832,
-   "tris_out": 14127,
-   "ratio": 0.2674
+   "tris_in": 42592,
+   "tris_out": 43000,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P1",
+   "kind": "veg",
+   "material": "V10_leaf_0",
+   "tris_in": 181440,
+   "tris_out": 42436,
+   "ratio": 0.2339
+  },
+  {
+   "floor": "P0",
+   "kind": "furn",
+   "material": "V30_muted_caramel_textile",
+   "tris_in": 37080,
+   "tris_out": 37080,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P0",
+   "kind": "arch",
+   "material": "V08_V05_A_Estuque_pintado",
+   "tris_in": 576,
+   "tris_out": 37074,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P1",
+   "kind": "furn",
+   "material": "V27_woven_fibre",
+   "tris_in": 36832,
+   "tris_out": 36832,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P0",
+   "kind": "furn",
+   "material": "V17_Poliigon_chenille_taupe",
+   "tris_in": 35640,
+   "tris_out": 35640,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P1",
+   "kind": "furn",
+   "material": "V08_V05_B_Porcelanico_limestone_areia",
+   "tris_in": 6956,
+   "tris_out": 35384,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P0",
+   "kind": "furn",
+   "material": "V08_V05_C_Linho_areia",
+   "tris_in": 9008,
+   "tris_out": 33488,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P1",
+   "kind": "furn",
+   "material": "V21_outdoor_cream_chenille_piping",
+   "tris_in": 30720,
+   "tris_out": 30720,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P1",
+   "kind": "arch",
+   "material": "V08_V05_A_Riga_estratificada",
+   "tris_in": 32,
+   "tris_out": 30304,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P0",
+   "kind": "ceiling",
+   "material": "V08_V05_A_Riga_estratificada",
+   "tris_in": 32,
+   "tris_out": 30304,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P1",
+   "kind": "furn",
+   "material": "V19_black_metal",
+   "tris_in": 28332,
+   "tris_out": 29804,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P1",
+   "kind": "furn",
+   "material": "V19_warm_ceramic",
+   "tris_in": 27616,
+   "tris_out": 27616,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P1",
+   "kind": "furn",
+   "material": "V08_V05_A_Aluminio_antracite",
+   "tris_in": 11268,
+   "tris_out": 25828,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P0",
+   "kind": "furn",
+   "material": "V17_ivory_cotton_piping",
+   "tris_in": 23040,
+   "tris_out": 23040,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P1",
+   "kind": "arch",
+   "material": "V20_ceiling_white",
+   "tris_in": 24,
+   "tris_out": 22768,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P1",
+   "kind": "furn",
+   "material": "V22_greige_limestone",
+   "tris_in": 6804,
+   "tris_out": 22000,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P1",
+   "kind": "furn",
+   "material": "V08_V05_A_MDF_hidrofugo_lacado",
+   "tris_in": 9472,
+   "tris_out": 21876,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P1",
+   "kind": "furn",
+   "material": "V27_cotton_cream",
+   "tris_in": 21296,
+   "tris_out": 21380,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P1",
+   "kind": "furn",
+   "material": "V17_Poliigon_chenille_taupe_piping",
+   "tris_in": 20480,
+   "tris_out": 20480,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P1",
+   "kind": "furn",
+   "material": "V17_ivory_cotton_piping",
+   "tris_in": 17920,
+   "tris_out": 17920,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P1",
+   "kind": "arch",
+   "material": "V08_V05_A_Estuque_pintado",
+   "tris_in": 276,
+   "tris_out": 17362,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P0",
+   "kind": "furn",
+   "material": "V18_dark_thread",
+   "tris_in": 15376,
+   "tris_out": 15376,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P0",
+   "kind": "arch",
+   "material": "V08_V05_A_Riga_estratificada",
+   "tris_in": 12,
+   "tris_out": 14896,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P1",
+   "kind": "furn",
+   "material": "V08_V05_A_Vidro_duplo",
+   "tris_in": 3928,
+   "tris_out": 13952,
+   "ratio": 1.0
   },
   {
    "floor": "P1",
@@ -110,41 +345,9 @@
   {
    "floor": "P1",
    "kind": "furn",
-   "material": "Poliigon_BoucleFabricBubbly_7827_4K",
-   "tris_in": 48656,
-   "tris_out": 13010,
-   "ratio": 0.2674
-  },
-  {
-   "floor": "P0",
-   "kind": "furn",
-   "material": "Poliigon_BoucleFabricBubbly_7827_4K",
-   "tris_in": 46456,
-   "tris_out": 12422,
-   "ratio": 0.2674
-  },
-  {
-   "floor": "P0",
-   "kind": "furn",
-   "material": "V17_Poliigon_chenille_taupe",
-   "tris_in": 43320,
-   "tris_out": 11584,
-   "ratio": 0.2674
-  },
-  {
-   "floor": "P0",
-   "kind": "furn",
-   "material": "V30_muted_caramel_textile",
-   "tris_in": 42200,
-   "tris_out": 11283,
-   "ratio": 0.2674
-  },
-  {
-   "floor": "P1",
-   "kind": "furn",
-   "material": "V08_V05_A_Aluminio_antracite",
-   "tris_in": 11268,
-   "tris_out": 11268,
+   "material": "Poliigon_BoucleFabricBubbly_7827_4K_piping",
+   "tris_in": 12800,
+   "tris_out": 12800,
    "ratio": 1.0
   },
   {
@@ -152,71 +355,63 @@
    "kind": "furn",
    "material": "V21_LED2700K",
    "tris_in": 10932,
-   "tris_out": 10932,
+   "tris_out": 12564,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P0",
+   "kind": "furn",
+   "material": "V19_black_metal",
+   "tris_in": 1968,
+   "tris_out": 12384,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P0",
+   "kind": "furn",
+   "material": "V27_sintered_stone_visual_sand",
+   "tris_in": 3808,
+   "tris_out": 11912,
    "ratio": 1.0
   },
   {
    "floor": "P1",
    "kind": "furn",
-   "material": "Poliigon_WoodVeneerOak_7760_4K",
-   "tris_in": 39540,
-   "tris_out": 10573,
-   "ratio": 0.2674
-  },
-  {
-   "floor": "P1",
-   "kind": "furn",
-   "material": "V27_woven_fibre",
-   "tris_in": 36832,
-   "tris_out": 9848,
-   "ratio": 0.2674
-  },
-  {
-   "floor": "P1",
-   "kind": "furn",
-   "material": "V08_V05_A_MDF_hidrofugo_lacado",
-   "tris_in": 9472,
-   "tris_out": 9472,
+   "material": "V19_decorative_limestone",
+   "tris_in": 5310,
+   "tris_out": 11520,
    "ratio": 1.0
   },
   {
    "floor": "P0",
    "kind": "veg",
    "material": "V18_leaf_sage",
-   "tris_in": 40896,
-   "tris_out": 9402,
-   "ratio": 0.2299
+   "tris_in": 46080,
+   "tris_out": 10776,
+   "ratio": 0.2339
   },
   {
    "floor": "P1",
    "kind": "furn",
-   "material": "V26_sage_chenille",
-   "tris_in": 9280,
-   "tris_out": 9280,
-   "ratio": 1.0
-  },
-  {
-   "floor": "P1",
-   "kind": "furn",
-   "material": "V08_C_sage_textile",
-   "tris_in": 9280,
-   "tris_out": 9280,
-   "ratio": 1.0
-  },
-  {
-   "floor": "P0",
-   "kind": "furn",
-   "material": "V08_V05_C_Linho_areia",
-   "tris_in": 9008,
-   "tris_out": 9008,
+   "material": "V08_V05_A_Pedra_sinterizada_tipo_Neolith",
+   "tris_in": 2256,
+   "tris_out": 10572,
    "ratio": 1.0
   },
   {
    "floor": "P1",
    "kind": "furn",
    "material": "V21_grill_enamel",
-   "tris_in": 8776,
-   "tris_out": 8776,
+   "tris_in": 8764,
+   "tris_out": 10564,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P0",
+   "kind": "furn",
+   "material": "V27_cotton_cream_piping",
+   "tris_in": 10240,
+   "tris_out": 10240,
    "ratio": 1.0
   },
   {
@@ -230,42 +425,66 @@
   {
    "floor": "P1",
    "kind": "furn",
-   "material": "V19_warm_ceramic",
-   "tris_in": 27616,
-   "tris_out": 7383,
-   "ratio": 0.2674
+   "material": "V08_V05_A_Estuque_pintado",
+   "tris_in": 2550,
+   "tris_out": 8538,
+   "ratio": 1.0
   },
   {
    "floor": "P1",
-   "kind": "furn",
-   "material": "V27_cotton_cream",
-   "tris_in": 26416,
-   "tris_out": 7063,
-   "ratio": 0.2674
+   "kind": "arch",
+   "material": "V08_V05_A_Gesso_cartonado",
+   "tris_in": 12,
+   "tris_out": 7776,
+   "ratio": 1.0
   },
   {
-   "floor": "P1",
+   "floor": "P0",
    "kind": "furn",
-   "material": "V08_V05_B_Porcelanico_limestone_areia",
-   "tris_in": 6956,
-   "tris_out": 6956,
+   "material": "V17_Poliigon_chenille_taupe_piping",
+   "tris_in": 7680,
+   "tris_out": 7680,
    "ratio": 1.0
   },
   {
    "floor": "P1",
    "kind": "furn",
-   "material": "V22_greige_limestone",
-   "tris_in": 6804,
-   "tris_out": 6804,
+   "material": "V08_WEB_dark_90e2329d",
+   "tris_in": 1928,
+   "tris_out": 7088,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P0",
+   "kind": "furn",
+   "material": "V08_V05_A_Aluminio_antracite",
+   "tris_in": 580,
+   "tris_out": 7036,
    "ratio": 1.0
   },
   {
    "floor": "P1",
    "kind": "furn",
-   "material": "V19_black_metal",
-   "tris_in": 24412,
-   "tris_out": 6527,
-   "ratio": 0.2674
+   "material": "V26_sage_chenille",
+   "tris_in": 6720,
+   "tris_out": 6720,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P1",
+   "kind": "furn",
+   "material": "V08_C_sage_textile",
+   "tris_in": 6720,
+   "tris_out": 6720,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P0",
+   "kind": "furn",
+   "material": "V08_A_chrome_fittings",
+   "tris_in": 5144,
+   "tris_out": 6416,
+   "ratio": 1.0
   },
   {
    "floor": "P0",
@@ -273,6 +492,22 @@
    "material": "V27_warm_ceramic",
    "tris_in": 6176,
    "tris_out": 6176,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P1",
+   "kind": "furn",
+   "material": "V21_brushed_steel",
+   "tris_in": 4868,
+   "tris_out": 6036,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P1",
+   "kind": "furn",
+   "material": "V08_V05_C_Black_equipment",
+   "tris_in": 5700,
+   "tris_out": 6000,
    "ratio": 1.0
   },
   {
@@ -286,41 +521,49 @@
   {
    "floor": "P1",
    "kind": "furn",
-   "material": "V08_V05_C_Black_equipment",
-   "tris_in": 5712,
-   "tris_out": 5712,
+   "material": "V08_pool_brushed_bronze",
+   "tris_in": 3956,
+   "tris_out": 5652,
    "ratio": 1.0
   },
   {
    "floor": "P0",
    "kind": "furn",
-   "material": "V08_V05_A_MDF_hidrofugo_lacado",
-   "tris_in": 20080,
-   "tris_out": 5368,
-   "ratio": 0.2674
-  },
-  {
-   "floor": "P1",
-   "kind": "furn",
-   "material": "V19_decorative_limestone",
-   "tris_in": 5310,
-   "tris_out": 5310,
+   "material": "V08_V05_A_Gesso_cartonado",
+   "tris_in": 24,
+   "tris_out": 5648,
    "ratio": 1.0
   },
   {
    "floor": "P0",
    "kind": "furn",
-   "material": "V08_A_chrome_fittings",
-   "tris_in": 5144,
-   "tris_out": 5144,
+   "material": "V30_muted_caramel_textile_piping",
+   "tris_in": 5120,
+   "tris_out": 5120,
    "ratio": 1.0
   },
   {
    "floor": "P1",
    "kind": "furn",
-   "material": "V21_brushed_steel",
-   "tris_in": 5056,
-   "tris_out": 5056,
+   "material": "V08_V05_C_Linho_areia_piping",
+   "tris_in": 5120,
+   "tris_out": 5120,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P1",
+   "kind": "furn",
+   "material": "V27_cotton_cream_piping",
+   "tris_in": 5120,
+   "tris_out": 5120,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P0",
+   "kind": "arch",
+   "material": "V22_greige_limestone",
+   "tris_in": 564,
+   "tris_out": 4992,
    "ratio": 1.0
   },
   {
@@ -332,43 +575,51 @@
    "ratio": 1.0
   },
   {
-   "floor": "P0",
-   "kind": "furn",
-   "material": "V18_dark_thread",
-   "tris_in": 15376,
-   "tris_out": 4110,
-   "ratio": 0.2674
-  },
-  {
-   "floor": "P1",
-   "kind": "furn",
-   "material": "V08_pool_brushed_bronze",
-   "tris_in": 3956,
-   "tris_out": 3956,
-   "ratio": 1.0
-  },
-  {
    "floor": "P1",
    "kind": "furn",
    "material": "V26_sand_chenille",
    "tris_in": 3944,
-   "tris_out": 3944,
+   "tris_out": 4684,
    "ratio": 1.0
   },
   {
    "floor": "P1",
    "kind": "furn",
-   "material": "V08_V05_A_Vidro_duplo",
-   "tris_in": 3928,
-   "tris_out": 3928,
+   "material": "V17_ivory_cotton_rug_weave",
+   "tris_in": 376,
+   "tris_out": 4409,
    "ratio": 1.0
   },
   {
    "floor": "P0",
    "kind": "furn",
-   "material": "V27_sintered_stone_visual_sand",
-   "tris_in": 3808,
-   "tris_out": 3808,
+   "material": "V08_V05_A_Vidro_duplo",
+   "tris_in": 240,
+   "tris_out": 4016,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P1",
+   "kind": "furn",
+   "material": "V08_V04_sill_stone",
+   "tris_in": 976,
+   "tris_out": 3912,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P1",
+   "kind": "furn",
+   "material": "V09_soil",
+   "tris_in": 788,
+   "tris_out": 3292,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P1",
+   "kind": "furn",
+   "material": "V08_V05_A_Riga_deck",
+   "tris_in": 20,
+   "tris_out": 3128,
    "ratio": 1.0
   },
   {
@@ -377,6 +628,62 @@
    "material": "V27_warm_ceramic",
    "tris_in": 3088,
    "tris_out": 3088,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P1",
+   "kind": "furn",
+   "material": "V26_olive_bronze",
+   "tris_in": 1648,
+   "tris_out": 2840,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P1",
+   "kind": "furn",
+   "material": "V27_sintered_stone_visual_sand",
+   "tris_in": 1396,
+   "tris_out": 2820,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P1",
+   "kind": "furn",
+   "material": "V20_kitchen_stone_floor",
+   "tris_in": 188,
+   "tris_out": 2784,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P1",
+   "kind": "furn",
+   "material": "V08_V05_B_Guarda_vidro_estudo",
+   "tris_in": 60,
+   "tris_out": 2784,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P0",
+   "kind": "furn",
+   "material": "V22_greige_limestone",
+   "tris_in": 940,
+   "tris_out": 2704,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P0",
+   "kind": "furn",
+   "material": "V08_A_sanitary_porcelain",
+   "tris_in": 1860,
+   "tris_out": 2700,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P1",
+   "kind": "furn",
+   "material": "V08_A_chrome_fittings",
+   "tris_in": 2040,
+   "tris_out": 2578,
    "ratio": 1.0
   },
   {
@@ -398,7 +705,7 @@
   {
    "floor": "P1",
    "kind": "furn",
-   "material": "V08_table_glass",
+   "material": "V26_sage_chenille_piping",
    "tris_in": 2560,
    "tris_out": 2560,
    "ratio": 1.0
@@ -406,9 +713,25 @@
   {
    "floor": "P1",
    "kind": "furn",
-   "material": "V08_V05_A_Estuque_pintado",
-   "tris_in": 2550,
-   "tris_out": 2550,
+   "material": "V08_C_sage_textile_piping",
+   "tris_in": 2560,
+   "tris_out": 2560,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P1",
+   "kind": "furn",
+   "material": "V08_table_glass",
+   "tris_in": 2560,
+   "tris_out": 2560,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P0",
+   "kind": "furn",
+   "material": "V29_warm_LED",
+   "tris_in": 752,
+   "tris_out": 2384,
    "ratio": 1.0
   },
   {
@@ -422,33 +745,17 @@
   {
    "floor": "P1",
    "kind": "furn",
-   "material": "V08_V05_A_Pedra_sinterizada_tipo_Neolith",
-   "tris_in": 2256,
-   "tris_out": 2256,
+   "material": "V32_clear_guard",
+   "tris_in": 752,
+   "tris_out": 2176,
    "ratio": 1.0
   },
   {
    "floor": "P1",
    "kind": "furn",
-   "material": "V08_A_chrome_fittings",
-   "tris_in": 2040,
-   "tris_out": 2040,
-   "ratio": 1.0
-  },
-  {
-   "floor": "P0",
-   "kind": "furn",
-   "material": "V19_black_metal",
-   "tris_in": 1968,
-   "tris_out": 1968,
-   "ratio": 1.0
-  },
-  {
-   "floor": "P1",
-   "kind": "furn",
-   "material": "V08_WEB_dark_90e2329d",
-   "tris_in": 1928,
-   "tris_out": 1928,
+   "material": "V19_warm_LED",
+   "tris_in": 940,
+   "tris_out": 2148,
    "ratio": 1.0
   },
   {
@@ -468,19 +775,51 @@
    "ratio": 1.0
   },
   {
+   "floor": "P1",
+   "kind": "arch",
+   "material": "Poliigon_WoodVeneerOak_7760_4K",
+   "tris_in": 752,
+   "tris_out": 1840,
+   "ratio": 1.0
+  },
+  {
    "floor": "P0",
    "kind": "furn",
-   "material": "V08_A_sanitary_porcelain",
-   "tris_in": 1860,
-   "tris_out": 1860,
+   "material": "V08_A_mirror",
+   "tris_in": 776,
+   "tris_out": 1792,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P0",
+   "kind": "furn",
+   "material": "V08_WEB_stone_45005c74",
+   "tris_in": 96,
+   "tris_out": 1760,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P0",
+   "kind": "furn",
+   "material": "V08_V04_ivory",
+   "tris_in": 120,
+   "tris_out": 1564,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P0",
+   "kind": "furn",
+   "material": "V08_WEB_wood_fdb0a40b",
+   "tris_in": 252,
+   "tris_out": 1500,
    "ratio": 1.0
   },
   {
    "floor": "P1",
    "kind": "furn",
-   "material": "V26_olive_bronze",
-   "tris_in": 1648,
-   "tris_out": 1648,
+   "material": "V32_brushed_base",
+   "tris_in": 752,
+   "tris_out": 1488,
    "ratio": 1.0
   },
   {
@@ -494,10 +833,18 @@
   {
    "floor": "P1",
    "kind": "furn",
-   "material": "V27_sintered_stone_visual_sand",
-   "tris_in": 1396,
-   "tris_out": 1396,
+   "material": "V08_pool_clear_panel",
+   "tris_in": 700,
+   "tris_out": 1368,
    "ratio": 1.0
+  },
+  {
+   "floor": "P1",
+   "kind": "veg",
+   "material": "V10_stem",
+   "tris_in": 4128,
+   "tris_out": 1322,
+   "ratio": 0.2339
   },
   {
    "floor": "P0",
@@ -509,18 +856,10 @@
   },
   {
    "floor": "P1",
-   "kind": "veg",
-   "material": "V10_stem",
-   "tris_in": 3680,
-   "tris_out": 1182,
-   "ratio": 0.2299
-  },
-  {
-   "floor": "P1",
    "kind": "furn",
-   "material": "V08_V04_sill_stone",
-   "tris_in": 976,
-   "tris_out": 976,
+   "material": "V08_A_sanitary_porcelain",
+   "tris_in": 836,
+   "tris_out": 1114,
    "ratio": 1.0
   },
   {
@@ -542,17 +881,9 @@
   {
    "floor": "P0",
    "kind": "furn",
-   "material": "V22_greige_limestone",
-   "tris_in": 940,
-   "tris_out": 940,
-   "ratio": 1.0
-  },
-  {
-   "floor": "P1",
-   "kind": "furn",
-   "material": "V19_warm_LED",
-   "tris_in": 940,
-   "tris_out": 940,
+   "material": "V08_WEB_glass_16d054e7",
+   "tris_in": 12,
+   "tris_out": 936,
    "ratio": 1.0
   },
   {
@@ -560,30 +891,46 @@
    "kind": "furn",
    "material": "V08_PILOT_linen",
    "tris_in": 852,
-   "tris_out": 852,
-   "ratio": 1.0
-  },
-  {
-   "floor": "P1",
-   "kind": "furn",
-   "material": "V08_A_sanitary_porcelain",
-   "tris_in": 848,
-   "tris_out": 848,
-   "ratio": 1.0
-  },
-  {
-   "floor": "P1",
-   "kind": "furn",
-   "material": "V09_soil",
-   "tris_in": 788,
-   "tris_out": 788,
+   "tris_out": 888,
    "ratio": 1.0
   },
   {
    "floor": "P0",
    "kind": "furn",
+   "material": "V08_WEB_ivory_c4700921",
+   "tris_in": 12,
+   "tris_out": 864,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P0",
+   "kind": "furn",
+   "material": "V29_TV_glass",
+   "tris_in": 376,
+   "tris_out": 856,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P1",
+   "kind": "furn",
+   "material": "V08_pool_water_clear",
+   "tris_in": 12,
+   "tris_out": 832,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P1",
+   "kind": "furn",
+   "material": "V34_soil",
+   "tris_in": 188,
+   "tris_out": 808,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P1",
+   "kind": "furn",
    "material": "V08_A_mirror",
-   "tris_in": 776,
+   "tris_in": 388,
    "tris_out": 776,
    "ratio": 1.0
   },
@@ -596,43 +943,19 @@
    "ratio": 1.0
   },
   {
+   "floor": "P1",
+   "kind": "furn",
+   "material": "V08_PILOT_oak",
+   "tris_in": 48,
+   "tris_out": 736,
+   "ratio": 1.0
+  },
+  {
    "floor": "P0",
    "kind": "furn",
-   "material": "V29_warm_LED",
-   "tris_in": 752,
-   "tris_out": 752,
-   "ratio": 1.0
-  },
-  {
-   "floor": "P1",
-   "kind": "arch",
-   "material": "Poliigon_WoodVeneerOak_7760_4K",
-   "tris_in": 752,
-   "tris_out": 752,
-   "ratio": 1.0
-  },
-  {
-   "floor": "P1",
-   "kind": "furn",
-   "material": "V32_clear_guard",
-   "tris_in": 752,
-   "tris_out": 752,
-   "ratio": 1.0
-  },
-  {
-   "floor": "P1",
-   "kind": "furn",
-   "material": "V32_brushed_base",
-   "tris_in": 752,
-   "tris_out": 752,
-   "ratio": 1.0
-  },
-  {
-   "floor": "P1",
-   "kind": "furn",
-   "material": "V08_pool_clear_panel",
-   "tris_in": 700,
-   "tris_out": 700,
+   "material": "V08_V04_sill_stone",
+   "tris_in": 60,
+   "tris_out": 644,
    "ratio": 1.0
   },
   {
@@ -652,115 +975,27 @@
    "ratio": 1.0
   },
   {
-   "floor": "P0",
+   "floor": "P1",
    "kind": "furn",
-   "material": "V08_V05_A_Aluminio_antracite",
-   "tris_in": 580,
-   "tris_out": 580,
-   "ratio": 1.0
-  },
-  {
-   "floor": "P0",
-   "kind": "arch",
-   "material": "V08_V05_A_Estuque_pintado",
-   "tris_in": 576,
-   "tris_out": 576,
-   "ratio": 1.0
-  },
-  {
-   "floor": "P0",
-   "kind": "arch",
-   "material": "V22_greige_limestone",
-   "tris_in": 564,
-   "tris_out": 564,
+   "material": "V08_V04_ivory",
+   "tris_in": 48,
+   "tris_out": 632,
    "ratio": 1.0
   },
   {
    "floor": "P1",
    "kind": "veg",
    "material": "V22_branch_bark",
-   "tris_in": 1376,
-   "tris_out": 510,
-   "ratio": 0.2299
-  },
-  {
-   "floor": "P1",
-   "kind": "furn",
-   "material": "V08_A_mirror",
-   "tris_in": 388,
-   "tris_out": 388,
-   "ratio": 1.0
+   "tris_in": 1696,
+   "tris_out": 608,
+   "ratio": 0.2339
   },
   {
    "floor": "P0",
    "kind": "furn",
    "material": "V08_V05_A_Pedra_sinterizada_tipo_Neolith",
    "tris_in": 376,
-   "tris_out": 376,
-   "ratio": 1.0
-  },
-  {
-   "floor": "P0",
-   "kind": "furn",
-   "material": "V29_TV_glass",
-   "tris_in": 376,
-   "tris_out": 376,
-   "ratio": 1.0
-  },
-  {
-   "floor": "P1",
-   "kind": "arch",
-   "material": "V08_V05_A_Estuque_pintado",
-   "tris_in": 276,
-   "tris_out": 276,
-   "ratio": 1.0
-  },
-  {
-   "floor": "P1",
-   "kind": "furn",
-   "material": "V08_C_walnut_furniture",
-   "tris_in": 268,
-   "tris_out": 268,
-   "ratio": 1.0
-  },
-  {
-   "floor": "P0",
-   "kind": "veg",
-   "material": "V19_olive_leaf",
-   "tris_in": 1124,
-   "tris_out": 258,
-   "ratio": 0.2299
-  },
-  {
-   "floor": "P0",
-   "kind": "furn",
-   "material": "V08_WEB_wood_fdb0a40b",
-   "tris_in": 252,
-   "tris_out": 252,
-   "ratio": 1.0
-  },
-  {
-   "floor": "P0",
-   "kind": "furn",
-   "material": "V08_V05_A_Vidro_duplo",
-   "tris_in": 240,
-   "tris_out": 240,
-   "ratio": 1.0
-  },
-  {
-   "floor": "P1",
-   "kind": "furn",
-   "material": "V22_lantern_glass",
-   "tris_in": 240,
-   "tris_out": 240,
-   "ratio": 1.0
-  },
-  {
-   "floor": "P1",
-   "kind": "furn",
-   "material": "V08_WEB_chrome_27fd151c",
-   "tris_in": 224,
-   "tris_out": 224,
+   "tris_out": 566,
    "ratio": 1.0
   },
   {
@@ -768,7 +1003,79 @@
    "kind": "furn",
    "material": "V34_soil",
    "tris_in": 188,
-   "tris_out": 188,
+   "tris_out": 528,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P0",
+   "kind": "furn",
+   "material": "V27_shower_glass",
+   "tris_in": 24,
+   "tris_out": 512,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P0",
+   "kind": "furn",
+   "material": "V08_C_taupe_textile",
+   "tris_in": 80,
+   "tris_out": 480,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P0",
+   "kind": "veg",
+   "material": "V19_olive_leaf",
+   "tris_in": 1800,
+   "tris_out": 421,
+   "ratio": 0.2339
+  },
+  {
+   "floor": "P1",
+   "kind": "furn",
+   "material": "V21_fridge_glass",
+   "tris_in": 188,
+   "tris_out": 392,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P1",
+   "kind": "furn",
+   "material": "V08_WEB_custom_8cb51cf0",
+   "tris_in": 12,
+   "tris_out": 336,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P1",
+   "kind": "furn",
+   "material": "V08_C_walnut_furniture",
+   "tris_in": 268,
+   "tris_out": 300,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P1",
+   "kind": "furn",
+   "material": "V08_WEB_chrome_27fd151c",
+   "tris_in": 224,
+   "tris_out": 288,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P1",
+   "kind": "furn",
+   "material": "V22_lantern_glass",
+   "tris_in": 240,
+   "tris_out": 272,
+   "ratio": 1.0
+  },
+  {
+   "floor": "P1",
+   "kind": "furn",
+   "material": "V27_shower_glass",
+   "tris_in": 12,
+   "tris_out": 256,
    "ratio": 1.0
   },
   {
@@ -780,52 +1087,28 @@
    "ratio": 1.0
   },
   {
-   "floor": "P1",
+   "floor": "P0",
    "kind": "furn",
-   "material": "V20_kitchen_stone_floor",
-   "tris_in": 188,
-   "tris_out": 188,
-   "ratio": 1.0
-  },
-  {
-   "floor": "P1",
-   "kind": "furn",
-   "material": "V21_fridge_glass",
-   "tris_in": 188,
-   "tris_out": 188,
-   "ratio": 1.0
-  },
-  {
-   "floor": "P1",
-   "kind": "furn",
-   "material": "V34_soil",
-   "tris_in": 188,
-   "tris_out": 188,
+   "material": "V08_WEB_chrome_27fd151c",
+   "tris_in": 12,
+   "tris_out": 136,
    "ratio": 1.0
   },
   {
    "floor": "P1",
    "kind": "veg",
+   "material": "V34_flower_cream",
+   "tris_in": 550,
+   "tris_out": 128,
+   "ratio": 0.2339
+  },
+  {
+   "floor": "P1",
+   "kind": "veg",
    "material": "V08_V05_C_Foliage",
-   "tris_in": 576,
-   "tris_out": 132,
-   "ratio": 0.2299
-  },
-  {
-   "floor": "P0",
-   "kind": "furn",
-   "material": "V08_V04_ivory",
-   "tris_in": 120,
-   "tris_out": 120,
-   "ratio": 1.0
-  },
-  {
-   "floor": "P0",
-   "kind": "furn",
-   "material": "V08_WEB_stone_45005c74",
-   "tris_in": 96,
-   "tris_out": 96,
-   "ratio": 1.0
+   "tris_in": 480,
+   "tris_out": 112,
+   "ratio": 0.2339
   },
   {
    "floor": "P0",
@@ -844,140 +1127,36 @@
    "ratio": 1.0
   },
   {
-   "floor": "P1",
+   "floor": "P0",
+   "kind": "veg",
+   "material": "V27_olive_leaf",
+   "tris_in": 288,
+   "tris_out": 67,
+   "ratio": 0.2339
+  },
+  {
+   "floor": "P0",
    "kind": "veg",
    "material": "V34_flower_cream",
-   "tris_in": 364,
-   "tris_out": 83,
-   "ratio": 0.2299
-  },
-  {
-   "floor": "P0",
-   "kind": "furn",
-   "material": "V08_C_taupe_textile",
-   "tris_in": 80,
-   "tris_out": 80,
-   "ratio": 1.0
-  },
-  {
-   "floor": "P0",
-   "kind": "furn",
-   "material": "V08_V04_sill_stone",
-   "tris_in": 60,
-   "tris_out": 60,
-   "ratio": 1.0
-  },
-  {
-   "floor": "P1",
-   "kind": "furn",
-   "material": "V08_V05_B_Guarda_vidro_estudo",
-   "tris_in": 60,
-   "tris_out": 60,
-   "ratio": 1.0
+   "tris_in": 226,
+   "tris_out": 52,
+   "ratio": 0.2339
   },
   {
    "floor": "P1",
    "kind": "veg",
    "material": "V08_V05_C_Branches",
-   "tris_in": 240,
-   "tris_out": 55,
-   "ratio": 0.2299
-  },
-  {
-   "floor": "P0",
-   "kind": "veg",
-   "material": "V27_olive_leaf",
-   "tris_in": 216,
-   "tris_out": 49,
-   "ratio": 0.2299
-  },
-  {
-   "floor": "P1",
-   "kind": "furn",
-   "material": "V08_PILOT_oak",
-   "tris_in": 48,
-   "tris_out": 48,
-   "ratio": 1.0
-  },
-  {
-   "floor": "P1",
-   "kind": "furn",
-   "material": "V08_V04_ivory",
-   "tris_in": 48,
-   "tris_out": 48,
-   "ratio": 1.0
-  },
-  {
-   "floor": "P0",
-   "kind": "veg",
-   "material": "V34_flower_cream",
-   "tris_in": 194,
-   "tris_out": 44,
-   "ratio": 0.2299
-  },
-  {
-   "floor": "P1",
-   "kind": "arch",
-   "material": "V08_V05_A_Riga_estratificada",
-   "tris_in": 32,
-   "tris_out": 32,
-   "ratio": 1.0
-  },
-  {
-   "floor": "P0",
-   "kind": "ceiling",
-   "material": "V08_V05_A_Riga_estratificada",
-   "tris_in": 32,
-   "tris_out": 32,
-   "ratio": 1.0
-  },
-  {
-   "floor": "P0",
-   "kind": "furn",
-   "material": "V27_shower_glass",
-   "tris_in": 24,
-   "tris_out": 24,
-   "ratio": 1.0
-  },
-  {
-   "floor": "P0",
-   "kind": "furn",
-   "material": "V08_V05_A_Gesso_cartonado",
-   "tris_in": 24,
-   "tris_out": 24,
-   "ratio": 1.0
-  },
-  {
-   "floor": "P1",
-   "kind": "furn",
-   "material": "V20_ceiling_white",
-   "tris_in": 24,
-   "tris_out": 24,
-   "ratio": 1.0
-  },
-  {
-   "floor": "P1",
-   "kind": "arch",
-   "material": "V20_ceiling_white",
-   "tris_in": 24,
-   "tris_out": 24,
-   "ratio": 1.0
+   "tris_in": 200,
+   "tris_out": 46,
+   "ratio": 0.2339
   },
   {
    "floor": "P1",
    "kind": "veg",
    "material": "V27_olive_leaf",
-   "tris_in": 96,
-   "tris_out": 22,
-   "ratio": 0.2299
-  },
-  {
-   "floor": "P1",
-   "kind": "furn",
-   "material": "V08_V05_A_Riga_deck",
-   "tris_in": 20,
-   "tris_out": 20,
-   "ratio": 1.0
+   "tris_in": 138,
+   "tris_out": 32,
+   "ratio": 0.2339
   },
   {
    "floor": "P1",
@@ -988,77 +1167,13 @@
    "ratio": 1.0
   },
   {
-   "floor": "P0",
-   "kind": "arch",
-   "material": "V08_V05_A_Riga_estratificada",
-   "tris_in": 12,
-   "tris_out": 12,
-   "ratio": 1.0
-  },
-  {
-   "floor": "P0",
-   "kind": "furn",
-   "material": "V08_WEB_ivory_c4700921",
-   "tris_in": 12,
-   "tris_out": 12,
-   "ratio": 1.0
-  },
-  {
-   "floor": "P0",
-   "kind": "furn",
-   "material": "V08_WEB_chrome_27fd151c",
-   "tris_in": 12,
-   "tris_out": 12,
-   "ratio": 1.0
-  },
-  {
-   "floor": "P0",
-   "kind": "furn",
-   "material": "V08_WEB_glass_16d054e7",
-   "tris_in": 12,
-   "tris_out": 12,
-   "ratio": 1.0
-  },
-  {
-   "floor": "P1",
-   "kind": "furn",
-   "material": "V08_WEB_custom_8cb51cf0",
-   "tris_in": 12,
-   "tris_out": 12,
-   "ratio": 1.0
-  },
-  {
-   "floor": "P1",
-   "kind": "furn",
-   "material": "V08_pool_water_clear",
-   "tris_in": 12,
-   "tris_out": 12,
-   "ratio": 1.0
-  },
-  {
-   "floor": "P1",
-   "kind": "furn",
-   "material": "V27_shower_glass",
-   "tris_in": 12,
-   "tris_out": 12,
-   "ratio": 1.0
-  },
-  {
-   "floor": "P1",
-   "kind": "arch",
-   "material": "V08_V05_A_Gesso_cartonado",
-   "tris_in": 12,
-   "tris_out": 12,
-   "ratio": 1.0
-  },
-  {
    "floor": "P1",
    "kind": "veg",
    "material": "V08_R02_door_leaf",
    "tris_in": 12,
-   "tris_out": 2,
-   "ratio": 0.2299
+   "tris_out": 1,
+   "ratio": 0.2339
   }
  ],
- "seconds": 310.1
+ "seconds": 694.7
 }

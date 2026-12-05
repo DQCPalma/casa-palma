@@ -1,8 +1,10 @@
-"""Codificar uma sequência de PNG em MP4 (H.264) com o FFmpeg embutido no Blender.
+"""Codificar uma sequência de PNG ou JPEG em MP4 (H.264) com o FFmpeg embutido no Blender.
 
 Evita instalar o ffmpeg. Não abre nem altera nenhum .blend do projeto.
 
-    blender -b --factory-startup -noaudio --python tools/encode_video.py -- frames_dir out.mp4 [fps]
+    blender -b --factory-startup -noaudio --python tools/encode_video.py -- frames_dir out.mp4 [fps] [qualidade]
+
+A qualidade pode ser HIGH (por omissão), MEDIUM ou LOW. MEDIUM reduz o tamanho nas gravações longas.
 """
 import os
 import sys
@@ -12,10 +14,13 @@ import bpy
 argv = sys.argv[sys.argv.index("--") + 1:]
 frames_dir, out = argv[0], argv[1]
 fps = int(argv[2]) if len(argv) > 2 else 30
+quality = argv[3] if len(argv) > 3 else "HIGH"
 
-files = sorted(f for f in os.listdir(frames_dir) if f.lower().endswith(".png"))
+files = sorted(f for f in os.listdir(frames_dir) if f.lower().endswith((".png", ".jpeg", ".jpg")))
 if not files:
-    raise SystemExit(f"sem PNG em {frames_dir}")
+    raise SystemExit(f"sem imagens em {frames_dir}")
+if len({os.path.splitext(f)[0] for f in files}) != len(files):
+    raise SystemExit(f"ficheiros com o mesmo número de frame em {frames_dir}")
 
 scene = bpy.context.scene
 first = bpy.data.images.load(os.path.join(frames_dir, files[0]))
@@ -38,7 +43,7 @@ scene.render.image_settings.file_format = "FFMPEG"
 ff = scene.render.ffmpeg
 ff.format = "MPEG4"
 ff.codec = "H264"
-ff.constant_rate_factor = "HIGH"
+ff.constant_rate_factor = quality
 ff.ffmpeg_preset = "GOOD"
 ff.gopsize = fps
 scene.render.use_sequencer = True

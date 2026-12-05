@@ -36,5 +36,102 @@
   "license": "CC0",
   "url": "https://polyhaven.com/a/brushed_concrete",
   "res": "1k"
+ },
+ "knitted_fleece": {
+  "name": "Knitted Fleece",
+  "authors": [
+   "colormass",
+   "Rico Cilliers"
+  ],
+  "license": "CC0",
+  "url": "https://polyhaven.com/a/knitted_fleece",
+  "res": "2k"
+ },
+ "cotton_jersey": {
+  "name": "Cotton Jersey",
+  "authors": [
+   "colormass",
+   "Rico Cilliers"
+  ],
+  "license": "CC0",
+  "url": "https://polyhaven.com/a/cotton_jersey",
+  "res": "2k"
+ },
+ "rough_linen": {
+  "name": "Rough Linen",
+  "authors": [
+   "colormass",
+   "Rico Cilliers"
+  ],
+  "license": "CC0",
+  "url": "https://polyhaven.com/a/rough_linen",
+  "res": "2k"
+ },
+ "poly_wool_herringbone": {
+  "name": "Poly Wool Herringbone",
+  "authors": [
+   "colormass",
+   "Rico Cilliers"
+  ],
+  "license": "CC0",
+  "url": "https://polyhaven.com/a/poly_wool_herringbone",
+  "res": "2k"
+ },
+ "waffle_pique_cotton": {
+  "name": "Waffle Pique Cotton",
+  "authors": [
+   "colormass",
+   "Rico Cilliers"
+  ],
+  "license": "CC0",
+  "url": "https://polyhaven.com/a/waffle_pique_cotton",
+  "res": "2k"
+ },
+ "marble_01": {
+  "name": "Marble 01",
+  "authors": [
+   "Rob Tuytel"
+  ],
+  "license": "CC0",
+  "url": "https://polyhaven.com/a/marble_01",
+  "res": "2k"
+ },
+ "natural_walnut_veneer": {
+  "name": "Natural Walnut Veneer",
+  "authors": [
+   "Jenelle van Heerden"
+  ],
+  "license": "CC0",
+  "url": "https://polyhaven.com/a/natural_walnut_veneer",
+  "res": "2k"
+ },
+ "wool_boucle": {
+  "name": "Wool Boucle",
+  "authors": [
+   "colormass",
+   "Rico Cilliers"
+  ],
+  "license": "CC0",
+  "url": "https://polyhaven.com/a/wool_boucle",
+  "res": "2k",
+  "web_processing": "Albedo de luminância com normalização local para separar a fibra do padrão tingido. Normal e rugosidade do scan."
+ },
+ "granite_tile_03": {
+  "name": "Granite Tile 03",
+  "authors": [
+   "Charlotte Baglioni"
+  ],
+  "license": "CC0",
+  "url": "https://polyhaven.com/a/granite_tile_03",
+  "res": "2k"
+ },
+ "travertine_009": {
+  "name": "Travertine 009",
+  "authors": [
+   "Lennart Demes (ambientCG)"
+  ],
+  "license": "CC0",
+  "url": "https://ambientcg.com/view?id=Travertine009",
+  "res": "2k"
  }
 }

@@ -1,0 +1,9 @@
+// Configuração da publicação. Usada só a partir da pasta temporária criada por tools/deploy.py.
+{
+  "name": "casa-palma",
+  "main": "worker.js",
+  "compatibility_date": "2026-11-23",
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": { "directory": "./site", "binding": "ASSETS", "run_worker_first": true }
+}

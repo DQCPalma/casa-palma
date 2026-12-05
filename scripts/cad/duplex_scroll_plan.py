@@ -58,9 +58,9 @@ ROOMS_P0 = [
 ]
 # Piso 1: open space. As fronteiras entre sala, cozinha e escritório são convenção visual.
 ROOMS_P1 = [
-    {"id": 1, "key": "sala", "name": "Sala · jantar", "origin": [10.35, 1.5],
-     "rects": [[4.5, -1.56, 11.12, 4.9], [9.85, -0.4, 11.12, 4.2]]},
-    {"id": 2, "key": "cozinha", "name": "Cozinha", "rects": [[1.41, -0.5, 4.5, 4.9]], "origin": [4.5, 1.6]},
+    # sala e cozinha numa só zona: open space, revelado de uma vez a partir da saída da escada
+    {"id": 1, "key": "sala_cozinha", "name": "Sala · cozinha", "origin": [10.35, 3.3],
+     "rects": [[4.5, -1.56, 11.12, 4.9], [9.85, -0.4, 11.12, 4.2], [1.41, -0.5, 4.5, 4.9]]},
     {"id": 3, "key": "escritorio", "name": "Escritório", "rects": [[8.2, -2.34, 11.12, 0.3]], "origin": [8.6, 0.3]},
     {"id": 4, "key": "wc_social", "name": "WC social", "rects": [[1.41, -2.34, 4.15, -0.65]], "origin": [4.15, -1.0]},
     {"id": 5, "key": "terraco", "name": "Terraço", "origin": [6.05, -1.6],
